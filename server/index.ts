@@ -12,9 +12,11 @@ const portArg = process.argv.find((a) => a.startsWith("--port="))?.split("=")[1]
 const PORT = Number(portArg ?? process.env.PORT ?? 3001);
 const app = express();
 const http = createServer(app);
-// The website may be hosted elsewhere (e.g. Vercel). Set CLIENT_ORIGINS to a comma-separated
-// list of allowed site URLs to restrict who can connect; if unset, any site may connect.
-const allowedOrigins = (process.env.CLIENT_ORIGINS ?? "").split(",").map((s) => s.trim().replace(/\/$/, "")).filter(Boolean);
+// The website may be hosted elsewhere (e.g. Vercel). SITE_URL is that site's address: visitors
+// to this server's own URL are redirected there, and only that site may connect.
+// CLIENT_ORIGINS (comma-separated) overrides who may connect; with neither set, any site may.
+const SITE_URL = (process.env.SITE_URL ?? "").trim().replace(/\/$/, "");
+const allowedOrigins = (process.env.CLIENT_ORIGINS ?? SITE_URL).split(",").map((s) => s.trim().replace(/\/$/, "")).filter(Boolean);
 const io = new Server(http, { cors: { origin: allowedOrigins.length ? allowedOrigins : true } });
 
 const rooms = new Map<string, Room>();
@@ -132,9 +134,12 @@ app.get("/healthz", (_req, res) => {
   res.json({ ok: true, rooms: rooms.size, songs: SONGS.length });
 });
 
-// In production the server also serves the built client.
+// With SITE_URL set, the website lives elsewhere: send browsers there, keeping the path and
+// ?room= code so invite links to this URL still work. Otherwise serve the built client here.
 const dist = join(import.meta.dirname, "..", "dist");
-if (existsSync(dist)) {
+if (SITE_URL) {
+  app.get(/^(?!\/socket\.io).*/, (req, res) => res.redirect(302, SITE_URL + req.originalUrl));
+} else if (existsSync(dist)) {
   app.use(express.static(dist));
   app.get(/^(?!\/socket\.io).*/, (_req, res) => res.sendFile(join(dist, "index.html")));
 }

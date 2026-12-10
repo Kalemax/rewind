@@ -49,7 +49,7 @@ The website can be hosted on Vercel while the game server stays on Render:
 
 1. Deploy to Render as above and copy its URL (e.g. `https://rewind-xxxx.onrender.com`).
 2. In Vercel, import this repository. `vercel.json` already sets the build. Before deploying, add an environment variable `VITE_SERVER_URL` set to the Render URL.
-3. Optional but recommended: in Render, add an environment variable `CLIENT_ORIGINS` set to your Vercel URL (comma-separate several), so only your site can connect to the game server.
+3. In Render, add an environment variable `SITE_URL` set to your Vercel URL (e.g. `https://rewind-music-game.vercel.app`). Anyone who opens the Render URL is then redirected to the Vercel site (invite links keep their `?room=` code), and only that site can connect to the game server. To allow additional sites, set `CLIENT_ORIGINS` to a comma-separated list of them.
 
 If you change `VITE_SERVER_URL` later, redeploy on Vercel: the value is baked in at build time.
 
