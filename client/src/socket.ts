@@ -1,6 +1,10 @@
 import { io } from "socket.io-client";
 
-export const socket = io({ transports: ["websocket", "polling"] });
+// When the site is hosted separately from the game server (e.g. the site on Vercel and the
+// server on Render), VITE_SERVER_URL points at the server. Otherwise it's the same origin.
+export const SERVER_URL: string | undefined = import.meta.env.VITE_SERVER_URL || undefined;
+const opts = { transports: ["websocket", "polling"] };
+export const socket = SERVER_URL ? io(SERVER_URL, opts) : io(opts);
 if (import.meta.env.DEV) (window as unknown as { __socket: typeof socket }).__socket = socket;
 
 export interface Session {

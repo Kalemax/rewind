@@ -12,7 +12,10 @@ const portArg = process.argv.find((a) => a.startsWith("--port="))?.split("=")[1]
 const PORT = Number(portArg ?? process.env.PORT ?? 3001);
 const app = express();
 const http = createServer(app);
-const io = new Server(http, { cors: { origin: process.env.NODE_ENV === "production" ? false : "*" } });
+// The website may be hosted elsewhere (e.g. Vercel). Set CLIENT_ORIGINS to a comma-separated
+// list of allowed site URLs to restrict who can connect; if unset, any site may connect.
+const allowedOrigins = (process.env.CLIENT_ORIGINS ?? "").split(",").map((s) => s.trim().replace(/\/$/, "")).filter(Boolean);
+const io = new Server(http, { cors: { origin: allowedOrigins.length ? allowedOrigins : true } });
 
 const rooms = new Map<string, Room>();
 

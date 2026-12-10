@@ -43,6 +43,16 @@ The repo includes a `render.yaml` blueprint.
 
 Free Render services sleep after about 15 minutes of inactivity, so the first visit after a while takes 30–60 seconds to wake up. Games live in memory, so a restart or redeploy ends games in progress.
 
+### Website on Vercel, game server on Render
+
+The website can be hosted on Vercel while the game server stays on Render:
+
+1. Deploy to Render as above and copy its URL (e.g. `https://rewind-xxxx.onrender.com`).
+2. In Vercel, import this repository. `vercel.json` already sets the build. Before deploying, add an environment variable `VITE_SERVER_URL` set to the Render URL.
+3. Optional but recommended: in Render, add an environment variable `CLIENT_ORIGINS` set to your Vercel URL (comma-separate several), so only your site can connect to the game server.
+
+If you change `VITE_SERVER_URL` later, redeploy on Vercel: the value is baked in at build time.
+
 Any Node host that supports WebSockets works the same way (Railway, Fly.io, and so on): build with `npm run build`, start with `npm start`.
 
 ## Songs

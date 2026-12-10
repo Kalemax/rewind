@@ -11,6 +11,7 @@ export function App() {
   const [state, setState] = useState<RoomState | null>(null);
   const [session, setSession] = useState<Session | null>(loadSession);
   const [connected, setConnected] = useState(socket.connected);
+  const [everConnected, setEverConnected] = useState(socket.connected);
   const [toasts, setToasts] = useState<Toast[]>([]);
   const clockOffset = useRef(0);
 
@@ -27,6 +28,7 @@ export function App() {
     };
     const onConnect = () => {
       setConnected(true);
+      setEverConnected(true);
       const s = loadSession();
       if (s) {
         socket.emit("room:join", { code: s.code, token: s.token, name: "" }, (r: JoinResult) => {
@@ -78,7 +80,13 @@ export function App() {
 
   return (
     <div className="app">
-      {!connected && <div className="offline-banner">Reconnecting to the server…</div>}
+      {!connected && (
+        <div className="offline-banner">
+          {everConnected
+            ? "Reconnecting to the server…"
+            : "Connecting to the game server… If it was asleep, this can take up to a minute."}
+        </div>
+      )}
       {!inRoom || !me ? (
         <Home onJoined={onJoined} toast={toast} />
       ) : state.phase === "lobby" ? (
