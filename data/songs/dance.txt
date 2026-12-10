@@ -1,0 +1,134 @@
+# year | artist | title | extra genres  (dance, electronic, disco, house, EDM)
+1975 | Van McCoy | The Hustle | rnb
+1975 | Silver Convention | Fly, Robin, Fly
+1976 | Vicki Sue Robinson | Turn the Beat Around
+1976 | Boney M. | Daddy Cool | pop
+1978 | Boney M. | Rivers of Babylon | pop
+1978 | Boney M. | Rasputin | pop
+1979 | The Village People | In the Navy
+1977 | Baccara | Yes Sir, I Can Boogie | pop
+1978 | Sylvester | You Make Me Feel (Mighty Real)
+1978 | Andrea True Connection | What's Your Name, What's Your Number
+1979 | Patrick Hernandez | Born to Be Alive
+1979 | Lipps Inc. | Funkytown
+1979 | Anita Ward | Ring My Bell
+1980 | Yarbrough & Peoples | Don't Stop the Music | rnb
+1981 | Soft Cell | Tainted Love | pop
+1981 | The Human League | Don't You Want Me | pop
+1981 | Kraftwerk | Computer Love
+1982 | Yazoo | Don't Go
+1983 | New Order | Blue Monday
+1984 | Frankie Goes to Hollywood | Relax | pop
+1984 | Bronski Beat | Smalltown Boy
+1985 | Dead or Alive | You Spin Me Round (Like a Record) | pop
+1986 | Pet Shop Boys | West End Girls | pop
+1987 | Pet Shop Boys | It's a Sin | pop
+1987 | M/A/R/R/S | Pump Up the Volume
+1987 | Depeche Mode | Never Let Me Down Again | rock
+1990 | Depeche Mode | Enjoy the Silence | rock
+1984 | Depeche Mode | People Are People | rock
+1989 | Black Box | Ride on Time
+1989 | Technotronic ft. Felly | Pump Up the Jam
+1990 | Snap! | The Power | hiphop
+1992 | Snap! | Rhythm Is a Dancer
+1990 | Deee-Lite | Groove Is in the Heart
+1990 | C+C Music Factory | Gonna Make You Sweat (Everybody Dance Now)
+1991 | The KLF | 3 a.m. Eternal
+1991 | Crystal Waters | Gypsy Woman (She's Homeless)
+1992 | Dr. Alban | It's My Life
+1993 | 2 Unlimited | No Limit
+1993 | Haddaway | What Is Love
+1993 | Culture Beat | Mr. Vain
+1994 | Corona | The Rhythm of the Night
+1994 | La Bouche | Be My Lover
+1994 | Real McCoy | Another Night
+1995 | Scatman John | Scatman (Ski-Ba-Bop-Ba-Dop-Bop)
+1995 | Los del Río | Macarena (Bayside Boys Mix) | latin
+1994 | Everything but the Girl | Missing
+1996 | Robert Miles | Children
+1996 | The Prodigy | Firestarter
+1997 | The Prodigy | Breathe
+1996 | Underworld | Born Slippy .NUXX
+1996 | Daft Punk | Da Funk
+2000 | Daft Punk | One More Time
+2001 | Daft Punk | Harder, Better, Faster, Stronger
+1997 | The Chemical Brothers | Block Rockin' Beats
+1998 | Fatboy Slim | The Rockafeller Skank
+1998 | Fatboy Slim | Praise You
+1997 | Sash! | Ecuador
+1998 | Stardust | Music Sounds Better with You
+1998 | Eiffel 65 | Blue (Da Ba Dee) | pop
+1998 | ATB | 9 PM (Till I Come)
+1999 | Alice Deejay | Better Off Alone
+1999 | Moby | Porcelain
+2000 | Moby | Natural Blues
+1999 | Vengaboys | We Like to Party! (The Vengabus)
+1999 | Vengaboys | Boom, Boom, Boom, Boom!!
+2000 | Modjo | Lady (Hear Me Tonight)
+2000 | Spiller | Groovejet (If This Ain't Love)
+2000 | Darude | Sandstorm
+2001 | Gigi D'Agostino | L'Amour Toujours
+2002 | DJ Sammy & Yanou ft. Do | Heaven
+2002 | Las Ketchup | The Ketchup Song (Aserejé) | latin
+2003 | Room 5 ft. Oliver Cheatham | Make Luv
+2004 | Eric Prydz | Call on Me
+2004 | Benny Benassi | Satisfaction
+2004 | O-Zone | Dragostea din tei | pop
+2005 | Gorillaz | Feel Good Inc. | indie
+2004 | Shapeshifters | Lola's Theme
+2005 | Bob Sinclar | Love Generation
+2002 | David Guetta | Love Don't Let Me Go
+2009 | David Guetta ft. Akon | Sexy Bitch
+2009 | David Guetta ft. Kelly Rowland | When Love Takes Over
+2011 | David Guetta ft. Sia | Titanium | pop
+2011 | David Guetta ft. Nicki Minaj | Turn Me On
+2007 | Calvin Harris | Acceptable in the 80s
+2012 | Calvin Harris ft. Florence Welch | Sweet Nothing
+2014 | Calvin Harris | Summer
+2016 | Calvin Harris ft. Rihanna | This Is What You Came For | pop
+2017 | Calvin Harris ft. Frank Ocean & Migos | Slide | rnb
+2018 | Calvin Harris & Dua Lipa | One Kiss
+2008 | MGMT | Electric Feel | indie
+2008 | Cascada | Evacuate the Dancefloor
+2006 | Cascada | Everytime We Touch
+2009 | La Roux | Bulletproof | pop
+2010 | Swedish House Mafia | One (Your Name)
+2012 | Swedish House Mafia ft. John Martin | Don't You Worry Child
+2011 | Avicii | Levels
+2013 | Avicii | Hey Brother | country
+2011 | Martin Solveig & Dragonette | Hello
+2011 | Skrillex | Bangarang
+2010 | Skrillex | Scary Monsters and Nice Sprites
+2012 | Icona Pop ft. Charli XCX | I Love It | pop
+2013 | Martin Garrix | Animals
+2013 | Disclosure ft. Sam Smith | Latch
+2012 | Zedd ft. Foxes | Clarity | pop
+2014 | Clean Bandit ft. Jess Glynne | Rather Be | pop
+2014 | Duke Dumont ft. Jax Jones | I Got U
+2014 | Kiesza | Hideaway
+2014 | Major Lazer ft. MØ & DJ Snake | Lean On | pop
+2015 | Major Lazer ft. Justin Bieber & MØ | Cold Water | pop
+2015 | Jack Ü ft. Justin Bieber | Where Are Ü Now
+2014 | Kygo ft. Conrad Sewell | Firestone
+2015 | OMI | Cheerleader (Felix Jaehn Remix) | pop
+2013 | DJ Snake & Lil Jon | Turn Down for What | hiphop
+2016 | DJ Snake ft. Justin Bieber | Let Me Love You | pop
+2015 | Alan Walker | Faded
+2017 | Marshmello ft. Khalid | Silence
+2018 | Marshmello & Bastille | Happier | pop
+2017 | Kygo & Selena Gomez | It Ain't Me | pop
+2019 | Regard | Ride It
+2020 | Joel Corry ft. MNEK | Head & Heart
+2021 | Elton John & Dua Lipa | Cold Heart (Pnau Remix) | pop
+2022 | David Guetta & Bebe Rexha | I'm Good (Blue) | pop
+2022 | Beyoncé | Cuff It | rnb
+2022 | Fred again.. | Delilah (pull me out of this)
+2023 | Calvin Harris & Ellie Goulding | Miracle
+2023 | Peggy Gou | (It Goes Like) Nanana
+2024 | Artemas | I Like the Way You Kiss Me | pop
+2012 | Rudimental ft. John Newman | Feel the Love
+2013 | Bastille | Pompeii | indie
+2010 | Yolanda Be Cool & DCUP | We No Speak Americano
+2009 | Edward Maya ft. Vika Jigulina | Stereo Love
+2008 | Inna | Hot
+2012 | Alex Clare | Too Close | indie

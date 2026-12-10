@@ -1,0 +1,214 @@
+# year | artist | title | extra genres
+1955 | Bill Haley & His Comets | Rock Around the Clock
+1955 | Chuck Berry | Maybellene
+1958 | Chuck Berry | Johnny B. Goode
+1957 | Jerry Lee Lewis | Great Balls of Fire
+1955 | Little Richard | Tutti Frutti | rnb
+1957 | The Everly Brothers | Wake Up Little Susie | pop
+1958 | Ritchie Valens | La Bamba | latin
+1957 | The Crickets | That'll Be the Day
+1956 | Carl Perkins | Blue Suede Shoes
+1964 | The Animals | The House of the Rising Sun
+1964 | The Kinks | You Really Got Me
+1965 | The Rolling Stones | (I Can't Get No) Satisfaction
+1966 | The Rolling Stones | Paint It Black
+1969 | The Rolling Stones | Gimme Shelter
+1968 | The Rolling Stones | Sympathy for the Devil
+1971 | The Rolling Stones | Brown Sugar
+1978 | The Rolling Stones | Miss You | dance
+1981 | The Rolling Stones | Start Me Up
+1965 | Bob Dylan | Like a Rolling Stone
+1965 | The Byrds | Mr. Tambourine Man
+1966 | The Troggs | Wild Thing
+1967 | The Doors | Light My Fire
+1971 | The Doors | Riders on the Storm
+1967 | Jefferson Airplane | White Rabbit
+1967 | Procol Harum | A Whiter Shade of Pale
+1967 | The Jimi Hendrix Experience | Purple Haze
+1968 | The Jimi Hendrix Experience | All Along the Watchtower
+1967 | The Who | I Can See for Miles
+1971 | The Who | Baba O'Riley
+1965 | The Who | My Generation
+1968 | Steppenwolf | Born to Be Wild
+1969 | Creedence Clearwater Revival | Fortunate Son
+1969 | Creedence Clearwater Revival | Bad Moon Rising
+1969 | Creedence Clearwater Revival | Proud Mary
+1970 | Creedence Clearwater Revival | Have You Ever Seen the Rain
+1968 | Deep Purple | Hush
+1972 | Deep Purple | Smoke on the Water | metal
+1970 | Black Sabbath | Paranoid | metal
+1969 | Led Zeppelin | Whole Lotta Love | metal
+1971 | Led Zeppelin | Stairway to Heaven
+1971 | Led Zeppelin | Black Dog
+1970 | Led Zeppelin | Immigrant Song | metal
+1970 | The Kinks | Lola
+1970 | Norman Greenbaum | Spirit in the Sky
+1970 | Santana | Black Magic Woman | latin
+1999 | Santana ft. Rob Thomas | Smooth | latin,pop
+1970 | Mungo Jerry | In the Summertime | pop
+1971 | T. Rex | Get It On
+1972 | David Bowie | Starman
+1969 | David Bowie | Space Oddity
+1977 | David Bowie | "Heroes"
+1983 | David Bowie | Let's Dance | dance
+1981 | Queen & David Bowie | Under Pressure
+1975 | Queen | Bohemian Rhapsody
+1977 | Queen | We Will Rock You
+1977 | Queen | We Are the Champions
+1980 | Queen | Another One Bites the Dust | rnb
+1978 | Queen | Don't Stop Me Now | pop
+1979 | Queen | Crazy Little Thing Called Love
+1984 | Queen | I Want to Break Free | pop
+1986 | Queen | A Kind of Magic | pop
+1973 | Pink Floyd | Money
+1979 | Pink Floyd | Another Brick in the Wall, Part 2
+1975 | Pink Floyd | Wish You Were Here
+1973 | Lynyrd Skynyrd | Free Bird
+1974 | Lynyrd Skynyrd | Sweet Home Alabama | country
+1976 | Eagles | Hotel California
+1972 | Eagles | Take It Easy | country
+1973 | Steve Miller Band | The Joker
+1976 | Steve Miller Band | Fly like an Eagle
+1974 | Bad Company | Can't Get Enough
+1974 | Kiss | Rock and Roll All Nite | metal
+1979 | Kiss | I Was Made for Lovin' You | dance
+1975 | Bruce Springsteen | Born to Run
+1984 | Bruce Springsteen | Born in the U.S.A.
+1984 | Bruce Springsteen | Dancing in the Dark | pop
+1975 | Aerosmith | Walk This Way
+1973 | Aerosmith | Dream On
+1998 | Aerosmith | I Don't Want to Miss a Thing | pop
+1976 | Boston | More Than a Feeling
+1976 | Blue Öyster Cult | (Don't Fear) The Reaper
+1977 | Meat Loaf | Paradise by the Dashboard Light
+1993 | Meat Loaf | I'd Do Anything for Love (But I Won't Do That)
+1977 | Foreigner | Cold as Ice
+1984 | Foreigner | I Want to Know What Love Is | pop
+1978 | The Cars | Just What I Needed
+1979 | The Knack | My Sharona
+1978 | Dire Straits | Sultans of Swing
+1985 | Dire Straits | Money for Nothing
+1979 | AC/DC | Highway to Hell | metal
+1980 | AC/DC | Back in Black | metal
+1980 | AC/DC | You Shook Me All Night Long | metal
+1990 | AC/DC | Thunderstruck | metal
+1979 | The Police | Message in a Bottle
+1983 | The Police | Every Breath You Take | pop
+1978 | The Police | Roxanne
+1977 | Tom Petty and the Heartbreakers | American Girl
+1989 | Tom Petty | Free Fallin'
+1980 | Pat Benatar | Hit Me with Your Best Shot
+1981 | Journey | Don't Stop Believin'
+1983 | Journey | Separate Ways (Worlds Apart)
+1982 | Survivor | Eye of the Tiger
+1981 | Joan Jett & the Blackhearts | I Love Rock 'n' Roll
+1981 | REO Speedwagon | Keep On Loving You
+1983 | Bonnie Tyler | Total Eclipse of the Heart | pop
+1984 | Van Halen | Jump
+1986 | Bon Jovi | Livin' on a Prayer
+1986 | Bon Jovi | You Give Love a Bad Name
+2000 | Bon Jovi | It's My Life
+1986 | Europe | The Final Countdown | metal
+1987 | Guns N' Roses | Sweet Child o' Mine
+1987 | Guns N' Roses | Welcome to the Jungle | metal
+1991 | Guns N' Roses | November Rain
+1987 | U2 | With or Without You
+1987 | U2 | Where the Streets Have No Name
+1983 | U2 | Sunday Bloody Sunday
+1991 | U2 | One
+1987 | Def Leppard | Pour Some Sugar on Me | metal
+1987 | Whitesnake | Here I Go Again
+1988 | Poison | Every Rose Has Its Thorn
+1985 | Heart | What About Love
+1987 | Heart | Alone | pop
+1988 | INXS | Need You Tonight
+1989 | The B-52's | Love Shack | pop
+1990 | The Black Crowes | Hard to Handle
+1991 | R.E.M. | Losing My Religion | indie
+1992 | R.E.M. | Everybody Hurts | indie
+1991 | Red Hot Chili Peppers | Under the Bridge
+1999 | Red Hot Chili Peppers | Californication
+1999 | Red Hot Chili Peppers | Scar Tissue
+2002 | Red Hot Chili Peppers | Can't Stop
+1991 | Nirvana | Smells Like Teen Spirit | indie
+1992 | Nirvana | Come as You Are | indie
+1991 | Pearl Jam | Alive
+1991 | Pearl Jam | Jeremy
+1994 | Soundgarden | Black Hole Sun
+1992 | Stone Temple Pilots | Plush
+1994 | Green Day | Basket Case
+1997 | Green Day | Good Riddance (Time of Your Life)
+2004 | Green Day | Boulevard of Broken Dreams
+2004 | Green Day | American Idiot
+1994 | The Offspring | Self Esteem
+1998 | The Offspring | Pretty Fly (for a White Guy)
+1994 | Hootie & the Blowfish | Hold My Hand
+1995 | Goo Goo Dolls | Name
+1998 | Goo Goo Dolls | Iris
+1997 | Third Eye Blind | Semi-Charmed Life
+1997 | Matchbox Twenty | Push
+1997 | Chumbawamba | Tubthumping
+1997 | Smash Mouth | Walkin' on the Sun
+1999 | Smash Mouth | All Star | pop
+1998 | Semisonic | Closing Time
+1999 | Blink-182 | All the Small Things
+1999 | Sugar Ray | Every Morning | pop
+2000 | Creed | With Arms Wide Open
+2000 | 3 Doors Down | Kryptonite
+2001 | Nickelback | How You Remind Me
+2000 | Linkin Park | In the End | metal
+2003 | Linkin Park | Numb | metal
+2003 | Evanescence | Bring Me to Life | metal
+2001 | Lifehouse | Hanging by a Moment
+2002 | The Calling | Wherever You Will Go
+2004 | The Killers | Mr. Brightside | indie
+2004 | The Killers | Somebody Told Me | indie
+2006 | The Killers | When You Were Young | indie
+2004 | Franz Ferdinand | Take Me Out | indie
+2003 | The White Stripes | Seven Nation Army | indie
+2006 | My Chemical Romance | Welcome to the Black Parade
+2005 | Fall Out Boy | Sugar, We're Goin Down
+2007 | Fall Out Boy | Thnks fr th Mmrs
+2007 | Paramore | Misery Business
+2013 | Paramore | Ain't It Fun | pop
+2005 | Panic! at the Disco | I Write Sins Not Tragedies
+2018 | Panic! at the Disco | High Hopes | pop
+2005 | Foo Fighters | Best of You
+1997 | Foo Fighters | Everlong
+2007 | Foo Fighters | The Pretender
+2008 | Kings of Leon | Use Somebody
+2008 | Kings of Leon | Sex on Fire
+2011 | The Black Keys | Lonely Boy | indie
+2012 | Imagine Dragons | Radioactive | pop
+2017 | Imagine Dragons | Believer | pop
+2017 | Imagine Dragons | Thunder | pop
+2013 | Arctic Monkeys | Do I Wanna Know? | indie
+2013 | Hozier | Take Me to Church | indie
+2015 | Twenty One Pilots | Stressed Out | indie
+2015 | Twenty One Pilots | Ride | indie
+2021 | Måneskin | I Wanna Be Your Slave
+2017 | Greta Van Fleet | Highway Tune
+2024 | Hozier | Eat Your Young | indie
+1971 | The Allman Brothers Band | Midnight Rider
+1977 | Electric Light Orchestra | Mr. Blue Sky | pop
+1971 | Rod Stewart | Maggie May
+1978 | Rod Stewart | Da Ya Think I'm Sexy? | dance
+1971 | Cat Stevens | Wild World
+1972 | Looking Glass | Brandy (You're a Fine Girl) | pop
+1973 | Elvin Bishop | Fooled Around and Fell in Love
+1980 | The Romantics | What I Like About You
+1985 | Simple Minds | Don't You (Forget About Me)
+1986 | Peter Gabriel | Sledgehammer | pop
+1986 | Bruce Hornsby and the Range | The Way It Is | pop
+1976 | Bob Seger & the Silver Bullet Band | Night Moves
+1978 | Bob Seger & the Silver Bullet Band | Old Time Rock and Roll
+1980 | Billy Idol | Dancing with Myself
+1982 | The Clash | Should I Stay or Should I Go | indie
+1979 | The Clash | London Calling | indie
+1977 | Sex Pistols | God Save the Queen | indie
+1976 | Ramones | Blitzkrieg Bop | indie
+1985 | John Mellencamp | Small Town
+1982 | John Mellencamp | Jack & Diane
+1984 | ZZ Top | Sharp Dressed Man
+1979 | Supertramp | The Logical Song | pop
+1979 | Supertramp | Goodbye Stranger

@@ -1,0 +1,184 @@
+# year | artist | title | extra genres
+1979 | The Sugarhill Gang | Rapper's Delight | rnb
+1982 | Grandmaster Flash and the Furious Five | The Message
+1986 | Run-D.M.C. | Walk This Way | rock
+1986 | Run-D.M.C. | It's Tricky
+1986 | Beastie Boys | (You Gotta) Fight for Your Right (To Party!) | rock
+1994 | Beastie Boys | Sabotage | rock
+1987 | Eric B. & Rakim | Paid in Full
+1987 | LL Cool J | I Need Love
+1990 | LL Cool J | Mama Said Knock You Out
+1988 | Rob Base and DJ E-Z Rock | It Takes Two | dance
+1988 | DJ Jazzy Jeff & the Fresh Prince | Parents Just Don't Understand
+1991 | DJ Jazzy Jeff & the Fresh Prince | Summertime | rnb
+1997 | Will Smith | Men in Black
+1998 | Will Smith | Gettin' Jiggy wit It
+1999 | Will Smith | Wild Wild West
+1989 | Tone Lōc | Wild Thing
+1989 | Young MC | Bust a Move
+1989 | Public Enemy | Fight the Power
+1988 | N.W.A | Straight Outta Compton
+1990 | MC Hammer | U Can't Touch This | dance
+1990 | Vanilla Ice | Ice Ice Baby | dance
+1990 | Digital Underground | The Humpty Dance
+1991 | Naughty by Nature | O.P.P.
+1992 | Sir Mix-a-Lot | Baby Got Back
+1992 | House of Pain | Jump Around
+1992 | Kris Kross | Jump
+1992 | Dr. Dre ft. Snoop Doggy Dogg | Nuthin' but a "G" Thang
+1993 | Snoop Doggy Dogg | Gin and Juice
+2004 | Snoop Dogg ft. Pharrell | Drop It Like It's Hot
+1992 | Arrested Development | Tennessee
+1993 | Wu-Tang Clan | C.R.E.A.M.
+1993 | Cypress Hill | Insane in the Brain
+1993 | Onyx | Slam
+1993 | Ice Cube | It Was a Good Day
+1994 | The Notorious B.I.G. | Juicy
+1997 | The Notorious B.I.G. | Hypnotize
+1997 | The Notorious B.I.G. | Mo Money Mo Problems
+1994 | Warren G & Nate Dogg | Regulate
+1994 | Nas | N.Y. State of Mind
+1995 | Coolio ft. L.V. | Gangsta's Paradise
+1995 | 2Pac | Dear Mama
+1995 | 2Pac ft. Dr. Dre | California Love
+1996 | 2Pac | Hit 'Em Up
+1998 | 2Pac | Changes
+1996 | Fugees | Killing Me Softly with His Song | rnb
+1996 | Fugees | Ready or Not
+1997 | Missy Elliott | The Rain (Supa Dupa Fly)
+2002 | Missy Elliott | Work It
+2001 | Missy Elliott | Get Ur Freak On
+1998 | Lauryn Hill | Doo Wop (That Thing) | rnb
+1998 | Jay-Z | Hard Knock Life (Ghetto Anthem)
+2003 | Jay-Z | 99 Problems
+2009 | Jay-Z & Alicia Keys | Empire State of Mind
+1998 | Busta Rhymes | Dangerous
+1999 | Dr. Dre ft. Snoop Dogg | Still D.R.E.
+1999 | Dr. Dre ft. Eminem | Forgot About Dre
+1999 | Eminem | My Name Is
+2000 | Eminem | The Real Slim Shady
+2000 | Eminem ft. Dido | Stan
+2002 | Eminem | Lose Yourself
+2002 | Eminem | Without Me
+2010 | Eminem ft. Rihanna | Love the Way You Lie
+2013 | Eminem ft. Rihanna | The Monster
+1999 | Juvenile | Back That Azz Up
+2000 | OutKast | Ms. Jackson
+2003 | OutKast | Hey Ya! | pop
+2003 | OutKast | The Way You Move
+1998 | Big Pun ft. Joe | Still Not a Player
+2000 | Nelly | Country Grammar (Hot Shit)
+2002 | Nelly | Hot in Herre
+2002 | Nelly ft. Kelly Rowland | Dilemma | rnb
+2001 | Ludacris | Area Codes
+2003 | 50 Cent | In da Club
+2003 | 50 Cent | P.I.M.P.
+2005 | 50 Cent | Candy Shop
+2002 | Lil Jon & the East Side Boyz | Get Low
+2003 | Chingy | Right Thurr
+2004 | Kanye West | Jesus Walks
+2004 | Kanye West ft. Twista | Slow Jamz
+2005 | Kanye West ft. Jamie Foxx | Gold Digger
+2007 | Kanye West | Stronger | dance
+2010 | Kanye West | Power
+2011 | Jay-Z & Kanye West | Niggas in Paris
+2004 | Usher ft. Lil Jon & Ludacris | Yeah! | rnb
+2005 | Mike Jones | Still Tippin'
+2005 | Chamillionaire ft. Krayzie Bone | Ridin'
+2006 | T.I. | What You Know
+2008 | T.I. ft. Rihanna | Live Your Life
+2008 | T.I. | Whatever You Like
+2007 | Soulja Boy Tell 'Em | Crank That (Soulja Boy)
+2007 | Flo Rida ft. T-Pain | Low | dance
+2009 | Flo Rida | Right Round | dance
+2011 | Flo Rida | Good Feeling | dance
+2008 | Lil Wayne ft. Static Major | Lollipop
+2008 | Lil Wayne | A Milli
+2009 | Drake | Best I Ever Had
+2011 | Drake ft. Rihanna | Take Care | rnb
+2013 | Drake ft. Majid Jordan | Hold On, We're Going Home | rnb
+2015 | Drake | Hotline Bling | rnb
+2016 | Drake ft. Wizkid & Kyla | One Dance | dance
+2018 | Drake | God's Plan
+2018 | Drake | In My Feelings
+2009 | Kid Cudi | Day 'n' Nite | dance
+2010 | B.o.B ft. Hayley Williams | Airplanes | pop
+2010 | B.o.B ft. Bruno Mars | Nothin' on You | pop
+2010 | Nicki Minaj | Your Love
+2011 | Nicki Minaj | Super Bass | pop
+2014 | Nicki Minaj | Anaconda
+2010 | Wiz Khalifa | Black and Yellow
+2015 | Wiz Khalifa ft. Charlie Puth | See You Again | pop
+2010 | Waka Flocka Flame | No Hands
+2012 | Macklemore & Ryan Lewis ft. Wanz | Thrift Shop | pop
+2012 | Macklemore & Ryan Lewis ft. Ray Dalton | Can't Hold Us | pop
+2012 | Kendrick Lamar | Swimming Pools (Drank)
+2017 | Kendrick Lamar | HUMBLE.
+2015 | Kendrick Lamar | Alright
+2024 | Kendrick Lamar | Not Like Us
+2024 | Kendrick Lamar & SZA | Luther | rnb
+2012 | A$AP Rocky | Goldie
+2013 | Iggy Azalea ft. Charli XCX | Fancy | pop
+2014 | Fetty Wap | Trap Queen
+2015 | Silentó | Watch Me (Whip/Nae Nae) | dance
+2015 | Rae Sremmurd | No Type
+2016 | Rae Sremmurd ft. Gucci Mane | Black Beatles
+2016 | Desiigner | Panda
+2017 | Migos ft. Lil Uzi Vert | Bad and Boujee
+2017 | Cardi B | Bodak Yellow
+2018 | Cardi B, Bad Bunny & J Balvin | I Like It | latin
+2020 | Cardi B ft. Megan Thee Stallion | WAP
+2017 | Post Malone ft. 21 Savage | Rockstar
+2018 | Post Malone & Swae Lee | Sunflower (Spider-Man: Into the Spider-Verse) | pop
+2019 | Post Malone | Circles | pop
+2016 | Post Malone | Congratulations
+2017 | Logic ft. Alessia Cara & Khalid | 1-800-273-8255
+2017 | Lil Uzi Vert | XO Tour Llif3
+2018 | Travis Scott | Sicko Mode
+2018 | Juice WRLD | Lucid Dreams
+2018 | XXXTentacion | Sad!
+2018 | Childish Gambino | This Is America
+2019 | Lil Nas X ft. Billy Ray Cyrus | Old Town Road | country
+2019 | Roddy Ricch | The Box
+2019 | DaBaby | Suge
+2020 | Megan Thee Stallion | Savage
+2019 | Megan Thee Stallion | Hot Girl Summer
+2020 | Jack Harlow ft. DaBaby | Whats Poppin
+2022 | Jack Harlow | First Class
+2020 | Saweetie | Tap In
+2021 | Doja Cat ft. SZA | Kiss Me More | pop
+2019 | Doja Cat | Say So | pop
+2021 | Polo G | Rapstar
+2022 | Future ft. Drake & Tems | Wait for U
+2022 | Metro Boomin, The Weeknd & 21 Savage | Creepin' | rnb
+2024 | Future, Metro Boomin & Kendrick Lamar | Like That
+2023 | Travis Scott ft. Drake | Meltdown
+2022 | Ice Spice | Munch (Feelin' U)
+2024 | GloRilla & Megan Thee Stallion | Wanna Be
+2024 | Shaboozey | A Bar Song (Tipsy) | country
+2025 | Doechii | Anxiety
+2024 | Doechii | Denial Is a River
+2016 | Kanye West | Famous
+2018 | Kanye West & Lil Pump | I Love It
+2013 | Kanye West | Bound 2
+2019 | Lil Tecca | Ransom
+2017 | Kodak Black | Tunnel Vision
+2017 | 21 Savage, Offset & Metro Boomin | Ric Flair Drip
+2006 | Rick Ross | Hustlin'
+2006 | Dem Franchize Boyz | Lean wit It, Rock wit It
+2006 | Jibbs | Chain Hang Low
+2005 | D4L | Laffy Taffy
+2004 | Terror Squad | Lean Back
+2001 | Ja Rule ft. Ashanti | Always on Time | rnb
+1995 | Bone Thugs-n-Harmony | 1st of tha Month
+1996 | Bone Thugs-n-Harmony | Tha Crossroads
+1996 | Nas | If I Ruled the World (Imagine That)
+1996 | Lil' Kim | Crush on You
+1995 | Skee-Lo | I Wish
+1993 | Salt-N-Pepa ft. En Vogue | Whatta Man | rnb
+1987 | Salt-N-Pepa | Push It | dance
+1993 | A Tribe Called Quest | Award Tour
+1990 | A Tribe Called Quest | Can I Kick It?
+1989 | De La Soul | Me Myself and I
+1999 | Eve ft. Swizz Beatz | Gotta Man
+2000 | Mystikal | Shake Ya Ass

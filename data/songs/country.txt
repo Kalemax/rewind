@@ -1,0 +1,117 @@
+# year | artist | title | extra genres
+1949 | Hank Williams | Lovesick Blues
+1952 | Hank Williams | Jambalaya (On the Bayou)
+1953 | Hank Williams | Your Cheatin' Heart
+1956 | Johnny Cash | I Walk the Line
+1963 | Johnny Cash | Ring of Fire
+1955 | Johnny Cash | Folsom Prison Blues
+1969 | Johnny Cash | A Boy Named Sue
+2002 | Johnny Cash | Hurt
+1957 | Patsy Cline | Walkin' After Midnight
+1962 | Patsy Cline | She's Got You
+1961 | Jimmy Dean | Big Bad John
+1964 | Roger Miller | King of the Road
+1965 | Buck Owens | Act Naturally
+1968 | Tammy Wynette | Stand by Your Man
+1968 | Glen Campbell | Wichita Lineman
+1975 | Glen Campbell | Rhinestone Cowboy | pop
+1970 | Loretta Lynn | Coal Miner's Daughter
+1970 | Lynn Anderson | (I Never Promised You A) Rose Garden
+1971 | John Denver | Take Me Home, Country Roads | pop
+1974 | John Denver | Annie's Song
+1973 | Charlie Rich | Behind Closed Doors
+1973 | Dolly Parton | Jolene
+1974 | Dolly Parton | I Will Always Love You
+1980 | Dolly Parton | 9 to 5 | pop
+1983 | Kenny Rogers & Dolly Parton | Islands in the Stream | pop
+1978 | Kenny Rogers | The Gambler
+1980 | Kenny Rogers | Lady | pop
+1975 | Willie Nelson | Blue Eyes Crying in the Rain
+1980 | Willie Nelson | On the Road Again
+1982 | Willie Nelson | Always on My Mind
+1978 | Waylon Jennings & Willie Nelson | Mammas Don't Let Your Babies Grow Up to Be Cowboys
+1977 | Crystal Gayle | Don't It Make My Brown Eyes Blue
+1979 | The Charlie Daniels Band | The Devil Went Down to Georgia | rock
+1981 | Eddie Rabbitt | I Love a Rainy Night
+1981 | Alabama | Feels So Right
+1983 | Alabama | Dixieland Delight
+1982 | George Strait | Unwound
+1987 | George Strait | All My Ex's Live in Texas
+1992 | George Strait | Check Yes or No
+1985 | The Judds | Grandpa (Tell Me 'Bout the Good Old Days)
+1984 | Reba McEntire | How Blue
+1990 | Reba McEntire | Fancy
+1986 | Dwight Yoakam | Guitars, Cadillacs
+1988 | Randy Travis | Deeper Than the Holler
+1990 | Garth Brooks | The Dance
+1992 | Billy Ray Cyrus | Achy Breaky Heart | pop
+1992 | Brooks & Dunn | Boot Scootin' Boogie
+1993 | Tim McGraw | Indian Outlaw
+1997 | Tim McGraw & Faith Hill | It's Your Love
+2004 | Tim McGraw | Live Like You Were Dying
+1998 | Faith Hill | This Kiss | pop
+1999 | Faith Hill | Breathe | pop
+1993 | Alan Jackson | Chattahoochee
+2003 | Alan Jackson & Jimmy Buffett | It's Five O'Clock Somewhere
+1977 | Jimmy Buffett | Margaritaville | rock
+1993 | John Michael Montgomery | I Swear
+1994 | Tracy Lawrence | Alibis
+1995 | Shania Twain | Any Man of Mine
+1997 | Shania Twain | You're Still the One | pop
+1997 | Shania Twain | Man! I Feel Like a Woman! | pop
+1999 | Shania Twain | That Don't Impress Me Much | pop
+1996 | LeAnn Rimes | Blue
+1997 | LeAnn Rimes | How Do I Live | pop
+1998 | Dixie Chicks | Wide Open Spaces
+2000 | Dixie Chicks | Goodbye Earl
+1999 | Toby Keith | How Do You Like Me Now?!
+2002 | Toby Keith | Courtesy of the Red, White and Blue (The Angry American)
+2003 | Toby Keith | I Love This Bar
+2000 | Lee Ann Womack | I Hope You Dance
+2001 | Brad Paisley | I'm Gonna Miss Her (The Fishin' Song)
+2002 | Kenny Chesney | The Good Stuff
+2003 | Big & Rich | Save a Horse (Ride a Cowboy)
+2004 | Gretchen Wilson | Redneck Woman
+2005 | Carrie Underwood | Jesus, Take the Wheel
+2006 | Carrie Underwood | Before He Cheats | pop
+2004 | Rascal Flatts | Bless the Broken Road
+2006 | Rascal Flatts | Life Is a Highway | rock
+2006 | Taylor Swift | Tim McGraw
+2006 | Taylor Swift | Teardrops on My Guitar | pop
+2006 | Sugarland | Stay
+2008 | Zac Brown Band | Chicken Fried
+2010 | The Band Perry | If I Die Young
+2010 | Jason Aldean | Dirt Road Anthem | hiphop
+2011 | Blake Shelton | Honey Bee
+2012 | Florida Georgia Line | Cruise
+2013 | Luke Bryan | Crash My Party
+2013 | Kacey Musgraves | Follow Your Arrow
+2014 | Sam Hunt | Leave the Night On
+2017 | Sam Hunt | Body Like a Back Road | pop
+2015 | Chris Stapleton | Tennessee Whiskey
+2016 | Keith Urban | Blue Ain't Your Color
+2015 | Thomas Rhett | Die a Happy Man
+2017 | Luke Combs | Hurricane
+2018 | Luke Combs | Beautiful Crazy
+2023 | Luke Combs | Fast Car
+1988 | Tracy Chapman | Fast Car | pop
+2017 | Kane Brown | Heaven
+2018 | Dan + Shay | Tequila
+2019 | Dan + Shay & Justin Bieber | 10,000 Hours | pop
+2017 | Bebe Rexha & Florida Georgia Line | Meant to Be | pop
+2018 | Maren Morris | The Middle | dance
+2019 | Blanco Brown | The Git Up | hiphop
+2018 | Morgan Wallen | Chasin' You
+2021 | Walker Hayes | Fancy Like
+2022 | Zach Bryan | Something in the Orange
+2023 | Morgan Wallen | Last Night
+2023 | Jason Aldean | Try That in a Small Town
+2023 | Oliver Anthony | Rich Men North of Richmond
+2023 | Zach Bryan ft. Kacey Musgraves | I Remember Everything
+2024 | Post Malone ft. Morgan Wallen | I Had Some Help | pop
+2023 | Jelly Roll | Need a Favor
+2024 | Morgan Wallen | Love Somebody
+1965 | The Byrds | Turn! Turn! Turn! | rock
+1977 | Kenny Rogers | Lucille
+1984 | Willie Nelson & Julio Iglesias | To All the Girls I've Loved Before
+1982 | Juice Newton | Queen of Hearts | pop

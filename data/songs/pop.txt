@@ -1,0 +1,323 @@
+# year | artist | title | extra genres (optional, comma separated)
+# Primary genre comes from the file name. Year = original release year.
+1956 | Elvis Presley | Heartbreak Hotel | rock
+1956 | Elvis Presley | Hound Dog | rock
+1957 | Elvis Presley | Jailhouse Rock | rock
+1961 | Elvis Presley | Can't Help Falling in Love
+1969 | Elvis Presley | Suspicious Minds | rock
+1957 | Buddy Holly | Peggy Sue | rock
+1958 | Bobby Darin | Splish Splash
+1959 | Bobby Darin | Mack the Knife
+1959 | Paul Anka | Put Your Head on My Shoulder
+1957 | Paul Anka | Diana
+1960 | Ben E. King | Stand by Me | rnb
+1961 | Patsy Cline | Crazy | country
+1962 | Neil Sedaka | Breaking Up Is Hard to Do
+1963 | The Beatles | She Loves You | rock
+1963 | The Beatles | I Want to Hold Your Hand | rock
+1965 | The Beatles | Yesterday | rock
+1964 | The Beatles | A Hard Day's Night | rock
+1968 | The Beatles | Hey Jude | rock
+1970 | The Beatles | Let It Be | rock
+1969 | The Beatles | Here Comes the Sun | rock
+1963 | The Ronettes | Be My Baby | rnb
+1964 | The Supremes | Baby Love | rnb
+1964 | Dusty Springfield | Wishin' and Hopin'
+1968 | Dusty Springfield | Son of a Preacher Man | rnb
+1966 | Nancy Sinatra | These Boots Are Made for Walkin'
+1966 | The Mamas & the Papas | Monday, Monday
+1965 | The Mamas & the Papas | California Dreamin' | rock
+1966 | The Beach Boys | Good Vibrations | rock
+1966 | The Beach Boys | Wouldn't It Be Nice | rock
+1963 | The Beach Boys | Surfin' U.S.A. | rock
+1966 | The Monkees | I'm a Believer | rock
+1967 | Frank Sinatra | Somethin' Stupid
+1969 | Frank Sinatra | My Way
+1964 | Frank Sinatra | Fly Me to the Moon
+1966 | Frank Sinatra | Strangers in the Night
+1967 | Louis Armstrong | What a Wonderful World
+1969 | The Archies | Sugar, Sugar
+1970 | Simon & Garfunkel | Bridge over Troubled Water | rock
+1965 | Simon & Garfunkel | The Sound of Silence | rock
+1968 | Simon & Garfunkel | Mrs. Robinson | rock
+1970 | The Carpenters | (They Long to Be) Close to You
+1973 | The Carpenters | Yesterday Once More
+1971 | Carole King | It's Too Late
+1971 | John Lennon | Imagine | rock
+1972 | Don McLean | American Pie | rock
+1974 | ABBA | Waterloo
+1975 | ABBA | Mamma Mia
+1976 | ABBA | Dancing Queen | dance
+1976 | ABBA | Fernando
+1977 | ABBA | Take a Chance on Me
+1979 | ABBA | Gimme! Gimme! Gimme! (A Man After Midnight) | dance
+1980 | ABBA | The Winner Takes It All
+1980 | ABBA | Super Trouper
+1973 | Elton John | Goodbye Yellow Brick Road | rock
+1972 | Elton John | Rocket Man | rock
+1970 | Elton John | Your Song
+1974 | Elton John | Don't Let the Sun Go Down on Me
+1976 | Elton John & Kiki Dee | Don't Go Breaking My Heart
+1983 | Elton John | I'm Still Standing | rock
+1984 | Elton John | Sad Songs (Say So Much)
+1977 | Billy Joel | Just the Way You Are
+1973 | Billy Joel | Piano Man | rock
+1983 | Billy Joel | Uptown Girl
+1989 | Billy Joel | We Didn't Start the Fire | rock
+1975 | Captain & Tennille | Love Will Keep Us Together
+1977 | Fleetwood Mac | Dreams | rock
+1977 | Fleetwood Mac | Go Your Own Way | rock
+1987 | Fleetwood Mac | Everywhere | rock
+1978 | Olivia Newton-John & John Travolta | You're the One That I Want
+1981 | Olivia Newton-John | Physical
+1978 | Bee Gees | Night Fever | dance
+1977 | Bee Gees | Stayin' Alive | dance
+1977 | Bee Gees | How Deep Is Your Love
+1979 | The Buggles | Video Killed the Radio Star
+1980 | Blondie | Call Me | rock
+1979 | Blondie | Heart of Glass | dance
+1981 | Kim Carnes | Bette Davis Eyes
+1982 | Toto | Africa | rock
+1982 | Michael Jackson | Billie Jean | rnb
+1983 | Michael Jackson | Beat It | rock
+1982 | Michael Jackson | Thriller | rnb
+1979 | Michael Jackson | Don't Stop 'Til You Get Enough | dance
+1979 | Michael Jackson | Rock with You | rnb
+1987 | Michael Jackson | Bad | rnb
+1988 | Michael Jackson | Man in the Mirror
+1991 | Michael Jackson | Black or White | rock
+1983 | Madonna | Holiday | dance
+1984 | Madonna | Like a Virgin | dance
+1985 | Madonna | Material Girl | dance
+1989 | Madonna | Like a Prayer
+1990 | Madonna | Vogue | dance
+1986 | Madonna | Papa Don't Preach
+1986 | Madonna | La Isla Bonita
+2005 | Madonna | Hung Up | dance
+1983 | Cyndi Lauper | Girls Just Want to Have Fun
+1983 | Cyndi Lauper | Time After Time
+1984 | Wham! | Wake Me Up Before You Go-Go
+1984 | Wham! | Last Christmas
+1984 | George Michael | Careless Whisper
+1987 | George Michael | Faith
+1990 | George Michael | Freedom! '90
+1985 | Whitney Houston | Saving All My Love for You | rnb
+1987 | Whitney Houston | I Wanna Dance with Somebody (Who Loves Me) | dance
+1985 | Whitney Houston | How Will I Know
+1992 | Whitney Houston | I Will Always Love You | rnb
+1984 | Lionel Richie | Hello | rnb
+1983 | Lionel Richie | All Night Long (All Night) | rnb
+1984 | Phil Collins | Against All Odds (Take a Look at Me Now) | rock
+1981 | Phil Collins | In the Air Tonight | rock
+1989 | Phil Collins | Another Day in Paradise
+1984 | Tears for Fears | Everybody Wants to Rule the World | rock
+1985 | Tears for Fears | Shout | rock
+1983 | Eurythmics | Sweet Dreams (Are Made of This) | dance
+1985 | a-ha | Take On Me
+1984 | Duran Duran | The Reflex | rock
+1982 | Duran Duran | Hungry Like the Wolf | rock
+1983 | Spandau Ballet | True
+1983 | Culture Club | Karma Chameleon
+1984 | Band Aid | Do They Know It's Christmas?
+1985 | USA for Africa | We Are the World
+1987 | Rick Astley | Never Gonna Give You Up | dance
+1984 | Kenny Loggins | Footloose | rock
+1985 | Huey Lewis and the News | The Power of Love | rock
+1986 | Belinda Carlisle | Mad About You
+1987 | Belinda Carlisle | Heaven Is a Place on Earth
+1986 | Bananarama | Venus | dance
+1985 | Starship | We Built This City | rock
+1987 | Starship | Nothing's Gonna Stop Us Now
+1989 | Roxette | Listen to Your Heart | rock
+1988 | Roxette | The Look | rock
+1990 | Roxette | It Must Have Been Love
+1987 | Kylie Minogue | I Should Be So Lucky | dance
+1988 | Kylie Minogue | The Loco-Motion | dance
+2001 | Kylie Minogue | Can't Get You Out of My Head | dance
+2000 | Kylie Minogue | Spinning Around | dance
+1989 | Bette Midler | Wind Beneath My Wings
+1989 | Paula Abdul | Straight Up | dance
+1988 | Tiffany | I Think We're Alone Now
+1988 | New Kids on the Block | Hangin' Tough
+1990 | Mariah Carey | Vision of Love | rnb
+1994 | Mariah Carey | All I Want for Christmas Is You
+1995 | Mariah Carey | Fantasy | rnb
+2005 | Mariah Carey | We Belong Together | rnb
+1993 | Mariah Carey | Hero
+1991 | Bryan Adams | (Everything I Do) I Do It for You | rock
+1985 | Bryan Adams | Summer of '69 | rock
+1997 | Celine Dion | My Heart Will Go On
+1996 | Celine Dion | Because You Loved Me
+1993 | Ace of Base | All That She Wants | dance
+1993 | Ace of Base | The Sign | dance
+1994 | Ace of Base | Don't Turn Around
+1996 | Spice Girls | Wannabe
+1997 | Spice Girls | Spice Up Your Life
+1997 | Hanson | MMMBop
+1997 | Backstreet Boys | Everybody (Backstreet's Back) | dance
+1999 | Backstreet Boys | I Want It That Way
+1996 | Backstreet Boys | Quit Playing Games (with My Heart)
+2000 | NSYNC | Bye Bye Bye | dance
+2000 | NSYNC | It's Gonna Be Me
+1998 | Britney Spears | ...Baby One More Time
+2000 | Britney Spears | Oops!...I Did It Again
+2003 | Britney Spears | Toxic | dance
+1999 | Christina Aguilera | Genie in a Bottle | rnb
+2002 | Christina Aguilera | Beautiful
+1997 | Aqua | Barbie Girl | dance
+1998 | Cher | Believe | dance
+1989 | Cher | If I Could Turn Back Time | rock
+1965 | Sonny & Cher | I Got You Babe
+1999 | Ricky Martin | Livin' la Vida Loca | latin
+1999 | Lou Bega | Mambo No. 5 (A Little Bit of...) | latin
+1997 | Savage Garden | Truly Madly Deeply
+1997 | Savage Garden | I Want You
+1995 | Alanis Morissette | Ironic | rock
+1995 | Alanis Morissette | You Oughta Know | rock
+1993 | Sheryl Crow | All I Wanna Do | rock
+1993 | 4 Non Blondes | What's Up? | rock
+1997 | Natalie Imbruglia | Torn
+1998 | The Corrs | Dreams
+1997 | Robbie Williams | Angels
+2000 | Robbie Williams | Rock DJ | dance
+2001 | Robbie Williams & Nicole Kidman | Somethin' Stupid
+1999 | S Club 7 | Bring It All Back
+1998 | Sonique | It Feels So Good | dance
+2000 | Westlife | My Love
+2001 | Shakira | Whenever, Wherever | latin
+2006 | Shakira | Hips Don't Lie | latin
+2010 | Shakira | Waka Waka (This Time for Africa) | latin
+1999 | Dido | Thank You
+2002 | Avril Lavigne | Complicated | rock
+2002 | Avril Lavigne | Sk8er Boi | rock
+2007 | Avril Lavigne | Girlfriend | rock
+2002 | Vanessa Carlton | A Thousand Miles
+2002 | Kelly Clarkson | A Moment Like This
+2004 | Kelly Clarkson | Since U Been Gone | rock
+2004 | Kelly Clarkson | Behind These Hazel Eyes | rock
+2011 | Kelly Clarkson | Stronger (What Doesn't Kill You)
+2002 | Justin Timberlake | Cry Me a River | rnb
+2006 | Justin Timberlake | SexyBack | dance
+2016 | Justin Timberlake | Can't Stop the Feeling!
+2003 | Beyoncé | Crazy in Love | rnb
+2008 | Beyoncé | Single Ladies (Put a Ring on It) | rnb
+2003 | Black Eyed Peas | Where Is the Love? | hiphop
+2009 | Black Eyed Peas | I Gotta Feeling | dance
+2009 | Black Eyed Peas | Boom Boom Pow | dance
+2004 | Maroon 5 | This Love | rock
+2002 | Maroon 5 | She Will Be Loved | rock
+2011 | Maroon 5 | Moves like Jagger
+2014 | Maroon 5 | Sugar
+2004 | Gwen Stefani | Hollaback Girl | hiphop
+2006 | Nelly Furtado | Promiscuous | hiphop
+2006 | Nelly Furtado | Maneater
+2005 | James Blunt | You're Beautiful
+2005 | Daniel Powter | Bad Day
+2006 | Rihanna | SOS | dance
+2007 | Rihanna | Umbrella | rnb
+2011 | Rihanna | We Found Love | dance
+2010 | Rihanna | Only Girl (In the World) | dance
+2016 | Rihanna | Work | rnb
+2007 | Mika | Grace Kelly
+2008 | Katy Perry | I Kissed a Girl
+2010 | Katy Perry | California Gurls
+2010 | Katy Perry | Firework
+2013 | Katy Perry | Roar
+2008 | Leona Lewis | Bleeding Love | rnb
+2008 | Lady Gaga | Just Dance | dance
+2008 | Lady Gaga | Poker Face | dance
+2009 | Lady Gaga | Bad Romance | dance
+2011 | Lady Gaga | Born This Way | dance
+2018 | Lady Gaga & Bradley Cooper | Shallow
+2024 | Lady Gaga & Bruno Mars | Die with a Smile
+2008 | Duffy | Mercy | rnb
+2006 | Amy Winehouse | Rehab | rnb
+2006 | Amy Winehouse | Back to Black | rnb
+2008 | Taylor Swift | Love Story | country
+2008 | Taylor Swift | You Belong with Me | country
+2012 | Taylor Swift | We Are Never Ever Getting Back Together
+2014 | Taylor Swift | Shake It Off
+2014 | Taylor Swift | Blank Space
+2017 | Taylor Swift | Look What You Made Me Do
+2019 | Taylor Swift | Cruel Summer
+2022 | Taylor Swift | Anti-Hero
+2009 | Kesha | TiK ToK | dance
+2009 | Owl City | Fireflies | dance
+2009 | Miley Cyrus | Party in the U.S.A.
+2013 | Miley Cyrus | Wrecking Ball
+2023 | Miley Cyrus | Flowers
+2010 | Bruno Mars | Just the Way You Are
+2010 | Bruno Mars | Grenade
+2012 | Bruno Mars | Locked Out of Heaven | rock
+2014 | Mark Ronson ft. Bruno Mars | Uptown Funk | rnb
+2016 | Bruno Mars | 24K Magic | rnb
+2011 | Adele | Rolling in the Deep | rnb
+2011 | Adele | Someone like You
+2015 | Adele | Hello
+2012 | Adele | Skyfall
+2011 | LMFAO | Party Rock Anthem | dance
+2011 | Gotye ft. Kimbra | Somebody That I Used to Know | indie
+2011 | Carly Rae Jepsen | Call Me Maybe
+2011 | One Direction | What Makes You Beautiful
+2013 | One Direction | Story of My Life
+2012 | Psy | Gangnam Style | dance
+2013 | Pharrell Williams | Happy | rnb
+2013 | Lorde | Royals | indie
+2013 | Avicii | Wake Me Up | dance
+2014 | Sam Smith | Stay with Me | rnb
+2014 | Meghan Trainor | All About That Bass
+2014 | Ariana Grande ft. Iggy Azalea | Problem
+2018 | Ariana Grande | Thank U, Next | rnb
+2019 | Ariana Grande | 7 Rings | rnb
+2014 | Ed Sheeran | Thinking Out Loud
+2017 | Ed Sheeran | Shape of You
+2017 | Ed Sheeran | Perfect
+2011 | Ed Sheeran | The A Team
+2015 | Justin Bieber | Sorry | dance
+2015 | Justin Bieber | Love Yourself
+2010 | Justin Bieber ft. Ludacris | Baby
+2021 | The Kid LAROI & Justin Bieber | Stay
+2015 | Shawn Mendes | Stitches
+2019 | Shawn Mendes & Camila Cabello | Señorita | latin
+2017 | Camila Cabello ft. Young Thug | Havana | latin
+2016 | Sia ft. Sean Paul | Cheap Thrills | dance
+2014 | Sia | Chandelier
+2016 | The Chainsmokers ft. Halsey | Closer | dance
+2017 | Dua Lipa | New Rules | dance
+2019 | Dua Lipa | Don't Start Now | dance
+2020 | Dua Lipa | Levitating | dance
+2023 | Dua Lipa | Dance the Night | dance
+2017 | Harry Styles | Sign of the Times | rock
+2022 | Harry Styles | As It Was
+2019 | Harry Styles | Watermelon Sugar
+2018 | Lewis Capaldi | Someone You Loved
+2017 | Lizzo | Truth Hurts | hiphop
+2019 | Billie Eilish | Bad Guy | indie
+2023 | Billie Eilish | What Was I Made For?
+2024 | Billie Eilish | Birds of a Feather
+2019 | The Weeknd | Blinding Lights | dance
+2015 | The Weeknd | Can't Feel My Face | rnb
+2016 | The Weeknd ft. Daft Punk | Starboy | rnb
+2021 | Olivia Rodrigo | Drivers License
+2021 | Olivia Rodrigo | Good 4 U | rock
+2023 | Olivia Rodrigo | Vampire
+2021 | Lil Nas X | Montero (Call Me by Your Name) | hiphop
+2021 | Ed Sheeran | Bad Habits | dance
+2020 | Glass Animals | Heat Waves | indie
+2022 | Lizzo | About Damn Time | rnb
+1985 | Kate Bush | Running Up That Hill
+1978 | Kate Bush | Wuthering Heights
+2022 | Sam Smith & Kim Petras | Unholy | dance
+2023 | Taylor Swift | Is It Over Now?
+2024 | Sabrina Carpenter | Espresso | dance
+2024 | Sabrina Carpenter | Please Please Please
+2024 | Chappell Roan | Good Luck, Babe!
+2023 | Chappell Roan | Hot to Go!
+2024 | Benson Boone | Beautiful Things | rock
+2024 | Charli XCX | 360 | dance
+2024 | Rosé & Bruno Mars | APT.
+2023 | Tate McRae | Greedy | dance
+2023 | Doja Cat | Paint the Town Red | hiphop
+2023 | Teddy Swims | Lose Control | rnb
+2025 | Alex Warren | Ordinary
+2025 | Sabrina Carpenter | Manchild

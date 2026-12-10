@@ -1,0 +1,71 @@
+# year | artist | title | extra genres
+1958 | Pérez Prado | Patricia
+1964 | Astrud Gilberto & Stan Getz | The Girl from Ipanema
+1966 | Sergio Mendes & Brasil '66 | Mas Que Nada
+1970 | José Feliciano | Feliz Navidad | pop
+1987 | Gloria Estefan & Miami Sound Machine | Rhythm Is Gonna Get You | pop
+1985 | Miami Sound Machine | Conga | dance
+1988 | Gloria Estefan & Miami Sound Machine | Anything for You | pop
+1987 | Los Lobos | La Bamba | rock
+1989 | Kaoma | Lambada | dance
+1987 | Gipsy Kings | Bamboléo
+1994 | Selena | Bidi Bidi Bom Bom
+1995 | Selena | Amor Prohibido
+1995 | Selena | Dreaming of You | pop
+1998 | Ricky Martin | La Copa de la Vida | pop
+1999 | Jennifer Lopez | If You Had My Love | pop
+1999 | Jennifer Lopez | Let's Get Loud | pop
+2011 | Jennifer Lopez ft. Pitbull | On the Floor | dance
+1999 | Enrique Iglesias | Bailamos | pop
+2001 | Enrique Iglesias | Hero | pop
+2014 | Enrique Iglesias ft. Descemer Bueno & Gente de Zona | Bailando
+2010 | Enrique Iglesias ft. Pitbull | I Like It | dance
+1999 | Marc Anthony | You Sang to Me | pop
+2004 | Marc Anthony | Valió la Pena
+2013 | Marc Anthony | Vivir Mi Vida
+1997 | Buena Vista Social Club | Chan Chan
+2000 | Alejandro Fernández | Me Dediqué a Perderte
+2004 | Daddy Yankee | Gasolina | hiphop
+2017 | Luis Fonsi & Daddy Yankee | Despacito | pop
+2018 | Daddy Yankee | Dura
+2022 | Daddy Yankee | Rumbatón
+2003 | Don Omar | Dale Don Dale
+2010 | Don Omar ft. Lucenzo | Danza Kuduro | dance
+2005 | Shakira ft. Alejandro Sanz | La Tortura | pop
+2017 | Shakira ft. Maluma | Chantaje
+2023 | Shakira & Bizarrap | Shakira: Bzrp Music Sessions, Vol. 53
+2006 | Wisin & Yandel | Pam Pam
+2002 | Aventura | Obsesión
+2009 | Pitbull | I Know You Want Me (Calle Ocho) | dance
+2011 | Pitbull ft. Ne-Yo, Afrojack & Nayer | Give Me Everything | dance
+2012 | Michel Teló | Ai Se Eu Te Pego | pop
+2007 | Juanes | Me Enamora
+2004 | Juanes | La Camisa Negra
+2007 | Juan Luis Guerra | La Llave de Mi Corazón
+1990 | Juan Luis Guerra | Burbujas de Amor
+2015 | J Balvin | Ginza
+2016 | J Balvin & Willy William | Mi Gente | dance
+2016 | Nicky Jam | El Amante
+2015 | Nicky Jam & Enrique Iglesias | El Perdón | pop
+2016 | CNCO | Reggaetón Lento (Bailemos)
+2017 | Maluma | Felices los 4
+2017 | Ozuna | Se Preparó
+2018 | Bad Bunny ft. Drake | Mia | hiphop
+2018 | DJ Snake ft. Selena Gomez, Ozuna & Cardi B | Taki Taki | dance
+2019 | Daddy Yankee ft. Snow | Con Calma | pop
+2019 | Bad Bunny & Tainy | Callaita
+2020 | Bad Bunny | Dákiti
+2022 | Bad Bunny & Chencho Corleone | Me Porto Bonito
+2022 | Bad Bunny | Tití Me Preguntó
+2025 | Bad Bunny | DtMF
+2019 | Rosalía & J Balvin | Con Altura
+2022 | Rosalía | Despechá | pop
+2019 | Karol G & Nicki Minaj | Tusa | pop
+2023 | Karol G | TQG
+2023 | Peso Pluma & Eslabon Armado | Ella Baila Sola
+2023 | Grupo Frontera & Bad Bunny | Un x100to
+2023 | Peso Pluma & Natanael Cano | PRC
+2024 | Shakira | Soltera
+2017 | Becky G | Mayores
+2021 | Becky G & Karol G | Mamiii
+2019 | Black Eyed Peas & J Balvin | Ritmo (Bad Boys for Life) | dance

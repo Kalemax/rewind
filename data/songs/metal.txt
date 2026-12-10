@@ -1,0 +1,76 @@
+# year | artist | title | extra genres  (metal & hard rock)
+1970 | Black Sabbath | Iron Man | rock
+1970 | Black Sabbath | War Pigs | rock
+1980 | Ozzy Osbourne | Crazy Train | rock
+1980 | Judas Priest | Breaking the Law
+1982 | Iron Maiden | Run to the Hills
+1982 | Iron Maiden | The Number of the Beast
+1983 | Iron Maiden | The Trooper
+1983 | Quiet Riot | Cum On Feel the Noize | rock
+1983 | Mötley Crüe | Looks That Kill
+1987 | Mötley Crüe | Girls, Girls, Girls | rock
+1984 | Twisted Sister | We're Not Gonna Take It | rock
+1984 | Scorpions | Rock You Like a Hurricane | rock
+1990 | Scorpions | Wind of Change | rock
+1983 | Dio | Holy Diver
+1983 | Def Leppard | Photograph | rock
+1984 | Metallica | Fade to Black
+1986 | Metallica | Master of Puppets
+1991 | Metallica | Enter Sandman | rock
+1991 | Metallica | Nothing Else Matters | rock
+1986 | Slayer | Raining Blood
+1986 | Megadeth | Peace Sells
+1992 | Megadeth | Symphony of Destruction
+1988 | Guns N' Roses | Paradise City | rock
+1989 | Skid Row | 18 and Life | rock
+1989 | Mötley Crüe | Kickstart My Heart | rock
+1990 | Alice in Chains | Man in the Box | rock
+1992 | Alice in Chains | Would? | rock
+1989 | Alice Cooper | Poison | rock
+1972 | Alice Cooper | School's Out | rock
+1992 | Rage Against the Machine | Killing in the Name | rock
+1999 | Rage Against the Machine | Guerrilla Radio | rock
+1992 | Pantera | Walk
+1994 | Nine Inch Nails | Closer | dance
+1994 | Korn | Blind
+1998 | Korn | Freak on a Leash
+1996 | Marilyn Manson | The Beautiful People
+1997 | Tool | Ænema
+2000 | Papa Roach | Last Resort | rock
+2000 | Disturbed | Down with the Sickness
+2015 | Disturbed | The Sound of Silence
+2001 | System of a Down | Chop Suey! | rock
+2001 | System of a Down | Toxicity
+2001 | Drowning Pool | Bodies
+2000 | Limp Bizkit | Rollin' (Air Raid Vehicle) | hiphop
+1999 | Limp Bizkit | Nookie | hiphop
+2001 | P.O.D. | Youth of the Nation | rock
+2001 | Slipknot | Left Behind
+2004 | Slipknot | Duality
+2000 | Linkin Park | Crawling | rock
+2007 | Linkin Park | What I've Done | rock
+2002 | Audioslave | Like a Stone | rock
+2002 | Queens of the Stone Age | No One Knows | rock
+2003 | Three Days Grace | I Hate Everything About You | rock
+2006 | Three Days Grace | Animal I Have Become | rock
+2005 | System of a Down | B.Y.O.B.
+2008 | Disturbed | Inside the Fire
+2007 | Avenged Sevenfold | Afterlife
+2005 | Avenged Sevenfold | Bat Country
+2005 | Trivium | Pull Harder on the Strings of Your Martyr
+2004 | Lamb of God | Laid to Rest
+2005 | Bullet for My Valentine | Hand of Blood
+2009 | Breaking Benjamin | I Will Not Bow | rock
+2009 | Five Finger Death Punch | Hard to See
+2013 | Five Finger Death Punch | Wrong Side of Heaven
+1997 | Rammstein | Du hast
+2015 | Ghost | Cirice
+2018 | Ghost | Rats
+2020 | Bring Me the Horizon | Parasite Eve
+2013 | Bring Me the Horizon | Can You Feel My Heart | rock
+2008 | Volbeat | Still Counting
+2023 | Sleep Token | The Summoning
+2016 | Babymetal | Karate
+2014 | Babymetal | Gimme Chocolate!!
+2024 | Linkin Park | The Emptiness Machine | rock
+2020 | Spiritbox | Holy Roller

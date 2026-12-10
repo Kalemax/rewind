@@ -1,0 +1,149 @@
+# year | artist | title | extra genres  (alternative, indie, new wave, britpop)
+1967 | The Velvet Underground & Nico | Sunday Morning
+1972 | Lou Reed | Walk on the Wild Side | rock
+1978 | Talking Heads | Take Me to the River
+1983 | Talking Heads | Burning Down the House | rock
+1980 | Joy Division | Love Will Tear Us Apart
+1980 | The Psychedelic Furs | Pretty in Pink
+1982 | Dexys Midnight Runners | Come On Eileen | pop
+1982 | The Cure | Let's Go to Bed
+1985 | The Cure | In Between Days
+1987 | The Cure | Just Like Heaven
+1989 | The Cure | Lovesong
+1992 | The Cure | Friday I'm in Love
+1984 | The Smiths | How Soon Is Now?
+1986 | The Smiths | There Is a Light That Never Goes Out
+1984 | The Smiths | This Charming Man
+1981 | The Go-Go's | Our Lips Are Sealed | pop
+1983 | R.E.M. | Radio Free Europe
+1987 | R.E.M. | It's the End of the World as We Know It (And I Feel Fine) | rock
+1987 | R.E.M. | The One I Love | rock
+1986 | The Bangles | Walk Like an Egyptian | pop
+1985 | The Jesus and Mary Chain | Just Like Honey
+1988 | Pixies | Where Is My Mind?
+1989 | Pixies | Here Comes Your Man
+1989 | The Stone Roses | She Bangs the Drums
+1990 | The La's | There She Goes
+1990 | Sinéad O'Connor | Nothing Compares 2 U | pop
+1990 | Jesus Jones | Right Here, Right Now
+1991 | EMF | Unbelievable | dance
+1993 | Radiohead | Creep | rock
+1997 | Radiohead | Karma Police | rock
+1997 | Radiohead | No Surprises
+1995 | Radiohead | High and Dry
+1993 | The Cranberries | Linger
+1994 | The Cranberries | Zombie | rock
+1993 | Counting Crows | Mr. Jones | rock
+1993 | Gin Blossoms | Hey Jealousy | rock
+1994 | Weezer | Buddy Holly | rock
+1994 | Weezer | Say It Ain't So | rock
+1994 | Beck | Loser
+1994 | Blur | Girls & Boys | pop
+1997 | Blur | Song 2 | rock
+1994 | Oasis | Live Forever | rock
+1995 | Oasis | Wonderwall | rock
+1995 | Oasis | Don't Look Back in Anger | rock
+1995 | Pulp | Common People
+1995 | Supergrass | Alright
+1995 | No Doubt | Just a Girl | rock
+1995 | No Doubt | Don't Speak | pop
+1996 | The Cardigans | Lovefool | pop
+1998 | The Cardigans | My Favourite Game
+1996 | Fountains of Wayne | Radiation Vibe
+2003 | Fountains of Wayne | Stacy's Mom | rock
+1996 | Primitive Radio Gods | Standing Outside a Broken Phone Booth with Money in My Hand
+1997 | The Verve | Bitter Sweet Symphony | rock
+1996 | Eels | Novocaine for the Soul
+1998 | Fastball | The Way | rock
+1998 | Harvey Danger | Flagpole Sitta | rock
+1999 | Len | Steal My Sunshine | pop
+1999 | Travis | Why Does It Always Rain on Me?
+2000 | Coldplay | Yellow | rock
+2002 | Coldplay | The Scientist
+2002 | Coldplay | Clocks | rock
+2008 | Coldplay | Viva la Vida | pop
+2011 | Coldplay | Paradise | pop
+2014 | Coldplay | A Sky Full of Stars | dance
+2001 | The Strokes | Last Nite | rock
+2001 | The Strokes | Someday | rock
+2002 | The Vines | Get Free | rock
+2002 | Interpol | Obstacle 1
+2003 | The Postal Service | Such Great Heights | dance
+2003 | Yeah Yeah Yeahs | Maps
+2003 | Jet | Are You Gonna Be My Girl | rock
+2004 | Modest Mouse | Float On | rock
+2004 | Snow Patrol | Run
+2006 | Snow Patrol | Chasing Cars | rock
+2004 | Keane | Somewhere Only We Know | pop
+2004 | Arcade Fire | Rebellion (Lies)
+2010 | Arcade Fire | The Suburbs
+2005 | Arctic Monkeys | I Bet You Look Good on the Dancefloor | rock
+2006 | Arctic Monkeys | When the Sun Goes Down | rock
+2013 | Arctic Monkeys | Why'd You Only Call Me When You're High? | rock
+2004 | Kaiser Chiefs | I Predict a Riot | rock
+2006 | Gnarls Barkley | Crazy | rnb
+2006 | Lily Allen | Smile | pop
+2006 | Peter Bjorn and John | Young Folks
+2007 | Feist | 1234 | pop
+2007 | The Ting Tings | That's Not My Name | pop
+2007 | Rilo Kiley | Silver Lining
+2007 | MGMT | Time to Pretend
+2008 | MGMT | Kids
+2008 | Vampire Weekend | A-Punk
+2008 | The Last Shadow Puppets | The Age of the Understatement
+2008 | Bon Iver | Skinny Love
+2008 | Fleet Foxes | White Winter Hymnal
+2008 | Santigold | L.E.S. Artistes
+2009 | Florence + the Machine | Dog Days Are Over
+2009 | Phoenix | 1901
+2009 | Passion Pit | Sleepyhead | dance
+2009 | Empire of the Sun | Walking on a Dream | dance
+2009 | Kid Cudi | Pursuit of Happiness | hiphop
+2009 | Mumford & Sons | Little Lion Man | country
+2009 | Mumford & Sons | The Cave | country
+2010 | The Black Keys | Tighten Up | rock
+2010 | Two Door Cinema Club | What You Know
+2010 | Foster the People | Pumped Up Kicks | pop
+2011 | Florence + the Machine | Shake It Out
+2011 | Lana Del Rey | Video Games | pop
+2012 | Lana Del Rey | Summertime Sadness | pop
+2011 | Foster the People | Houdini
+2011 | M83 | Midnight City | dance
+2011 | Gym Class Heroes ft. Adam Levine | Stereo Hearts | pop
+2011 | Fun. ft. Janelle Monáe | We Are Young | pop
+2012 | Fun. | Some Nights | pop
+2012 | Of Monsters and Men | Little Talks
+2012 | The Lumineers | Ho Hey | country
+2012 | Phillip Phillips | Home | country
+2012 | Alt-J | Breezeblocks
+2012 | Grimes | Oblivion | dance
+2012 | Tame Impala | Elephant | rock
+2015 | Tame Impala | The Less I Know the Better | dance
+2013 | Vance Joy | Riptide | pop
+2013 | Capital Cities | Safe and Sound | dance
+2013 | American Authors | Best Day of My Life | pop
+2012 | The 1975 | Chocolate | rock
+2013 | The Neighbourhood | Sweater Weather | rock
+2013 | Milky Chance | Stolen Dance | dance
+2014 | Walk the Moon | Shut Up and Dance | pop
+2013 | George Ezra | Budapest | pop
+2018 | George Ezra | Shotgun | pop
+2017 | Portugal. The Man | Feel It Still | rock
+2015 | Halsey | Colors | pop
+2016 | Mitski | Your Best American Girl | rock
+2017 | Cigarettes After Sex | Apocalypse
+2017 | Rex Orange County | Loving Is Easy
+2018 | Mitski | Nobody
+2018 | Hozier | Movement
+2014 | Mac DeMarco | Chamber of Reflection
+2019 | Cage the Elephant | Ready to Let Go | rock
+2019 | Tones and I | Dance Monkey | pop
+2021 | Wet Leg | Chaise Longue | rock
+2022 | Joji | Glimpse of Us
+2022 | Arctic Monkeys | There'd Better Be a Mirrorball
+2017 | Steve Lacy | Dark Red
+2023 | Noah Kahan | Stick Season | country
+2024 | Hozier | Too Sweet | pop
+2022 | Djo | End of Beginning | rock
+2024 | Clairo | Juna
+2024 | Lola Young | Messy | pop

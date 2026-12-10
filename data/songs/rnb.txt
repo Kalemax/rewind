@@ -1,0 +1,191 @@
+# year | artist | title | extra genres  (R&B, soul, funk, Motown)
+1954 | Ray Charles | I Got a Woman
+1959 | Ray Charles | What'd I Say
+1960 | Ray Charles | Georgia on My Mind
+1961 | Ray Charles | Hit the Road Jack
+1960 | Etta James | At Last
+1960 | Chubby Checker | The Twist | rock
+1959 | The Isley Brothers | Shout
+1962 | Booker T. & the M.G.'s | Green Onions
+1962 | The Marvelettes | Please Mr. Postman | pop
+1961 | The Shirelles | Will You Love Me Tomorrow | pop
+1963 | Martha and the Vandellas | Heat Wave
+1964 | Martha and the Vandellas | Dancing in the Street
+1964 | Mary Wells | My Guy
+1964 | The Temptations | My Girl
+1971 | The Temptations | Just My Imagination (Running Away with Me)
+1972 | The Temptations | Papa Was a Rollin' Stone
+1965 | The Supremes | Stop! In the Name of Love | pop
+1966 | The Supremes | You Can't Hurry Love | pop
+1964 | Sam Cooke | A Change Is Gonna Come
+1960 | Sam Cooke | Wonderful World
+1962 | Sam Cooke | Twistin' the Night Away
+1965 | James Brown | I Got You (I Feel Good)
+1965 | James Brown | Papa's Got a Brand New Bag
+1970 | James Brown | Get Up (I Feel Like Being a) Sex Machine
+1965 | The Four Tops | I Can't Help Myself (Sugar Pie Honey Bunch)
+1966 | The Four Tops | Reach Out I'll Be There
+1965 | Wilson Pickett | In the Midnight Hour
+1966 | Wilson Pickett | Land of 1000 Dances
+1966 | Percy Sledge | When a Man Loves a Woman
+1967 | Aretha Franklin | Respect
+1967 | Aretha Franklin | (You Make Me Feel Like) A Natural Woman
+1968 | Aretha Franklin | Think
+1967 | Sam & Dave | Soul Man
+1967 | Marvin Gaye & Tammi Terrell | Ain't No Mountain High Enough
+1968 | Marvin Gaye | I Heard It Through the Grapevine
+1971 | Marvin Gaye | What's Going On
+1973 | Marvin Gaye | Let's Get It On
+1982 | Marvin Gaye | Sexual Healing
+1968 | Otis Redding | (Sittin' On) The Dock of the Bay
+1967 | Jackie Wilson | (Your Love Keeps Lifting Me) Higher and Higher
+1969 | Sly & the Family Stone | Everyday People
+1968 | Sly & the Family Stone | Dance to the Music
+1969 | The Jackson 5 | I Want You Back | pop
+1970 | The Jackson 5 | ABC | pop
+1970 | The Jackson 5 | I'll Be There | pop
+1970 | Stevie Wonder | Signed, Sealed, Delivered I'm Yours
+1972 | Stevie Wonder | Superstition
+1976 | Stevie Wonder | Sir Duke
+1976 | Stevie Wonder | Isn't She Lovely
+1984 | Stevie Wonder | I Just Called to Say I Love You | pop
+1970 | Edwin Starr | War
+1970 | Diana Ross | Ain't No Mountain High Enough
+1980 | Diana Ross | Upside Down | dance
+1980 | Diana Ross | I'm Coming Out | dance
+1971 | Bill Withers | Ain't No Sunshine
+1972 | Bill Withers | Lean on Me
+1972 | Bill Withers | Use Me
+1971 | Al Green | Let's Stay Together
+1972 | The O'Jays | Love Train
+1972 | Curtis Mayfield | Superfly
+1972 | The Spinners | I'll Be Around
+1973 | Roberta Flack | Killing Me Softly with His Song
+1973 | Gladys Knight & the Pips | Midnight Train to Georgia
+1973 | Barry White | I'm Gonna Love You Just a Little More Baby
+1974 | Barry White | You're the First, the Last, My Everything | dance
+1974 | Kool & the Gang | Jungle Boogie
+1980 | Kool & the Gang | Celebration | dance
+1974 | Earth, Wind & Fire | Shining Star
+1978 | Earth, Wind & Fire | September | dance
+1979 | Earth, Wind & Fire | Boogie Wonderland | dance
+1974 | Labelle | Lady Marmalade | dance
+1975 | The Isley Brothers | Fight the Power
+1976 | Wild Cherry | Play That Funky Music | rock
+1976 | Commodores | Brick House
+1977 | Commodores | Easy
+1977 | Thelma Houston | Don't Leave Me This Way | dance
+1977 | Emotions | Best of My Love | dance
+1978 | Chic | Le Freak | dance
+1979 | Chic | Good Times | dance
+1978 | Gloria Gaynor | I Will Survive | dance
+1979 | Sister Sledge | We Are Family | dance
+1979 | McFadden & Whitehead | Ain't No Stoppin' Us Now
+1979 | Donna Summer | Hot Stuff | dance
+1977 | Donna Summer | I Feel Love | dance
+1978 | Village People | Y.M.C.A. | dance
+1975 | KC and the Sunshine Band | That's the Way (I Like It) | dance
+1976 | KC and the Sunshine Band | (Shake, Shake, Shake) Shake Your Booty | dance
+1976 | Rose Royce | Car Wash | dance
+1976 | Lou Rawls | You'll Never Find Another Love like Mine
+1977 | Parliament | Flash Light
+1978 | Rick James | You and I
+1981 | Rick James | Super Freak
+1980 | The Gap Band | Oops Upside Your Head
+1982 | The Gap Band | You Dropped a Bomb on Me
+1984 | Prince | When Doves Cry | pop
+1984 | Prince | Purple Rain | rock
+1986 | Prince | Kiss | pop
+1982 | Prince | 1999 | pop
+1984 | Chaka Khan | I Feel for You
+1983 | Irene Cara | Flashdance... What a Feeling | dance
+1984 | Ray Parker Jr. | Ghostbusters | pop
+1985 | Sade | Smooth Operator
+1984 | Tina Turner | What's Love Got to Do with It | pop
+1989 | Tina Turner | The Best | rock
+1986 | Janet Jackson | Nasty
+1989 | Janet Jackson | Rhythm Nation
+1993 | Janet Jackson | That's the Way Love Goes
+1986 | Anita Baker | Sweet Love
+1977 | Bill Withers | Lovely Day
+1988 | Bobby McFerrin | Don't Worry, Be Happy | pop
+1988 | Bobby Brown | My Prerogative
+1990 | Bell Biv DeVoe | Poison
+1990 | En Vogue | Hold On
+1992 | En Vogue | My Lovin' (You're Never Gonna Get It)
+1991 | Boyz II Men | Motownphilly
+1992 | Boyz II Men | End of the Road
+1994 | Boyz II Men | I'll Make Love to You
+1995 | Boyz II Men & Mariah Carey | One Sweet Day | pop
+1992 | Shanice | I Love Your Smile
+1992 | TLC | Baby-Baby-Baby
+1994 | TLC | Creep
+1994 | TLC | Waterfalls
+1999 | TLC | No Scrubs
+1992 | SWV | Weak
+1994 | Brandy | I Wanna Be Down
+1998 | Brandy & Monica | The Boy Is Mine
+1994 | Aaliyah | Back & Forth
+2000 | Aaliyah | Try Again
+1996 | Toni Braxton | Un-Break My Heart | pop
+1996 | Ginuwine | Pony
+1997 | Usher | You Make Me Wanna...
+2001 | Usher | U Remind Me
+2004 | Usher | Burn
+2010 | Usher ft. Pitbull | DJ Got Us Fallin' in Love | dance
+1997 | Erykah Badu | On & On
+1997 | Next | Too Close
+1999 | Destiny's Child | Bills, Bills, Bills
+1999 | Destiny's Child | Say My Name
+2001 | Destiny's Child | Survivor
+2001 | Destiny's Child | Bootylicious
+1999 | Sisqó | Thong Song
+1999 | Santana ft. The Product G&B | Maria Maria | latin
+2000 | Joe | I Wanna Know
+2000 | Craig David | Fill Me In
+2001 | Alicia Keys | Fallin'
+2003 | Alicia Keys | If I Ain't Got You
+2007 | Alicia Keys | No One
+2001 | Mary J. Blige | Family Affair
+2002 | Ashanti | Foolish
+2003 | Beyoncé ft. Sean Paul | Baby Boy
+2006 | Beyoncé | Irreplaceable
+2011 | Beyoncé | Run the World (Girls) | pop
+2016 | Beyoncé | Formation
+2022 | Beyoncé | Break My Soul | dance
+2024 | Beyoncé | Texas Hold 'Em | country
+2004 | Ciara ft. Petey Pablo | Goodies
+2005 | Mario | Let Me Love You
+2006 | Ne-Yo | So Sick
+2008 | Ne-Yo | Closer | dance
+2007 | Chris Brown | Kiss Kiss
+2007 | Chris Brown | With You
+2007 | T-Pain ft. Akon | Bartender
+2006 | Akon | Smack That | hiphop
+2004 | Akon | Locked Up | hiphop
+2006 | Akon | Don't Matter
+2007 | Timbaland ft. OneRepublic | Apologize | pop
+2009 | Jason Derulo | Whatcha Say | pop
+2015 | Jason Derulo | Want to Want Me | pop
+2010 | Cee Lo Green | Forget You | pop
+2012 | Frank Ocean | Thinkin Bout You
+2012 | Miguel | Adorn
+2013 | Robin Thicke ft. T.I. & Pharrell | Blurred Lines | pop
+2013 | John Legend | All of Me | pop
+2013 | Daft Punk ft. Pharrell Williams | Get Lucky | dance
+2016 | Bruno Mars | That's What I Like
+2017 | SZA | Love Galore
+2022 | SZA | Kill Bill | pop
+2022 | SZA | Snooze
+2017 | Daniel Caesar ft. H.E.R. | Best Part
+2017 | Khalid | Location
+2018 | Khalid & Normani | Love Lies
+2019 | Summer Walker | Girls Need Love
+2021 | Bruno Mars, Anderson .Paak & Silk Sonic | Leave the Door Open
+2020 | Giveon | Heartbreak Anniversary
+2020 | Wizkid ft. Tems | Essence
+2022 | Steve Lacy | Bad Habit | indie
+2023 | Victoria Monét | On My Mama
+2023 | Tyla | Water | dance
+2024 | Tommy Richman | Million Dollar Baby | hiphop
+2024 | Leon Thomas | Mutt
