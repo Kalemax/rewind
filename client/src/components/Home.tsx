@@ -19,11 +19,11 @@ export function Home({ onJoined, toast }: { onJoined: (r: JoinResult) => void; t
     return n;
   };
 
-  const create = () => {
+  const create = (mode: "versus" | "solo") => {
     const n = ready();
     if (!n) return;
     setBusy(true);
-    socket.emit("room:create", n, (r: JoinResult) => {
+    socket.emit("room:create", { name: n, mode }, (r: JoinResult) => {
       setBusy(false);
       onJoined(r);
     });
@@ -52,8 +52,11 @@ export function Home({ onJoined, toast }: { onJoined: (r: JoinResult) => void; t
           <input value={name} maxLength={20} onChange={(e) => setName(e.target.value)} placeholder="e.g. Sam" autoFocus />
         </label>
 
-        <button className="btn primary big" onClick={create} disabled={busy}>
+        <button className="btn primary big" onClick={() => create("versus")} disabled={busy}>
           Create a game
+        </button>
+        <button className="btn big" onClick={() => create("solo")} disabled={busy}>
+          Play solo
         </button>
 
         <div className="divider"><span>or join a friend</span></div>

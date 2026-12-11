@@ -15,6 +15,9 @@ export function RulesSummary({ open }: { open?: boolean }) {
           A tie means overtime: you now need one more card, and the same equal-turns rule applies until there's a clear winner.
         </li>
       </ol>
+      <p className="muted small">
+        Solo mode: one player, no steals. Fill your timeline to the target with as few wrong placements (mistakes) as possible.
+      </p>
     </details>
   );
 }

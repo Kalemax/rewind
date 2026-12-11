@@ -14,6 +14,8 @@ Inspired by the card game Hitster. Rewind is an independent fan project and is n
 6. **Free card.** On your turn, a team with 3 tokens can spend them to have the current song placed in the right spot automatically, with no guess and no steal.
 7. The first team to reach the target number of cards (10 by default) wins, but both teams always get the same number of turns. If the team that went first reaches the target and the other team is one card behind, the other team gets a redemption turn to tie it up (more than one card behind and it's over). A tie after equal turns means overtime: the target goes up by one, and the same rule applies until one team is ahead after equal turns.
 
+**Solo mode.** Pick "Play solo" on the home screen to play alone: fill your timeline to the target number of cards with as few mistakes (wrong placements) as possible. Tokens and the 3-token free card work as usual; there are no steals. Your best score for each target and deck is saved in your browser. Friends can watch with the room code.
+
 Host settings: cards to win, genres, bonus packs (K-Pop, J-Pop and Classical; a pack is always played on its own, with no other genres or packs mixed in, and its songs are never part of "All"), decades, and how long the steal window lasts. While a song plays you can scrub through the 30-second preview or skip ahead 5 seconds.
 
 ## Running locally

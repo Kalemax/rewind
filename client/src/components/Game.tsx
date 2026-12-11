@@ -14,7 +14,13 @@ interface Props {
   clockOffset: React.RefObject<number>;
 }
 
-export function Game({ state, me, onLeave, clockOffset }: Props) {
+export function Game({ state: raw, me, onLeave, clockOffset }: Props) {
+  // Solo: the one team is shown as the player ("You" for the player themself).
+  const solo = raw.mode === "solo";
+  const soloPlayer = raw.players.find((p) => p.team === 0);
+  const state: RoomState = solo
+    ? { ...raw, teams: [{ ...raw.teams[0], name: me.team === 0 ? "You" : (soloPlayer?.name ?? "Player") }, raw.teams[1]] }
+    : raw;
   const { phase, activeTeam, current, steal, reveal, teams, settings } = state;
   const myTeam = me.team;
   const bottom: TeamIndex = myTeam ?? 0;
@@ -79,18 +85,23 @@ export function Game({ state, me, onLeave, clockOffset }: Props) {
         label={
           <div className="tl-header">
             <div className="tl-team">
-              <span className="tl-name">{teams[t].name}</span>
-              <span className="tl-players">
+              <span className="tl-name">{solo ? (me.team === 0 ? "Your timeline" : `${teams[t].name}'s timeline`) : teams[t].name}</span>
+              {!solo && <span className="tl-players">
                 {players.map((p) => (
                   <span key={p.id} className={`pl ${p.connected ? "" : "away"}`}>
                     {p.name}
                     {p.id === me.id ? " (you)" : ""}
                   </span>
                 ))}
-              </span>
+              </span>}
               {t === activeTeam && phase !== "over" && <span className="turn-pill">{t === myTeam ? "your turn" : "their turn"}</span>}
             </div>
             <div className="tl-stats">
+              {solo && (
+                <span className="mistakes" title="Wrong placements">
+                  <b>{teams[t].mistakes}</b> {teams[t].mistakes === 1 ? "mistake" : "mistakes"}
+                </span>
+              )}
               <Tokens count={teams[t].tokens} />
               <span className="score">
                 <b>{teams[t].timeline.length}</b>/{state.target}
@@ -103,7 +114,7 @@ export function Game({ state, me, onLeave, clockOffset }: Props) {
   };
 
   return (
-    <div className={`game phase-${phase}`}>
+    <div className={`game phase-${phase} ${solo ? "solo" : ""}`}>
       <header className="topbar">
         <Logo />
         <div className="topbar-mid">
@@ -125,7 +136,7 @@ export function Game({ state, me, onLeave, clockOffset }: Props) {
         </div>
       </header>
 
-      <section className="board-top">{timelineFor(top, myTeam !== null)}</section>
+      {!solo && <section className="board-top">{timelineFor(top, myTeam !== null)}</section>}
 
       <section className="stage">
         {state.redemption !== null && (phase === "ready" || phase === "placing" || phase === "steal") && (
@@ -356,7 +367,7 @@ function Stage(p: StageProps) {
             )}
             {me.team !== null && (
               <button className="btn primary" onClick={() => emit("turn:next")}>
-                {state.winner !== null ? "See the winner" : "Next turn"}
+                {state.winner !== null ? (state.mode === "solo" ? "See your result" : "See the winner") : state.mode === "solo" ? "Next song" : "Next turn"}
               </button>
             )}
           </div>
@@ -401,7 +412,56 @@ function Countdown({ deadline, total, offset }: { deadline: number; total: numbe
   );
 }
 
+function soloBestKey(s: RoomState["settings"]) {
+  const deck = s.pack ?? ([...s.genres].sort().join("+") || "all");
+  const decades = [...s.decades].sort().join("+") || "all";
+  return `rewind:solo-best:${s.cardsToWin}:${deck}:${decades}`;
+}
+
+function SoloOver({ state, me }: { state: RoomState; me: PublicPlayer }) {
+  const team = state.teams[0];
+  const mine = me.team === 0;
+  // Personal best (fewest mistakes) for this target and deck, kept in this browser.
+  const [best] = useState(() => {
+    if (!mine) return null;
+    const key = soloBestKey(state.settings);
+    const prev = localStorage.getItem(key);
+    const prevBest = prev === null ? null : Number(prev);
+    const isNew = prevBest === null || team.mistakes < prevBest;
+    if (isNew) localStorage.setItem(key, String(team.mistakes));
+    return { prevBest, isNew };
+  });
+  const m = team.mistakes;
+  return (
+    <div className="stage-inner game-over">
+      <div className="trophy">{m === 0 ? "🏆" : "🎶"}</div>
+      <h2>{m === 0 ? "Flawless!" : "Timeline complete!"}</h2>
+      <div className="solo-result">
+        {mine ? "You" : team.name} built a timeline of <b>{team.timeline.length}</b> cards with <b>{m}</b> {m === 1 ? "mistake" : "mistakes"}.
+      </div>
+      {best && (
+        <div className={best.isNew && best.prevBest !== null ? "good" : "muted"}>
+          {best.prevBest === null
+            ? "That's your first score with these settings."
+            : best.isNew
+              ? `New personal best! (was ${best.prevBest})`
+              : `Your best with these settings: ${best.prevBest} ${best.prevBest === 1 ? "mistake" : "mistakes"}.`}
+        </div>
+      )}
+      {me.isHost ? (
+        <div className="btn-row">
+          <button className="btn primary" onClick={() => emit("game:start")}>Play again</button>
+          <button className="btn ghost" onClick={() => emit("game:lobby")}>Back to lobby</button>
+        </div>
+      ) : (
+        <div className="muted">Waiting for the next game…</div>
+      )}
+    </div>
+  );
+}
+
 function GameOver({ state, me }: { state: RoomState; me: PublicPlayer }) {
+  if (state.mode === "solo") return <SoloOver state={state} me={me} />;
   const w = state.winner;
   const won = w !== null && me.team === w;
   return (

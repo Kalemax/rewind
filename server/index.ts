@@ -62,8 +62,11 @@ io.on("connection", (socket: Socket) => {
     return { ok: true, code: room.code, playerId, token };
   };
 
-  socket.on("room:create", (name: string, ack: (r: JoinResult) => void) => {
-    const room = new Room(newCode(), broadcast);
+  // Payload: a name (versus game), or { name, mode } for a solo game.
+  socket.on("room:create", (payload: string | { name: string; mode?: string }, ack: (r: JoinResult) => void) => {
+    const name = typeof payload === "string" ? payload : payload?.name;
+    const mode = typeof payload === "object" && payload?.mode === "solo" ? "solo" : "versus";
+    const room = new Room(newCode(), broadcast, mode);
     rooms.set(room.code, room);
     const p = room.addPlayer(String(name ?? ""), socket.id);
     ack?.(enter(room, p.id, p.token));

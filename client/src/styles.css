@@ -353,3 +353,12 @@ input:focus { border-color: var(--accent); box-shadow: 0 0 0 3px rgba(255, 106, 
 .topbar-right { display: flex; align-items: center; gap: 0.6rem; }
 .overtime-pill { color: #ffc43d; font-weight: 600; font-size: 0.85rem; white-space: nowrap; padding: 0.2rem 0.6rem; border: 1px solid rgba(255, 196, 61, 0.5); border-radius: 999px; }
 .verdict.overtime { color: #ffc43d; }
+
+/* ---------- solo ---------- */
+.game.solo { grid-template-rows: auto 1fr auto; }
+.mistakes { font-size: 0.95rem; color: var(--muted); }
+.mistakes b { font-size: 1.1rem; color: #ff7b7b; }
+.solo-intro { padding: 1.1rem 1.4rem; }
+.solo-intro h3 { margin: 0 0 0.4rem; }
+.solo-intro p { margin: 0; }
+.solo-result { font-size: 1.15rem; }

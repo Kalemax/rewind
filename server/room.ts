@@ -14,6 +14,7 @@ import {
   type TeamIndex,
   type TeamState,
   type CurrentTurn,
+  type Mode,
 } from "../shared/types.ts";
 import { filterSongs, getPreview } from "./library.ts";
 
@@ -110,12 +111,16 @@ export class Room {
   private stealTimer: NodeJS.Timeout | null = null;
   private busy = false; // guards async song loading
 
-  constructor(code: string, private onChange: (room: Room) => void) {
+  constructor(
+    code: string,
+    private onChange: (room: Room) => void,
+    readonly mode: Mode = "versus",
+  ) {
     this.code = code;
   }
 
   private blankTeam(i: number): TeamState {
-    return { name: i === 0 ? "Team Sunset" : "Team Midnight", tokens: START_TOKENS, timeline: [] };
+    return { name: i === 0 ? "Team Sunset" : "Team Midnight", tokens: START_TOKENS, timeline: [], mistakes: 0 };
   }
 
   // ---------------------------------------------------------------- players
@@ -129,8 +134,11 @@ export class Room {
       socketId,
       joinedAt: Date.now(),
     };
-    // Auto-assign to the emptier team while in the lobby.
-    if (this.phase === "lobby") {
+    if (this.mode === "solo") {
+      // Solo: the first player plays, anyone else who joins just watches.
+      if (this.teamPlayers(0).length === 0) p.team = 0;
+    } else if (this.phase === "lobby") {
+      // Auto-assign to the emptier team while in the lobby.
       const sizes = [0, 1].map((t) => this.teamPlayers(t as TeamIndex).length);
       const t: TeamIndex = sizes[1] < sizes[0] ? 1 : 0;
       if (sizes[t] < MAX_TEAM_SIZE) p.team = t;
@@ -192,6 +200,7 @@ export class Room {
     if (this.phase !== "lobby") return this.fail("Teams are locked once the game starts.");
     const p = this.player(playerId);
     if (!p) return;
+    if (this.mode === "solo" && team !== null) return this.fail("This is a solo game: only the host plays.");
     if (team !== null && this.teamPlayers(team).filter((x) => x !== p).length >= MAX_TEAM_SIZE)
       return this.fail("That team is full (max 2 players).");
     p.team = team;
@@ -224,8 +233,8 @@ export class Room {
   start(playerId: string) {
     if (playerId !== this.hostId) return this.fail("Only the host can start the game.");
     if (this.phase !== "lobby" && this.phase !== "over") return;
-    if (this.teamPlayers(0).length === 0 || this.teamPlayers(1).length === 0)
-      return this.fail("Both teams need at least one player.");
+    if (this.mode === "solo" ? this.teamPlayers(0).length === 0 : this.teamPlayers(0).length === 0 || this.teamPlayers(1).length === 0)
+      return this.fail(this.mode === "solo" ? "Nobody is playing this solo game." : "Both teams need at least one player.");
     const pool = filterSongs(this.settings);
     if (pool.length < this.settings.cardsToWin * 2 + 20)
       return this.fail(`Only ${pool.length} songs match those filters. Pick more genres or decades.`);
@@ -236,6 +245,22 @@ export class Room {
       { ...this.blankTeam(0), name: this.teams[0].name },
       { ...this.blankTeam(1), name: this.teams[1].name },
     ];
+    if (this.mode === "solo") {
+      this.teams[0].timeline = [toCard(this.draw()!)];
+      this.activeTeam = 0;
+      this.startTeam = 0;
+      this.target = this.settings.cardsToWin;
+      this.redemption = null;
+      this.turn = 1;
+      this.winner = null;
+      this.reveal = null;
+      this.steal = null;
+      this.current = null;
+      this.phase = "ready";
+      this.touch();
+      void this.prefetch();
+      return;
+    }
     // Each team starts with one revealed card. Different years make "who starts" unambiguous.
     const a = this.draw()!;
     let b = this.draw()!;
@@ -437,6 +462,7 @@ export class Room {
     const card = toCard(song, cover);
     const activeIndex = placedIndex ?? 0;
     const activeCorrect = fits(tl, activeIndex, song.year);
+    if (!activeCorrect) this.teams[active].mistakes += 1;
 
     const titleCorrect = titleMatches(this.pendingGuess.title, song.title);
     const artistCorrect = artistMatches(this.pendingGuess.artist, song.artist, { surname: song.genres.includes("classical") });
@@ -477,6 +503,12 @@ export class Room {
 
   private finishReveal() {
     this.steal = null;
+    if (this.mode === "solo") {
+      this.winner = this.teams[0].timeline.length >= this.settings.cardsToWin ? 0 : null;
+      this.phase = "reveal";
+      this.touch();
+      return;
+    }
     const end = decideTurnEnd(
       [this.teams[0].timeline.length, this.teams[1].timeline.length],
       this.target,
@@ -496,7 +528,7 @@ export class Room {
     if (this.winner !== null) {
       this.phase = "over";
     } else {
-      this.activeTeam = this.activeTeam === 0 ? 1 : 0;
+      if (this.mode !== "solo") this.activeTeam = this.activeTeam === 0 ? 1 : 0;
       this.turn += 1;
       this.phase = "ready";
     }
@@ -519,6 +551,7 @@ export class Room {
   publicState(): RoomState {
     return {
       code: this.code,
+      mode: this.mode,
       phase: this.phase,
       settings: this.settings,
       players: this.players.map((p) => ({

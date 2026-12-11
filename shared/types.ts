@@ -1,6 +1,8 @@
 import type { GenreId } from "./songs.ts";
 
 export type TeamIndex = 0 | 1;
+/** versus: two teams (1v1 / 2v2). solo: one player builds a timeline with as few mistakes as possible. */
+export type Mode = "versus" | "solo";
 export type Phase = "lobby" | "ready" | "placing" | "steal" | "reveal" | "over";
 
 /** A song card whose details are public (already revealed). */
@@ -24,6 +26,8 @@ export interface TeamState {
   name: string;
   tokens: number;
   timeline: Card[]; // always sorted by year
+  /** Wrong placements so far (the score in solo mode). */
+  mistakes: number;
 }
 
 export interface Settings {
@@ -75,6 +79,7 @@ export interface RevealState {
 
 export interface RoomState {
   code: string;
+  mode: Mode;
   phase: Phase;
   settings: Settings;
   players: PublicPlayer[];

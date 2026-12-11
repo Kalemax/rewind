@@ -79,5 +79,35 @@ async function game(cardsToWin: number) {
   await g.turn(true); // 1-3
   assert(g.room.phase === "over" && g.room.winner === g.second, `second team reaches 3 with equal turns: it wins (${g.score()})`);
 }
+// ---- solo mode ----
+{
+  const room = new Room("SOLO", () => {}, "solo");
+  room.settings.cardsToWin = 3;
+  const me = room.addPlayer("Solo", "sock-s");
+  const watcher = room.addPlayer("Watcher", "sock-w");
+  assert(me.team === 0 && watcher.team === null, "solo: the first player plays, others watch");
+  assert(typeof room.setTeam(watcher.id, 1) === "string" && watcher.team === null, "solo: watchers can't join a team");
+  room.start(me.id);
+  assert(room.phase === "ready" && room.teams[0].timeline.length === 1 && room.teams[1].timeline.length === 0, "solo: one starting card");
+  const turn = async (right: boolean) => {
+    await room.play(me.id);
+    if (room.phase !== "placing" || !room.current) throw new Error("song didn't load");
+    const tl = room.teams[0].timeline;
+    const year = room.current.song.year;
+    const index = Array.from({ length: tl.length + 1 }, (_, i) => i).find((i) => fits(tl, i, year) === right);
+    if (index === undefined) return turn(right);
+    room.teams[1].tokens = 5; // even with tokens on the empty side, there is nobody to steal
+    room.confirm(me.id, index);
+    if ((room.phase as string) !== "reveal") throw new Error(`expected reveal, got ${room.phase}`);
+    room.next(me.id);
+  };
+  await turn(true);
+  await turn(false);
+  assert(room.activeTeam === 0 && room.teams[0].mistakes === 1 && room.teams[0].timeline.length === 2, "solo: a wrong placement counts as a mistake, no steal");
+  await turn(false);
+  await turn(true);
+  assert(room.phase === "over" && room.winner === 0 && room.teams[0].mistakes === 2 && room.teams[0].timeline.length === 3, "solo: game ends at the target with 2 mistakes");
+}
+
 console.log("\nRules test passed.");
 process.exit(0);
