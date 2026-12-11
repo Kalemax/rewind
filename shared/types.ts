@@ -28,8 +28,10 @@ export interface TeamState {
 
 export interface Settings {
   cardsToWin: number;
-  genres: GenreId[]; // empty = all
-  decades: number[]; // e.g. [1980, 1990]; empty = all
+  genres: GenreId[]; // standard genres; empty = all of them
+  bonus: GenreId[]; // bonus packs (K-pop, J-pop, classical) added on top
+  bonusOnly: boolean; // play only the bonus packs, no standard genres
+  decades: number[]; // e.g. [1980, 1990]; 0 = before 1950; empty = all
   stealSeconds: number;
 }
 
@@ -59,6 +61,8 @@ export interface RevealState {
   titleCorrect: boolean;
   artistCorrect: boolean;
   tokenEarned: boolean;
+  /** The active team spent tokens to have the card placed for them. */
+  bought: boolean;
   steal: { index: number; correct: boolean; team: TeamIndex } | null;
   /** Who ended up with the card. */
   cardTo: TeamIndex | null;
@@ -81,6 +85,9 @@ export interface RoomState {
 }
 
 export const MAX_TOKENS = 5;
+export const START_TOKENS = 1;
+/** Tokens a team can spend on its turn to have the song placed correctly for free. */
+export const BUY_COST = 3;
 
 export interface JoinResult {
   ok: boolean;

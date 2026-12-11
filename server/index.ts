@@ -113,6 +113,7 @@ io.on("connection", (socket: Socket) => {
   action("turn:move", ({ room, playerId }, index: number | null) => room.move(playerId, index === null ? null : Number(index)));
   action("turn:confirm", ({ room, playerId }, index: number, title: string, artist: string) =>
     room.confirm(playerId, Number(index), String(title ?? ""), String(artist ?? "")));
+  action("turn:buy", ({ room, playerId }) => room.buyCard(playerId));
   action("steal:confirm", ({ room, playerId }, index: number) => room.commitSteal(playerId, Number(index)));
   action("steal:pass", ({ room, playerId }) => room.passSteal(playerId));
   action("turn:next", ({ room, playerId }) => room.next(playerId));

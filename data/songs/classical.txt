@@ -1,0 +1,98 @@
+# Bonus pack: never part of the normal deck.
+# year (composed) | composer | piece | extra genres | deezer search (words that must all appear in the recording's title)
+1680 | Johann Pachelbel | Canon in D | | Canon
+1704 | Johann Sebastian Bach | Toccata and Fugue in D Minor | | #2871579
+1720 | Johann Sebastian Bach | Cello Suite No. 1 | | Cello Suite No. 1 Prelude
+1721 | Johann Sebastian Bach | Brandenburg Concerto No. 3 | | #2448584485
+1723 | Johann Sebastian Bach | Jesu, Joy of Man's Desiring | | Jesu Joy of Man's Desiring
+1730 | Johann Sebastian Bach | Air on the G String | | Suite No. 3 Air
+1725 | Antonio Vivaldi | The Four Seasons: Spring | | Spring Allegro
+1725 | Antonio Vivaldi | The Four Seasons: Summer | | Summer Presto
+1725 | Antonio Vivaldi | The Four Seasons: Winter | | Winter Allegro non molto
+1717 | George Frideric Handel | Water Music: Alla Hornpipe | | Hornpipe
+1741 | George Frideric Handel | Hallelujah Chorus | | Hallelujah
+1749 | George Frideric Handel | Music for the Royal Fireworks | | Royal Fireworks
+1771 | Luigi Boccherini | Minuet | | Minuet
+1783 | Wolfgang Amadeus Mozart | Rondo alla Turca | | Alla Turca
+1786 | Wolfgang Amadeus Mozart | The Marriage of Figaro: Overture | | Figaro Overture
+1787 | Wolfgang Amadeus Mozart | Eine kleine Nachtmusik | | Eine kleine Nachtmusik Allegro
+1788 | Wolfgang Amadeus Mozart | Symphony No. 40 | | Symphony No. 40 Molto allegro
+1788 | Wolfgang Amadeus Mozart | Piano Sonata No. 16 | | Piano Sonata No. 16 Allegro
+1791 | Wolfgang Amadeus Mozart | Queen of the Night Aria | | Der Hölle Rache
+1791 | Wolfgang Amadeus Mozart | Requiem: Lacrimosa | | Lacrimosa
+1791 | Joseph Haydn | Surprise Symphony | | Symphony No. 94
+1798 | Ludwig van Beethoven | Pathétique Sonata | | #2378487925
+1801 | Ludwig van Beethoven | Moonlight Sonata | | Moonlight Adagio sostenuto
+1808 | Ludwig van Beethoven | Symphony No. 5 | | Symphony No. 5 Allegro con brio
+1810 | Ludwig van Beethoven | Für Elise | | Für Elise
+1824 | Ludwig van Beethoven | Ode to Joy | | Ode to Joy
+1816 | Gioachino Rossini | The Barber of Seville: Overture | | Barbiere Overture
+1829 | Gioachino Rossini | William Tell Overture | | Tell Overture
+1817 | Niccolò Paganini | Caprice No. 24 | | Caprice No. 24
+1825 | Franz Schubert | Ave Maria | | #2171773147
+1828 | Franz Schubert | Serenade | | Ständchen
+1831 | Frédéric Chopin | Nocturne Op. 9 No. 2 | | Nocturne Op. 9 No. 2
+1831 | Frédéric Chopin | Revolutionary Étude | | #4071283481
+1838 | Frédéric Chopin | Raindrop Prelude | | Op. 28 No. 15
+1842 | Frédéric Chopin | Heroic Polonaise | | Polonaise Op. 53
+1847 | Frédéric Chopin | Minute Waltz | | #66602648
+1838 | Robert Schumann | Träumerei | | Träumerei
+1842 | Felix Mendelssohn | Wedding March | | Wedding March
+1847 | Franz Liszt | Hungarian Rhapsody No. 2 | | Hungarian Rhapsody No. 2
+1850 | Franz Liszt | Liebestraum No. 3 | | Liebestraum
+1848 | Johann Strauss I | Radetzky March | | Radetzky
+1848 | Richard Wagner | Bridal Chorus | | #82564302
+1856 | Richard Wagner | Ride of the Valkyries | | Ride of the Valkyries
+1851 | Giuseppe Verdi | La donna è mobile | | La donna è mobile
+1853 | Giuseppe Verdi | Brindisi (La traviata) | | Libiamo
+1871 | Giuseppe Verdi | Aida: Triumphal March | | Aida Triumphal March
+1858 | Jacques Offenbach | Can-Can | | Can Can
+1866 | Johann Strauss II | The Blue Danube | | #4152842
+1868 | Johannes Brahms | Lullaby | | Wiegenlied
+1869 | Johannes Brahms | Hungarian Dance No. 5 | | Hungarian Dance No. 5
+1868 | Edvard Grieg | Piano Concerto in A Minor | | Piano Concerto in A Minor
+1875 | Edvard Grieg | In the Hall of the Mountain King | | Hall of the Mountain King
+1875 | Edvard Grieg | Morning Mood | | Morning Mood
+1874 | Modest Mussorgsky | The Great Gate of Kiev | | Great Gate of Kiev
+1874 | Camille Saint-Saëns | Danse macabre | | Danse macabre
+1886 | Camille Saint-Saëns | The Swan | | Cygne
+1875 | Georges Bizet | Habanera (Carmen) | | Habanera
+1875 | Georges Bizet | Toreador Song (Carmen) | | Toreador
+1875 | Pyotr Ilyich Tchaikovsky | Piano Concerto No. 1 | | #67230565
+1876 | Pyotr Ilyich Tchaikovsky | Swan Lake | | Swan Lake Scene
+1880 | Pyotr Ilyich Tchaikovsky | 1812 Overture | | 1812 Overture
+1892 | Pyotr Ilyich Tchaikovsky | Dance of the Sugar Plum Fairy | | Sugar Plum Fairy
+1892 | Pyotr Ilyich Tchaikovsky | Waltz of the Flowers | | Waltz of the Flowers
+1883 | Léo Delibes | Flower Duet | | Flower Duet
+1887 | Gabriel Fauré | Pavane | | Pavane Op. 50
+1888 | Erik Satie | Gymnopédie No. 1 | | Gymnopédie No. 1
+1888 | Nikolai Rimsky-Korsakov | Scheherazade | | #6953014
+1900 | Nikolai Rimsky-Korsakov | Flight of the Bumblebee | | Flight of the Bumblebee
+1890 | Claude Debussy | Clair de lune | | Clair de lune
+1894 | Claude Debussy | Prelude to the Afternoon of a Faun | | Faune
+1890 | Pietro Mascagni | Cavalleria rusticana: Intermezzo | | Cavalleria rusticana Intermezzo
+1893 | Antonín Dvořák | New World Symphony | | Symphony No. 9 New World
+1894 | Jules Massenet | Méditation (Thaïs) | | Méditation
+1896 | Richard Strauss | Also sprach Zarathustra | | Also sprach Zarathustra
+1899 | Edward Elgar | Nimrod | | Nimrod
+1901 | Edward Elgar | Pomp and Circumstance March No. 1 | | Pomp and Circumstance
+1899 | Maurice Ravel | Pavane for a Dead Princess | | Pavane
+1928 | Maurice Ravel | Boléro | | Boléro
+1901 | Sergei Rachmaninoff | Piano Concerto No. 2 | | Piano Concerto No. 2
+1934 | Sergei Rachmaninoff | Rhapsody on a Theme of Paganini | | Rhapsody on a Theme of Paganini Variation 18
+1902 | Scott Joplin | The Entertainer | | Entertainer
+1904 | Giacomo Puccini | Un bel dì | | Un bel dì
+1918 | Giacomo Puccini | O mio babbino caro | | O mio babbino caro
+1926 | Giacomo Puccini | Nessun dorma | | Nessun dorma
+1910 | Igor Stravinsky | The Firebird: Infernal Dance | | Firebird Infernal
+1913 | Igor Stravinsky | The Rite of Spring | | Rite of Spring
+1914 | Gustav Holst | Mars, the Bringer of War | | Mars Bringer of War
+1914 | Gustav Holst | Jupiter, the Bringer of Jollity | | Jupiter Bringer of Jollity
+1924 | George Gershwin | Rhapsody in Blue | | Rhapsody in Blue
+1935 | Sergei Prokofiev | Dance of the Knights | | Dance of the Knights
+1936 | Sergei Prokofiev | Peter and the Wolf | | Peter and the Wolf
+1936 | Carl Orff | O Fortuna | | O Fortuna
+1936 | Samuel Barber | Adagio for Strings | | Adagio for Strings
+1942 | Aram Khachaturian | Sabre Dance | | Sabre Dance
+1942 | Aaron Copland | Fanfare for the Common Man | | Fanfare for the Common Man
+1944 | Aaron Copland | Appalachian Spring: Simple Gifts | | #65786009

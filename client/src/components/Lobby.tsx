@@ -1,11 +1,11 @@
 import { useState } from "react";
-import { GENRES, type GenreId } from "../../../shared/songs.ts";
+import { BONUS_GENRES, GENRES, STANDARD_GENRES, type GenreId } from "../../../shared/songs.ts";
 import type { PublicPlayer, RoomState, TeamIndex } from "../../../shared/types.ts";
 import { emit } from "../socket.ts";
 import { Logo } from "./Logo.tsx";
 import { RulesSummary } from "./Rules.tsx";
 
-const DECADES = [1950, 1960, 1970, 1980, 1990, 2000, 2010, 2020];
+const DECADES = [0, 1950, 1960, 1970, 1980, 1990, 2000, 2010, 2020];
 const TARGETS = [5, 8, 10, 12, 15];
 const STEAL_TIMES = [10, 20, 30, 45];
 
@@ -26,7 +26,12 @@ export function Lobby({ state, me, onLeave }: { state: RoomState; me: PublicPlay
   };
 
   const toggleGenre = (g: GenreId) =>
-    emit("settings:update", { genres: s.genres.includes(g) ? s.genres.filter((x) => x !== g) : [...s.genres, g] });
+    emit("settings:update", { genres: s.genres.includes(g) ? s.genres.filter((x) => x !== g) : [...s.genres, g], bonusOnly: false });
+  const toggleBonus = (g: GenreId) => {
+    const bonus = s.bonus.includes(g) ? s.bonus.filter((x) => x !== g) : [...s.bonus, g];
+    emit("settings:update", bonus.length ? { bonus } : { bonus, bonusOnly: false });
+  };
+  const standardOff = s.bonusOnly && s.bonus.length > 0;
   const toggleDecade = (d: number) =>
     emit("settings:update", { decades: s.decades.includes(d) ? s.decades.filter((x) => x !== d) : [...s.decades, d] });
 
@@ -83,14 +88,34 @@ export function Lobby({ state, me, onLeave }: { state: RoomState; me: PublicPlay
         </div>
 
         <div className="setting">
-          <div className="label">Genres <span className="muted small">{s.genres.length === 0 ? "· all" : ""}</span></div>
-          <div className="chips">
-            <button className={`chip ${s.genres.length === 0 ? "on" : ""}`} disabled={!host} onClick={() => emit("settings:update", { genres: [] })}>All</button>
-            {(Object.keys(GENRES) as GenreId[]).map((g) => (
+          <div className="label">
+            Genres <span className="muted small">{standardOff ? "· off (bonus packs only)" : s.genres.length === 0 ? "· all" : ""}</span>
+          </div>
+          <div className={`chips ${standardOff ? "dimmed" : ""}`}>
+            <button className={`chip ${s.genres.length === 0 ? "on" : ""}`} disabled={!host} onClick={() => emit("settings:update", { genres: [], bonusOnly: false })}>All</button>
+            {STANDARD_GENRES.map((g) => (
               <button key={g} className={`chip ${s.genres.includes(g) ? "on" : ""}`} disabled={!host} onClick={() => toggleGenre(g)}>
                 {GENRES[g]}
               </button>
             ))}
+          </div>
+        </div>
+
+        <div className="setting">
+          <div className="label">
+            Bonus packs <span className="muted small">· not part of “All”, added only when picked</span>
+          </div>
+          <div className="chips">
+            {BONUS_GENRES.map((g) => (
+              <button key={g} className={`chip bonus ${s.bonus.includes(g) ? "on" : ""}`} disabled={!host} onClick={() => toggleBonus(g)}>
+                {GENRES[g]}
+              </button>
+            ))}
+            {s.bonus.length > 0 && (
+              <button className={`chip ${s.bonusOnly ? "on" : ""}`} disabled={!host} onClick={() => emit("settings:update", { bonusOnly: !s.bonusOnly })}>
+                Only bonus packs
+              </button>
+            )}
           </div>
         </div>
 
@@ -100,7 +125,7 @@ export function Lobby({ state, me, onLeave }: { state: RoomState; me: PublicPlay
             <button className={`chip ${s.decades.length === 0 ? "on" : ""}`} disabled={!host} onClick={() => emit("settings:update", { decades: [] })}>All</button>
             {DECADES.map((d) => (
               <button key={d} className={`chip ${s.decades.includes(d) ? "on" : ""}`} disabled={!host} onClick={() => toggleDecade(d)}>
-                {String(d).slice(2)}s
+                {d === 0 ? "Before 1950" : `${String(d).slice(2)}s`}
               </button>
             ))}
           </div>

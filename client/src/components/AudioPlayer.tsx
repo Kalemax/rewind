@@ -5,16 +5,20 @@ export function AudioPlayer({ playId, url, onBroken }: { playId: number; url: st
   const audio = useRef<HTMLAudioElement | null>(null);
   const [playing, setPlaying] = useState(false);
   const [blocked, setBlocked] = useState(false);
-  const [progress, setProgress] = useState(0);
+  const [time, setTime] = useState(0);
+  const [duration, setDuration] = useState(30);
   const [volume, setVolume] = useState(() => Number(localStorage.getItem("rewind:volume") ?? 0.8));
 
   useEffect(() => {
     const a = new Audio(url);
     a.volume = volume;
     audio.current = a;
-    setProgress(0);
+    setTime(0);
     setBlocked(false);
-    const onTime = () => setProgress(a.duration ? a.currentTime / a.duration : 0);
+    const onTime = () => {
+      setTime(a.currentTime);
+      if (a.duration && Number.isFinite(a.duration)) setDuration(a.duration);
+    };
     const onPlay = () => {
       setPlaying(true);
       setBlocked(false);
@@ -22,6 +26,7 @@ export function AudioPlayer({ playId, url, onBroken }: { playId: number; url: st
     const onPause = () => setPlaying(false);
     const onError = () => onBroken?.();
     a.addEventListener("timeupdate", onTime);
+    a.addEventListener("loadedmetadata", onTime);
     a.addEventListener("play", onPlay);
     a.addEventListener("pause", onPause);
     a.addEventListener("ended", onPause);
@@ -38,6 +43,7 @@ export function AudioPlayer({ playId, url, onBroken }: { playId: number; url: st
       cancelled = true;
       a.pause();
       a.removeEventListener("timeupdate", onTime);
+      a.removeEventListener("loadedmetadata", onTime);
       a.removeEventListener("play", onPlay);
       a.removeEventListener("pause", onPause);
       a.removeEventListener("ended", onPause);
@@ -70,6 +76,20 @@ export function AudioPlayer({ playId, url, onBroken }: { playId: number; url: st
     void a.play();
   };
 
+  /** Jump to a point in the preview (each player controls their own audio). */
+  const seek = (to: number) => {
+    const a = audio.current;
+    if (!a) return;
+    const t = Math.min(Math.max(0, to), Math.max(0, duration - 0.25));
+    a.currentTime = t;
+    setTime(t);
+    if (a.paused) {
+      setBlocked(false);
+      void a.play();
+    }
+  };
+
+  const progress = duration ? Math.min(1, time / duration) : 0;
   const R = 64;
   const C = 2 * Math.PI * R;
 
@@ -85,6 +105,20 @@ export function AudioPlayer({ playId, url, onBroken }: { playId: number; url: st
           <div className="label-center">{playing ? <PauseIcon /> : <PlayIcon />}</div>
         </div>
       </button>
+      <div className="seek">
+        <button className="btn ghost small" onClick={() => seek(time - 5)} title="Back 5 seconds" aria-label="Back 5 seconds">−5s</button>
+        <input
+          type="range"
+          min={0}
+          max={duration}
+          step={0.1}
+          value={Math.min(time, duration)}
+          onChange={(e) => seek(Number(e.target.value))}
+          aria-label="Position in the song"
+        />
+        <button className="btn ghost small" onClick={() => seek(time + 5)} title="Skip ahead 5 seconds" aria-label="Skip ahead 5 seconds">+5s</button>
+        <span className="seek-time">{fmt(time)} / {fmt(duration)}</span>
+      </div>
       <div className="player-controls">
         {blocked && <button className="btn primary small" onClick={toggle}>Tap to listen</button>}
         <button className="btn ghost small" onClick={replay} title="Replay from the start">↺ Replay</button>
@@ -95,6 +129,11 @@ export function AudioPlayer({ playId, url, onBroken }: { playId: number; url: st
       </div>
     </div>
   );
+}
+
+function fmt(sec: number) {
+  const s = Math.max(0, Math.floor(sec));
+  return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`;
 }
 
 export function PlayIcon() {

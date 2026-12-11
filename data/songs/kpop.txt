@@ -1,0 +1,130 @@
+# Bonus pack: never part of the normal deck.
+# year | artist | title | extra genres | deezer search (optional, when Deezer's title differs)
+2002 | BoA | No.1
+2007 | Wonder Girls | Tell Me
+2008 | Wonder Girls | Nobody
+2007 | Girls' Generation | Into the New World | | #728204112
+2009 | Girls' Generation | Gee
+2011 | Girls' Generation | The Boys
+2008 | TVXQ | Mirotic | | #728457722
+2009 | 2NE1 | I Don't Care
+2011 | 2NE1 | I Am the Best
+2007 | BIGBANG | Lies
+2008 | BIGBANG | Haru Haru
+2012 | BIGBANG | Fantastic Baby
+2015 | BIGBANG | Bang Bang Bang | | #1385115732
+2014 | Taeyang | Eyes, Nose, Lips | | #1385024682
+2009 | Brown Eyed Girls | Abracadabra
+2010 | miss A | Bad Girl Good Girl
+2011 | T-ara | Roly-Poly
+2014 | SISTAR | Touch My Body
+2011 | f(x) | Hot Summer
+2008 | SHINee | Replay | | #728384442
+2010 | SHINee | Lucifer
+2013 | SHINee | Everybody
+2010 | IU | Good Day | | 좋은 날
+2017 | IU | Palette
+2020 | IU ft. SUGA | Eight
+2021 | IU | Lilac
+2012 | Psy | Gangnam Style
+2013 | Psy | Gentleman
+2022 | Psy ft. SUGA | That That
+2013 | Crayon Pop | Bar Bar Bar
+2013 | EXO | Growl | | #728203702
+2014 | EXO | Overdose | | #728590802
+2015 | EXO | Call Me Baby
+2017 | EXO | Ko Ko Bop
+2015 | Taeyeon | I
+2014 | Red Velvet | Happiness | | #728731772
+2015 | Red Velvet | Dumb Dumb
+2017 | Red Velvet | Red Flavor | | #728157542
+2018 | Red Velvet | Bad Boy
+2019 | Red Velvet | Psycho
+2015 | TWICE | Like Ooh-Ahh
+2016 | TWICE | Cheer Up
+2016 | TWICE | TT
+2017 | TWICE | Likey
+2018 | TWICE | What Is Love?
+2019 | TWICE | Fancy
+2020 | TWICE | I Can't Stop Me
+2021 | TWICE | The Feels
+2016 | GFRIEND | Rough
+2016 | GOT7 | Hard Carry
+2016 | Seventeen | Very Nice
+2022 | Seventeen | Hot
+2023 | Seventeen | Super
+2017 | Monsta X | Dramarama
+2017 | Sunmi | Gashina
+2017 | Wanna One | Energetic
+2018 | iKON | Love Scenario | | #1385129042
+2018 | MAMAMOO | Starry Night
+2019 | MAMAMOO | HIP
+2016 | BLACKPINK | Whistle
+2016 | BLACKPINK | Boombayah
+2017 | BLACKPINK | As If It's Your Last
+2018 | BLACKPINK | Ddu-Du Ddu-Du
+2019 | BLACKPINK | Kill This Love
+2020 | BLACKPINK | How You Like That
+2020 | BLACKPINK & Selena Gomez | Ice Cream
+2022 | BLACKPINK | Pink Venom
+2022 | BLACKPINK | Shut Down
+2018 | Jennie | Solo
+2024 | Jennie | Mantra
+2025 | Jennie | Like Jennie
+2021 | Lisa | Money
+2024 | Lisa | Rockstar
+2023 | Jisoo | Flower
+2024 | Rosé & Bruno Mars | APT.
+2015 | BTS | I Need U
+2016 | BTS | Burning Up (Fire) | | #1576169622
+2016 | BTS | Blood Sweat & Tears
+2017 | BTS | Spring Day
+2017 | BTS | DNA
+2018 | BTS | Fake Love
+2018 | BTS | Idol
+2019 | BTS ft. Halsey | Boy With Luv
+2020 | BTS | ON
+2020 | BTS | Dynamite
+2021 | BTS | Butter
+2022 | BTS | Yet To Come
+2023 | Jung Kook ft. Latto | Seven
+2023 | Jimin | Like Crazy
+2024 | Jimin | Who
+2020 | Zico | Any Song | | 아무노래
+2019 | ITZY | Dalla Dalla
+2019 | ITZY | Icy
+2020 | ITZY | Wannabe
+2020 | Stray Kids | God's Menu
+2021 | Stray Kids | Thunderous
+2022 | Stray Kids | Maniac
+2023 | Stray Kids | S-Class
+2024 | Stray Kids | Chk Chk Boom
+2020 | NCT 127 | Kick It
+2022 | (G)I-DLE | Tomboy
+2023 | (G)I-DLE | Queencard
+2023 | TOMORROW X TOGETHER | Sugar Rush Ride
+2020 | aespa | Black Mamba
+2021 | aespa | Next Level
+2021 | aespa | Savage
+2024 | aespa | Supernova
+2024 | aespa | Whiplash
+2021 | IVE | Eleven
+2022 | IVE | Love Dive
+2022 | IVE | After Like
+2023 | IVE | I Am
+2022 | LE SSERAFIM | Fearless
+2022 | LE SSERAFIM | Antifragile
+2023 | LE SSERAFIM | Unforgiven
+2023 | LE SSERAFIM | Perfect Night
+2024 | LE SSERAFIM | Easy
+2022 | NewJeans | Attention
+2022 | NewJeans | Hype Boy
+2022 | NewJeans | Ditto
+2023 | NewJeans | OMG
+2023 | NewJeans | Super Shy
+2023 | NewJeans | ETA
+2024 | NewJeans | How Sweet
+2023 | Fifty Fifty | Cupid
+2024 | ILLIT | Magnetic
+2024 | BABYMONSTER | Sheesh | | #2724377392
+2025 | HUNTR/X | Golden

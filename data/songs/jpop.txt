@@ -1,0 +1,56 @@
+# Bonus pack: never part of the normal deck.
+# year | artist | title | extra genres | deezer search (optional, when Deezer's title differs)
+1961 | Kyu Sakamoto | Sukiyaki | | 上を向いて歩こう
+1979 | Yellow Magic Orchestra | Rydeen
+1979 | Miki Matsubara | Stay With Me | | #3697978582
+1984 | Mariya Takeuchi | Plastic Love
+1996 | JUDY AND MARY | Sobakasu | | そばかす
+1996 | Puffy | Asia no Junshin | | アジアの純真
+1998 | Hikaru Utada | Automatic
+1999 | Hikaru Utada | First Love
+2001 | Hikaru Utada | Can You Keep A Secret?
+2002 | Hikaru Utada | Simple and Clean | | #435815932
+1999 | Morning Musume | Love Machine | | LOVEマシーン
+1999 | L'Arc~en~Ciel | Driver's High
+2003 | ASIAN KUNG-FU GENERATION | Haruka Kanata | | 遥か彼方
+2004 | ASIAN KUNG-FU GENERATION | Rewrite | | リライト
+2004 | Orange Range | Hana | | 花
+2007 | Perfume | Polyrhythm | | ポリリズム
+2007 | Perfume | Chocolate Disco | | チョコレイト・ディスコ
+2008 | Ikimono-gakari | Blue Bird | | ブルーバード
+2010 | AKB48 | Heavy Rotation
+2011 | Kyary Pamyu Pamyu | PonPonPon
+2013 | Kyary Pamyu Pamyu | Ninja Re Bang Bang | | にんじゃりばんばん
+2013 | Linked Horizon | Guren no Yumiya | | 紅蓮の弓矢
+2014 | Babymetal | Gimme Chocolate!!
+2016 | Babymetal | Karate
+2014 | SEKAI NO OWARI | Dragon Night
+2016 | Pikotaro | PPAP (Pen-Pineapple-Apple-Pen)
+2016 | RADWIMPS | Zenzenzense | | 前前前世
+2019 | RADWIMPS ft. Toko Miura | Grand Escape
+2016 | Gen Hoshino | Koi | | 恋
+2018 | Gen Hoshino | Idea | | アイデア
+2017 | Kenshi Yonezu | Peace Sign
+2017 | DAOKO & Kenshi Yonezu | Uchiage Hanabi | | 打上花火
+2018 | Kenshi Yonezu | Lemon
+2020 | Kenshi Yonezu | Kanden | | 感電
+2022 | Kenshi Yonezu | Kick Back
+2018 | DA PUMP | U.S.A.
+2018 | Mrs. GREEN APPLE | Ao to Natsu | | 青と夏
+2024 | Mrs. GREEN APPLE | Lilac | | ライラック
+2019 | Official HIGE DANdism | Pretender
+2020 | Official HIGE DANdism | I Love...
+2022 | Official HIGE DANdism | Subtitle
+2019 | LiSA | Gurenge | | 紅蓮華
+2020 | LiSA | Homura | | 炎
+2019 | YOASOBI | Yoru ni Kakeru | | 夜に駆ける
+2021 | YOASOBI | Kaibutsu | | 怪物
+2023 | YOASOBI | Idol | | アイドル
+2020 | Ado | Usseewa | | うっせぇわ
+2022 | Ado | New Genesis | | 新時代
+2020 | Yuuri | Dried Flower
+2020 | Fujii Kaze | Shinunoga E-Wa | | 死ぬのがいいわ
+2020 | Atarashii Gakko! | Otonablue | | オトナブルー
+2021 | Aimer | Zankyosanka | | 残響散歌
+2023 | Tatsuya Kitani | Where Our Blue Is | | 青のすみか
+2024 | Creepy Nuts | Bling-Bang-Bang-Born

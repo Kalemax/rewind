@@ -1,17 +1,25 @@
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
-import type { Song } from "../shared/songs.ts";
+import { isBonus, type Song } from "../shared/songs.ts";
 import type { Settings } from "../shared/types.ts";
 
 export const SONGS: Song[] = JSON.parse(readFileSync(join(import.meta.dirname, "..", "data", "songs.json"), "utf8"));
 export const SONG_BY_ID = new Map(SONGS.map((s) => [s.id, s]));
 
+/** Decade bucket used by the filter: 0 means "before 1950". */
+export function decadeOf(year: number) {
+  return year < 1950 ? 0 : Math.floor(year / 10) * 10;
+}
+
 export function filterSongs(settings: Settings): Song[] {
-  return SONGS.filter(
-    (s) =>
-      (settings.genres.length === 0 || s.genres.some((g) => settings.genres.includes(g))) &&
-      (settings.decades.length === 0 || settings.decades.includes(Math.floor(s.year / 10) * 10)),
-  );
+  const { genres, bonus, decades } = settings;
+  const standardOn = !(settings.bonusOnly && bonus.length > 0);
+  return SONGS.filter((s) => {
+    if (decades.length > 0 && !decades.includes(decadeOf(s.year))) return false;
+    // Bonus-pack songs are only in the deck when their pack is picked.
+    if (s.genres.some(isBonus)) return s.genres.some((g) => bonus.includes(g));
+    return standardOn && (genres.length === 0 || s.genres.some((g) => genres.includes(g)));
+  });
 }
 
 // ---------------- Deezer previews ----------------

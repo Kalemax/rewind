@@ -260,7 +260,6 @@
 2011 | Carly Rae Jepsen | Call Me Maybe
 2011 | One Direction | What Makes You Beautiful
 2013 | One Direction | Story of My Life
-2012 | Psy | Gangnam Style | dance
 2013 | Pharrell Williams | Happy | rnb
 2013 | Lorde | Royals | indie
 2013 | Avicii | Wake Me Up | dance
@@ -315,7 +314,6 @@
 2023 | Chappell Roan | Hot to Go!
 2024 | Benson Boone | Beautiful Things | rock
 2024 | Charli XCX | 360 | dance
-2024 | Rosé & Bruno Mars | APT.
 2023 | Tate McRae | Greedy | dance
 2023 | Doja Cat | Paint the Town Red | hiphop
 2023 | Teddy Swims | Lose Control | rnb

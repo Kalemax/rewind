@@ -8,7 +8,7 @@ export function normalize(s: string): string {
     .replace(/\(.*?\)|\[.*?\]/g, " ") // drop "(feat. X)", "(Remastered)", etc.
     .replace(/\s+-\s+.*$/, " ") // drop " - Remastered 2011" style suffixes
     .replace(/&/g, " and ")
-    .replace(/[^a-z0-9 ]+/g, " ")
+    .replace(/[^\p{L}\p{N} ]+/gu, " ") // keep letters in any script (K-pop / J-pop titles)
     .replace(/\b(the|a|an)\b/g, " ")
     .replace(/\s+/g, " ")
     .trim();
@@ -37,37 +37,86 @@ export function similarity(a: string, b: string): number {
   return 1 - levenshtein(x, y) / Math.max(x.length, y.length);
 }
 
-/** Split "A ft. B & C" into the individual credited artists. */
+// Acts whose names contain "&", "and" or a comma but are one act, not several.
+const ONE_ACT = new Set(
+  ["Earth, Wind & Fire", "Tones and I", "Of Monsters and Men", "The Jesus and Mary Chain", "Peter Bjorn and John", "Mumford & Sons", "Crosby, Stills, Nash & Young", "Tyler, the Creator", "TOMORROW X TOGETHER", "JUDY AND MARY"].map((s) => s.toLowerCase()),
+);
+
+/** Split "A ft. B & C" into the individual credited artists. "Kool & the Gang" stays whole. */
 export function splitArtists(artist: string): string[] {
+  if (ONE_ACT.has(artist.trim().toLowerCase())) return [artist.trim()];
   return artist
-    .split(/\s+(?:ft\.?|feat\.?|featuring|with|x|vs\.?)\s+|\s*,\s*|\s+&\s+|\s+and\s+/i)
+    .split(/\s+(?:ft\.?|feat\.?|featuring|with|x|vs\.?)\s+/i)
+    .flatMap((part) =>
+      ONE_ACT.has(part.trim().toLowerCase()) ? [part] : part.split(/\s*,\s*|\s+(?:&|and)\s+(?!the\b|his\b|her\b)/i),
+    )
     .map((s) => s.trim())
     .filter(Boolean);
 }
 
-/** Is a typed title close enough to the real one? Typos are forgiven, missing words are not. */
-export function titleMatches(guess: string, actual: string): boolean {
-  const g = normalize(guess);
-  const a = normalize(actual);
-  if (!g) return false;
-  if (g === a) return true;
-  // Allow the main part of titles like "Gonna Make You Sweat (Everybody Dance Now)".
-  const full = normalize(actual.replace(/[()]/g, " "));
-  if (g === full) return true;
-  const tol = a.length <= 4 ? 0 : a.length <= 8 ? 1 : a.length <= 14 ? 2 : 3;
-  return levenshtein(g, a) <= tol || levenshtein(g, full) <= tol;
+/** Typos allowed in a single word, by its length. */
+function wordTolerance(len: number) {
+  return len <= 3 ? 0 : len <= 6 ? 1 : 2;
 }
 
-/** Any one credited artist is enough. */
-export function artistMatches(guess: string, actual: string): boolean {
+/** Typos allowed across a whole phrase, by its length (in letters). */
+function charTolerance(len: number) {
+  return len <= 4 ? 0 : len <= 8 ? 1 : len <= 14 ? 2 : 3;
+}
+
+/**
+ * Word-level edit distance where a word with a small typo still counts as the same word.
+ * "in air" vs "in air tonight" = 1 (one missing word).
+ */
+function wordDistance(g: string[], a: string[]): number {
+  let prev = Array.from({ length: a.length + 1 }, (_, j) => j);
+  for (let i = 1; i <= g.length; i++) {
+    const cur = [i];
+    for (let j = 1; j <= a.length; j++) {
+      const same = levenshtein(g[i - 1], a[j - 1]) <= wordTolerance(a[j - 1].length);
+      cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (same ? 0 : 1));
+    }
+    prev = cur;
+  }
+  return prev[a.length];
+}
+
+/**
+ * Close enough to count: small typos are forgiven, and in longer names (3+ words, not counting
+ * "the/a/an") one word may be missing, extra or wrong. "In the Air" for "In the Air Tonight" counts,
+ * "the air" does not.
+ */
+export function closeEnough(guess: string, actual: string): boolean {
   const g = normalize(guess);
-  if (!g) return false;
+  const a = normalize(actual);
+  if (!g || !a) return false;
+  if (g === a) return true;
+  if (levenshtein(g, a) <= charTolerance(a.length)) return true;
+  const gw = g.split(" ");
+  const aw = a.split(" ");
+  const allowedWords = aw.length >= 7 ? 2 : aw.length >= 3 ? 1 : 0;
+  return wordDistance(gw, aw) <= allowedWords;
+}
+
+/** Is a typed title close enough to the real one? */
+export function titleMatches(guess: string, actual: string): boolean {
+  // Also allow the full title of songs like "Gonna Make You Sweat (Everybody Dance Now)".
+  return closeEnough(guess, actual) || closeEnough(guess, actual.replace(/[()[\]]/g, " "));
+}
+
+/** "Johann Strauss II" -> "Strauss", "Ludwig van Beethoven" -> "Beethoven". */
+export function surnameOf(name: string): string {
+  const words = name.trim().split(/\s+/).filter((w) => !/^(i|ii|iii|jr\.?|sr\.?)$/i.test(w));
+  return words[words.length - 1] ?? name;
+}
+
+/**
+ * Any one credited artist is enough. With `surname`, the last name alone also counts
+ * (used for classical composers: "Beethoven" for "Ludwig van Beethoven").
+ */
+export function artistMatches(guess: string, actual: string, opts: { surname?: boolean } = {}): boolean {
+  if (!normalize(guess)) return false;
   const candidates = [actual, ...splitArtists(actual)];
-  return candidates.some((c) => {
-    const a = normalize(c);
-    if (!a) return false;
-    if (g === a) return true;
-    const tol = a.length <= 4 ? 0 : a.length <= 8 ? 1 : 2;
-    return levenshtein(g, a) <= tol;
-  });
+  if (opts.surname) candidates.push(...splitArtists(actual).map(surnameOf));
+  return candidates.some((c) => closeEnough(guess, c));
 }

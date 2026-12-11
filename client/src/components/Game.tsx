@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import type { PublicPlayer, RoomState, TeamIndex } from "../../../shared/types.ts";
+import { BUY_COST, type PublicPlayer, type RoomState, type TeamIndex } from "../../../shared/types.ts";
 import { emit } from "../socket.ts";
 import { startDrag } from "../drag.ts";
 import { Logo } from "./Logo.tsx";
@@ -232,6 +232,11 @@ function Stage(p: StageProps) {
                   {placedIndex === null ? "Place the card first" : "Confirm placement"}
                 </button>
               </form>
+              {teams[activeTeam].tokens >= BUY_COST && (
+                <button className="btn ghost buy" onClick={() => emit("turn:buy")} title="Skip the guess: the card goes straight into the right spot">
+                  Use {BUY_COST} tokens: place it for me
+                </button>
+              )}
             </div>
           )}
           {!canPlace && (
@@ -311,7 +316,11 @@ function Stage(p: StageProps) {
           </div>
           <div className="place-panel reveal-panel">
             <div className={`verdict ${reveal.activeCorrect ? "good" : "bad"}`}>
-              {reveal.activeCorrect ? `${activeT} got it right!` : `${activeT} missed. It's from ${reveal.card.year}.`}
+              {reveal.bought
+                ? `${activeT} spent ${BUY_COST} tokens to get the card for free.`
+                : reveal.activeCorrect
+                  ? `${activeT} got it right!`
+                  : `${activeT} missed. It's from ${reveal.card.year}.`}
             </div>
             {(reveal.guessTitle || reveal.guessArtist) && (
               <div className="guess-result">

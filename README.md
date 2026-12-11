@@ -9,11 +9,12 @@ Inspired by the card game Hitster. Rewind is an independent fan project and is n
 1. Two teams of one or two players. Each team starts with one revealed song on its timeline. The team whose starting song is older goes first.
 2. On your turn, play a song. Drag the mystery card into your timeline (or tap a gap) where you think it belongs, then confirm.
 3. If the spot is right, you keep the card. If it's wrong, the card is discarded, unless the other team steals it.
-4. **Tokens.** Everyone starts with 0. Before confirming, type the song title and artist. Get both right and your team earns 1 token (max 5), even if the placement is wrong. Typos are forgiven.
+4. **Tokens.** Each team starts with 1. Before confirming, type the song title and artist. Get both right and your team earns 1 token (max 5), even if the placement is wrong. Small typos are forgiven, and in longer names one missing or wrong word is too ("In the Air" by "Phil Collin" counts for "In the Air Tonight" by Phil Collins).
 5. **Stealing.** Once the active team confirms, the other team gets a short window to spend 1 token and put it on a different spot on the active team's timeline. If the active team was wrong and the stealers are right, the card goes onto the stealers' timeline. If the active team was right, the token is lost.
-6. The first team to reach the target number of cards (10 by default) wins.
+6. **Free card.** On your turn, a team with 3 tokens can spend them to have the current song placed in the right spot automatically, with no guess and no steal.
+7. The first team to reach the target number of cards (10 by default) wins.
 
-Host settings: cards to win, genres, decades, and how long the steal window lasts.
+Host settings: cards to win, genres, bonus packs (K-Pop, J-Pop and Classical, which are never part of "All" and only play when picked), decades, and how long the steal window lasts. While a song plays you can scrub through the 30-second preview or skip ahead 5 seconds.
 
 ## Running locally
 
@@ -57,7 +58,7 @@ Any Node host that supports WebSockets works the same way (Railway, Fly.io, and 
 
 ## Songs
 
-- The hand-curated song lists are in `data/songs/<genre>.txt` (`year | artist | title | extra genres`). The year is the original release year.
+- The hand-curated song lists are in `data/songs/<genre>.txt` (`year | artist | title | extra genres | deezer search`). The year is the original release year (for classical pieces, the year it was composed). The optional last field is the text used to find the track on Deezer when it differs from the title.
 - `npm run songs:resolve` matches every song to a Deezer track and writes `data/songs.json`. It also writes `data/resolve-report.txt`, which lists songs it couldn't find and years that look suspicious (for example, when Deezer has the song on an album older than our year).
 - Audio comes from Deezer's free 30-second previews, fetched by the server right before each song plays. No API key or Deezer account is needed.
 

@@ -1,8 +1,10 @@
 import { randomBytes, randomUUID } from "node:crypto";
-import type { Song } from "../shared/songs.ts";
+import { BONUS_GENRES, STANDARD_GENRES, type GenreId, type Song } from "../shared/songs.ts";
 import { artistMatches, titleMatches } from "../shared/match.ts";
 import {
+  BUY_COST,
   MAX_TOKENS,
+  START_TOKENS,
   type Card,
   type Phase,
   type RevealState,
@@ -57,7 +59,7 @@ export class Room {
   players: Player[] = [];
   hostId = "";
   phase: Phase = "lobby";
-  settings: Settings = { cardsToWin: 10, genres: [], decades: [], stealSeconds: 20 };
+  settings: Settings = { cardsToWin: 10, genres: [], bonus: [], bonusOnly: false, decades: [], stealSeconds: 20 };
   teams: [TeamState, TeamState] = [this.blankTeam(0), this.blankTeam(1)];
   activeTeam: TeamIndex = 0;
   turn = 0;
@@ -78,7 +80,7 @@ export class Room {
   }
 
   private blankTeam(i: number): TeamState {
-    return { name: i === 0 ? "Team Sunset" : "Team Midnight", tokens: 0, timeline: [] };
+    return { name: i === 0 ? "Team Sunset" : "Team Midnight", tokens: START_TOKENS, timeline: [] };
   }
 
   // ---------------------------------------------------------------- players
@@ -174,8 +176,11 @@ export class Room {
     const s = { ...this.settings };
     if (patch.cardsToWin !== undefined) s.cardsToWin = Math.min(20, Math.max(3, Math.round(patch.cardsToWin)));
     if (patch.stealSeconds !== undefined) s.stealSeconds = Math.min(60, Math.max(5, Math.round(patch.stealSeconds)));
-    if (Array.isArray(patch.genres)) s.genres = [...new Set(patch.genres)];
-    if (Array.isArray(patch.decades)) s.decades = [...new Set(patch.decades.map(Number))];
+    const pick = (list: unknown[], allowed: GenreId[]) => [...new Set(list)].filter((g): g is GenreId => allowed.includes(g as GenreId));
+    if (Array.isArray(patch.genres)) s.genres = pick(patch.genres, STANDARD_GENRES);
+    if (Array.isArray(patch.bonus)) s.bonus = pick(patch.bonus, BONUS_GENRES);
+    if (patch.bonusOnly !== undefined) s.bonusOnly = !!patch.bonusOnly;
+    if (Array.isArray(patch.decades)) s.decades = [...new Set(patch.decades.map(Number))].filter((d) => Number.isInteger(d));
     this.settings = s;
     this.touch();
   }
@@ -331,6 +336,33 @@ export class Room {
     }
   }
 
+  /** Spend BUY_COST tokens to have the current song placed correctly, with no guessing (and no steal). */
+  buyCard(playerId: string) {
+    if (this.phase !== "placing" || !this.current || !this.onActiveTeam(playerId)) return;
+    const team = this.teams[this.activeTeam];
+    if (team.tokens < BUY_COST) return this.fail(`You need ${BUY_COST} tokens for a free card.`);
+    team.tokens -= BUY_COST;
+    const { song, cover } = this.current;
+    const card = toCard(song, cover);
+    insertSorted(team.timeline, card);
+    this.reveal = {
+      card,
+      activeTeam: this.activeTeam,
+      activeIndex: team.timeline.indexOf(card),
+      activeCorrect: true,
+      guessTitle: "",
+      guessArtist: "",
+      titleCorrect: false,
+      artistCorrect: false,
+      tokenEarned: false,
+      bought: true,
+      steal: null,
+      cardTo: this.activeTeam,
+    };
+    this.pendingGuess = { title: "", artist: "" };
+    this.finishReveal();
+  }
+
   commitSteal(playerId: string, index: number) {
     if (this.phase !== "steal" || !this.steal || this.steal.committed) return;
     if (this.player(playerId)?.team !== this.steal.byTeam) return;
@@ -366,7 +398,7 @@ export class Room {
     const activeCorrect = fits(tl, activeIndex, song.year);
 
     const titleCorrect = titleMatches(this.pendingGuess.title, song.title);
-    const artistCorrect = artistMatches(this.pendingGuess.artist, song.artist);
+    const artistCorrect = artistMatches(this.pendingGuess.artist, song.artist, { surname: song.genres.includes("classical") });
     // Token for naming title AND artist, earned even if the placement is wrong. Max 5.
     const tokenEarned = titleCorrect && artistCorrect && this.teams[active].tokens < MAX_TOKENS;
     if (tokenEarned) this.teams[active].tokens += 1;
@@ -393,12 +425,16 @@ export class Room {
       titleCorrect,
       artistCorrect,
       tokenEarned,
+      bought: false,
       steal,
       cardTo,
     };
-    this.steal = null;
     this.pendingGuess = { title: "", artist: "" };
+    this.finishReveal();
+  }
 
+  private finishReveal() {
+    this.steal = null;
     const winner = ([0, 1] as TeamIndex[]).find((t) => this.teams[t].timeline.length >= this.settings.cardsToWin);
     this.winner = winner ?? null;
     this.phase = "reveal";

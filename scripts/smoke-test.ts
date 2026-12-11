@@ -51,11 +51,39 @@ a.s.emit("game:start");
 await waitFor(() => a.state?.phase === "ready", "ready phase");
 const st = a.state!;
 assert(st.teams[0].timeline.length === 1 && st.teams[1].timeline.length === 1, "each team starts with one card");
-assert(st.teams[0].tokens === 0 && st.teams[1].tokens === 0, "teams start with 0 tokens");
+assert(st.teams[0].tokens === 1 && st.teams[1].tokens === 1, "teams start with 1 token");
 const older = st.teams[0].timeline[0].year <= st.teams[1].timeline[0].year ? 0 : 1;
 assert(st.activeTeam === older, "team with the oldest card starts");
 
 const byTeam = (t: number) => (t === 0 ? a : b);
+
+// Free card: spend 3 tokens to have the song placed correctly (no steal window).
+{
+  const act = a.state!.activeTeam;
+  const p = byTeam(act);
+  const before = a.state!.teams[act].timeline.length;
+  p.s.emit("turn:play");
+  await waitFor(() => a.state?.phase === "placing", "placing (buy turn)");
+  p.s.emit("turn:buy");
+  await sleep(150);
+  assert(p.toasts.some((t) => /3 tokens/.test(t)) && a.state!.phase === "placing", "can't buy a card with fewer than 3 tokens");
+  a.s.emit("debug:tokens", act, 3);
+  a.s.emit("debug:tokens", act === 0 ? 1 : 0, 3);
+  await waitFor(() => a.state!.teams[act].tokens === 3, "debug tokens (buy)");
+  byTeam(act === 0 ? 1 : 0).s.emit("turn:buy");
+  await sleep(150);
+  assert(a.state!.phase === "placing", "the other team can't buy on your turn");
+  p.s.emit("turn:buy");
+  await waitFor(() => a.state?.phase === "reveal", "reveal (buy)");
+  const r = a.state!.reveal!;
+  assert(r.bought && r.activeCorrect && r.cardTo === act && r.steal === null, "bought card goes to the buyer, no steal");
+  assert(a.state!.teams[act].tokens === 0, "buying costs 3 tokens");
+  assert(a.state!.teams[act].timeline.length === before + 1, "bought card is on the timeline");
+  const tl = a.state!.teams[act].timeline;
+  assert(tl.every((c, i) => i === 0 || tl[i - 1].year <= c.year), "timeline stays sorted");
+  p.s.emit("turn:next");
+  await waitFor(() => a.state?.phase === "ready", "next turn (after buy)");
+}
 // Needs the server started with REWIND_DEBUG=1 so we can hand out tokens and exercise steals.
 a.s.emit("debug:tokens", 0, 3);
 a.s.emit("debug:tokens", 1, 3);
@@ -144,6 +172,30 @@ assert(artistMatches("beyonce", "Beyoncé"), "accents ignored");
 assert(artistMatches("drake", "Future ft. Drake & Tems"), "any credited artist accepted");
 assert(artistMatches("guns and roses", "Guns N' Roses") || artistMatches("guns n roses", "Guns N' Roses"), "Guns N' Roses variants");
 assert(!artistMatches("queen", "Madonna"), "wrong artist rejected");
+// Issue #1: close guesses count, far-off ones don't.
+assert(titleMatches("In the Air", "In the Air Tonight"), "one missing word in a longer title is forgiven");
+assert(artistMatches("Phil Collin", "Phil Collins"), "artist typo forgiven");
+assert(!titleMatches("the air", "In the Air Tonight"), "two missing words rejected");
+assert(titleMatches("smells like team spirit", "Smells Like Teen Spirit"), "one wrong word forgiven");
+assert(!titleMatches("billie", "Billie Jean"), "half of a two-word title rejected");
+assert(titleMatches("billy jean", "Billie Jean"), "small typo in a two-word title forgiven");
+assert(!artistMatches("gang", "Kool & the Gang"), "\"& the\" band names are not split up");
+assert(artistMatches("tomorrow x together", "TOMORROW X TOGETHER"), "group names with x stay whole");
+assert(artistMatches("beethoven", "Ludwig van Beethoven", { surname: true }), "composer surname accepted for classical");
+assert(artistMatches("strauss", "Johann Strauss II", { surname: true }), "surname skips roman numerals");
+assert(!artistMatches("collins", "Phil Collins"), "surname alone isn't enough outside classical");
+
+// Issue #4: bonus packs are never in the normal deck.
+const { filterSongs } = await import("../server/library.ts");
+const base = { cardsToWin: 10, stealSeconds: 20, genres: [], bonus: [], bonusOnly: false, decades: [] };
+const all = filterSongs(base);
+assert(all.length > 1000 && all.every((s) => !s.genres.some((g) => ["kpop", "jpop", "classical"].includes(g))), "\"All\" has no bonus-pack songs");
+const withK = filterSongs({ ...base, bonus: ["kpop"] });
+assert(withK.length > all.length && withK.some((s) => s.genres.includes("kpop")), "picking K-Pop adds it to the deck");
+const onlyK = filterSongs({ ...base, bonus: ["kpop"], bonusOnly: true });
+assert(onlyK.length > 40 && onlyK.every((s) => s.genres.includes("kpop")), "bonus packs only");
+const old = filterSongs({ ...base, bonus: ["classical"], bonusOnly: true, decades: [0] });
+assert(old.length > 40 && old.every((s) => s.year < 1950), "\"Before 1950\" decade");
 
 console.log(`\nSmoke test passed (steal phase exercised: ${sawStealPhase}).`);
 a.s.close();

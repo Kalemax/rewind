@@ -9,14 +9,14 @@
 import { readdirSync, readFileSync, writeFileSync, existsSync } from "node:fs";
 import { join, basename } from "node:path";
 import { GENRES, parseSongLines, type GenreId, type Song } from "../shared/songs.ts";
-import { similarity, splitArtists, normalize } from "../shared/match.ts";
+import { similarity, splitArtists, normalize, surnameOf } from "../shared/match.ts";
 
 const DATA = join(import.meta.dirname, "..", "data");
 const OUT = join(DATA, "songs.json");
 const REPORT = join(DATA, "resolve-report.txt");
 const fresh = process.argv.includes("--fresh");
 
-type Draft = Omit<Song, "id" | "deezerId">;
+type Draft = Omit<Song, "id" | "deezerId"> & { search?: string };
 
 // ---- load + merge lists (same artist/title in two files => merge genres) ----
 const byKey = new Map<string, Draft>();
@@ -58,31 +58,48 @@ async function deezer(path: string): Promise<any> {
 
 interface Candidate { id: number; title: string; artist: string; rank: number; albumId: number; preview: string }
 
-function score(c: Candidate, s: Draft) {
-  const titleSim = Math.max(similarity(c.title, s.title), similarity(c.title.replace(/\(.*?\)/g, ""), s.title));
+const words = (x: string) => new Set(normalize(x).split(" ").filter(Boolean));
+
+function score(c: Candidate & { album: string }, s: Draft, composerSearch: boolean) {
+  if (s.genres.includes("classical")) {
+    // Recordings are credited to the performers and have long formal titles
+    // ("Symphony No. 5 in C Minor, Op. 67: I. Allegro con brio"), so instead check that
+    // every word of the search text appears, and that the composer is named somewhere.
+    const have = words(`${c.title} ${c.album} ${c.artist}`);
+    const need = [...words(s.search ?? s.title)];
+    const titleSim = need.filter((w) => have.has(w)).length / need.length;
+    // The first query filters on the composer, so its results are trusted to be by them.
+    const surname = normalize(surnameOf(s.artist)).split(" ");
+    const artistSim = composerSearch || surname.every((w) => have.has(w)) || similarity(c.artist, s.artist) > 0.8 ? 1 : 0;
+    return { titleSim: titleSim === 1 ? 1 : 0, artistSim };
+  }
+  const names = [s.title, s.search].filter((x): x is string => !!x);
+  const titleSim = Math.max(...names.flatMap((n) => [similarity(c.title, n), similarity(c.title.replace(/\(.*?\)/g, ""), n)]));
   const artistSim = Math.max(...[s.artist, ...splitArtists(s.artist)].map((a) => similarity(c.artist, a)));
   return { titleSim, artistSim };
 }
 
 async function find(s: Draft): Promise<{ c: Candidate; titleSim: number; artistSim: number } | null> {
   const main = splitArtists(s.artist)[0];
-  const title = s.title.replace(/\(.*?\)/g, "").trim() || s.title;
+  const title = (s.search ?? s.title).replace(/\(.*?\)/g, "").trim() || s.title;
   const queries = [
     `artist:"${main}" track:"${title}"`,
     `${main} ${title}`,
+    ...(s.search ? [`${main} ${s.title}`] : []),
   ];
   let best: { c: Candidate; titleSim: number; artistSim: number; total: number } | null = null;
-  for (const q of queries) {
+  for (const [qi, q] of queries.entries()) {
     const json = await deezer(`/search?q=${encodeURIComponent(q)}&limit=25`);
     for (const t of json?.data ?? []) {
-      if (!t.preview || !t.readable) continue;
-      const c: Candidate = { id: t.id, title: t.title, artist: t.artist?.name ?? "", rank: t.rank ?? 0, albumId: t.album?.id, preview: t.preview };
-      const { titleSim, artistSim } = score(c, s);
+      // Some tracks are not streamable in every country but still have a working 30s preview.
+      if (!t.preview) continue;
+      const c = { id: t.id, title: t.title, artist: t.artist?.name ?? "", rank: t.rank ?? 0, albumId: t.album?.id, preview: t.preview, album: t.album?.title ?? "" };
+      const { titleSim, artistSim } = score(c, s, qi === 0);
       if (titleSim < 0.6 || artistSim < 0.5) continue;
       // Prefer exact matches, then popularity (original recordings usually rank highest).
       // Penalise live / karaoke / remix / cover versions.
-      const junk = /live|karaoke|instrumental|remix|cover|tribute|re-?record|acoustic|demo|sped up|slowed/i.test(t.title + " " + (t.album?.title ?? "")) ? 0.25 : 0;
-      const total = titleSim * 2 + artistSim * 2 + Math.log10(1 + c.rank) / 6 - junk;
+      const junk = /live|karaoke|instrumental|remix|cover|tribute|re-?record|acoustic|demo|sped up|slowed|orgel|music box|lullaby|8-bit|arr\.|arranged/i.test(t.title + " " + (t.album?.title ?? "")) ? 0.25 : 0;
+      const total = titleSim * 2 + artistSim * 2 + Math.log10(1 + c.rank) / 6 - junk - (t.readable ? 0 : 0.05);
       if (!best || total > best.total) best = { c, titleSim, artistSim, total };
     }
     if (best && best.titleSim > 0.9 && best.artistSim > 0.9) break;
@@ -94,8 +111,16 @@ const songs: Song[] = [];
 let n = 0;
 for (const [key, s] of drafts) {
   n++;
+  // "#123456" in the search field pins an exact Deezer track.
+  if (s.search?.startsWith("#")) {
+    const deezerId = Number(s.search.slice(1));
+    const t = await deezer(`/track/${deezerId}`);
+    if (!t?.preview) report.push(`NO PREVIEW     ${s.artist} - ${s.title}: pinned Deezer track ${deezerId}`);
+    else songs.push({ id: "", year: s.year, artist: s.artist, title: s.title, genres: s.genres, deezerId });
+    continue;
+  }
   const prev = previous.get(`${s.artist}|${s.title}`);
-  if (prev && prev.year === s.year) {
+  if (prev && prev.year === s.year && !fresh) {
     songs.push({ ...prev, genres: s.genres });
     continue;
   }
