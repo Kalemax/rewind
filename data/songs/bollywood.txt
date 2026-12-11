@@ -1,0 +1,77 @@
+# Bonus pack: never part of the normal deck.
+# year (when the song came out, usually the film's release year) | singers (& composer when Deezer credits them) | title (romanized) | extra genres | deezer search (optional)
+1955 | Mukesh | Mera Joota Hai Japani
+1957 | Mohammed Rafi & Asha Bhosle | Ude Jab Jab Zulfen Teri
+1960 | Lata Mangeshkar | Pyar Kiya To Darna Kya
+1961 | Mohammed Rafi | Yahoo! Chahe Koi Mujhe Junglee Kahe
+1965 | Lata Mangeshkar | Aaj Phir Jeene Ki Tamanna Hai
+1966 | Mohammed Rafi | Baharon Phool Barsao
+1969 | Kishore Kumar | Mere Sapno Ki Rani
+1969 | Kishore Kumar | Roop Tera Mastana
+1970 | Mukesh | Jeena Yahan Marna Yahan
+1971 | Asha Bhosle | Dum Maro Dum
+1971 | Kishore Kumar | Zindagi Ek Safar Hai Suhana
+1972 | Kishore Kumar | Chingari Koi Bhadke
+1973 | Shailendra Singh | Main Shayar To Nahin
+1975 | Kishore Kumar & Manna Dey | Yeh Dosti Hum Nahin Todenge | | #2547136
+1975 | R. D. Burman | Mehbooba Mehbooba | | #2547140
+1976 | Mukesh | Kabhi Kabhie Mere Dil Mein
+1977 | Mohammed Rafi | Kya Hua Tera Wada
+1978 | Kishore Kumar | Khaike Paan Banaraswala
+1978 | Asha Bhosle | Yeh Mera Dil
+1980 | Nazia Hassan | Aap Jaisa Koi
+1982 | Parvati Khan | Jimmy Jimmy Jimmy Aaja | | #479280992
+1987 | Kavita Krishnamurthy | Hawa Hawai
+1988 | Alka Yagnik | Ek Do Teen | | #3166599111
+1988 | Udit Narayan | Papa Kehte Hain | | #3201377871
+1989 | Lata Mangeshkar & S. P. Balasubrahmanyam | Dil Deewana
+1990 | Kumar Sanu & Anuradha Paudwal | Dheere Dheere Se
+1993 | Alka Yagnik & Ila Arun | Choli Ke Peeche
+1994 | Kumar Sanu | Ek Ladki Ko Dekha
+1994 | Udit Narayan & Kavita Krishnamurthy | Tu Cheez Badi Hai Mast
+1995 | Lata Mangeshkar & Udit Narayan | Tujhe Dekha To
+1997 | Sonu Nigam & Roop Kumar Rathod | Sandese Aate Hai
+1998 | Sukhwinder Singh & Sapna Awasthi | Chaiyya Chaiyya
+1998 | Udit Narayan, Alka Yagnik & Jatin-Lalit | Kuch Kuch Hota Hai | | #69318863
+2000 | Lucky Ali | Ek Pal Ka Jeena
+2001 | Lata Mangeshkar & Jatin-Lalit | Kabhi Khushi Kabhie Gham | | #69318889
+2001 | Shankar Mahadevan & Shaan | Koi Kahe Kehta Rahe
+2001 | Asha Bhosle & Udit Narayan | Radha Kaise Na Jale
+2003 | Sonu Nigam & Shankar Ehsaan Loy | Kal Ho Naa Ho | | #69318939
+2004 | Sonu Nigam | Main Hoon Na
+2004 | Sunidhi Chauhan | Dhoom Machale
+2006 | Sunidhi Chauhan | Crazy Kiya Re
+2007 | Sukhwinder Singh | Chak De India
+2007 | Mohit Chauhan & Pritam | Tum Se Hi | | #3185543151
+2008 | A. R. Rahman | Jai Ho
+2009 | Mohit Chauhan | Masakali
+2009 | Atif Aslam & Pritam | Tu Jaane Na | | #1118023782
+2009 | Sonu Nigam & Shaan | All Izz Well
+2009 | Shaan | Behti Hawa Sa Tha Woh
+2010 | Sunidhi Chauhan | Sheila Ki Jawani
+2011 | Farhan Akhtar & Hrithik Roshan | Señorita
+2011 | Akon & Hamsika Iyer | Chammak Challo
+2011 | Mohit Chauhan & A. R. Rahman | Kun Faya Kun
+2011 | Shreya Ghoshal | Chikni Chameli
+2013 | Arijit Singh | Tum Hi Ho
+2013 | Benny Dayal & Shefali Alvares | Badtameez Dil
+2013 | Yo Yo Honey Singh | Lungi Dance
+2014 | Arijit Singh & Jeet Gannguli | Muskurane | | #77835585
+2015 | Arijit Singh, Antara Mitra & Pritam | Gerua | | #114415820
+2016 | Arijit Singh & Pritam | Channa Mereya | | #133088188
+2016 | Arijit Singh & Pritam | Ae Dil Hai Mushkil | | #134863000
+2017 | Arijit Singh & Pritam | Hawayein | | #391239482
+2017 | Atif Aslam | Dil Diyan Gallan
+2018 | Shreya Ghoshal | Ghoomar
+2018 | Neha Kakkar | Dilbar
+2019 | Ranveer Singh | Apna Time Aayega
+2021 | Jubin Nautiyal, Asees Kaur & Tanishk Bagchi | Raataan Lambiyan | | #1465251702
+2022 | Arijit Singh & Pritam | Kesariya | | #1951240687
+2022 | Shilpa Rao & Vishal-Shekhar | Besharam Rang | | #2079127337
+2022 | Arijit Singh, Sukriti Kakar & Vishal-Shekhar | Jhoome Jo Pathaan | | #2079127347
+2023 | Anirudh Ravichander | Zinda Banda
+2023 | Arijit Singh | Satranga
+2023 | Bhupinder Babbal | Arjan Vailly
+2024 | Karan Aujla | Tauba Tauba
+2024 | Madhubanti Bagchi & Divya Kumar | Aaj Ki Raat
+2025 | Faheem Abdullah & Tanishk Bagchi | Saiyaara | | #3442813041

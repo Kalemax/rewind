@@ -170,6 +170,10 @@ assert(titleMatches("dont fear the reaper", "(Don't Fear) The Reaper"), "parenth
 assert(titleMatches("satisfaction", "(I Can't Get No) Satisfaction"), "short form of a title accepted");
 assert(!titleMatches("bohemian", "Bohemian Rhapsody"), "partial title rejected");
 assert(artistMatches("beyonce", "Beyoncé"), "accents ignored");
+assert(titleMatches("senorita", "Señorita") && titleMatches("bamboleo", "Bamboléo"), "unaccented titles accepted");
+assert(artistMatches("rosalia", "Rosalía") && artistMatches("mo", "Major Lazer ft. MØ & DJ Snake"), "unaccented artists accepted (é, í, ø)");
+assert(titleMatches("fur elise", "Für Elise") && artistMatches("dvorak", "Antonín Dvořák", { surname: true }), "umlauts and háčeks ignored");
+assert(titleMatches("Señorita", "Senorita"), "typing the accent still works");
 assert(artistMatches("drake", "Future ft. Drake & Tems"), "any credited artist accepted");
 assert(artistMatches("guns and roses", "Guns N' Roses") || artistMatches("guns n roses", "Guns N' Roses"), "Guns N' Roses variants");
 assert(!artistMatches("queen", "Madonna"), "wrong artist rejected");

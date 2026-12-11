@@ -16,7 +16,7 @@ Inspired by the card game Hitster. Rewind is an independent fan project and is n
 
 **Solo mode.** Pick "Play solo" on the home screen to play alone: fill your timeline to the target number of cards with as few mistakes (wrong placements) as possible. Tokens and the 3-token free card work as usual; there are no steals. Your best score for each target and deck is saved in your browser. Friends can watch with the room code.
 
-Host settings: cards to win, genres, bonus packs (K-Pop, J-Pop and Classical; a pack is always played on its own, with no other genres or packs mixed in, and its songs are never part of "All"), decades, and how long the steal window lasts. While a song plays you can scrub through the 30-second preview or skip ahead 5 seconds.
+Host settings: cards to win, genres, bonus packs (K-Pop, J-Pop, Bollywood, Classical (all) and Classical (piano); a pack is always played on its own, with no other genres or packs mixed in, and its songs are never part of "All"), decades, and how long the steal window lasts. While a song plays you can scrub through the 30-second preview or skip ahead 5 seconds.
 
 ## Running locally
 
@@ -60,7 +60,7 @@ Any Node host that supports WebSockets works the same way (Railway, Fly.io, and 
 
 ## Songs
 
-- The hand-curated song lists are in `data/songs/<genre>.txt` (`year | artist | title | extra genres | deezer search`). The year is the original release year (for classical pieces, the year it was composed). The optional last field is the text used to find the track on Deezer when it differs from the title.
+- The hand-curated song lists are in `data/songs/<genre>.txt` (`year | artist | title | extra genres | deezer search`). The year is the original release year (for classical pieces, the year it was composed). The optional last field is the text used to find the track on Deezer when it differs from the title. It can also be `#<deezer track id>` to pin an exact recording. Run `npx tsx scripts/resolve-songs.ts --refresh=<genre>` to re-match one genre from scratch.
 - `npm run songs:resolve` matches every song to a Deezer track and writes `data/songs.json`. It also writes `data/resolve-report.txt`, which lists songs it couldn't find and years that look suspicious (for example, when Deezer has the song on an album older than our year).
 - Audio comes from Deezer's free 30-second previews, fetched by the server right before each song plays. No API key or Deezer account is needed.
 

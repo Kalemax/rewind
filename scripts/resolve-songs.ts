@@ -4,7 +4,8 @@
  * compares Deezer's album date to our year, writing anything suspicious to
  * data/resolve-report.txt. Re-runs reuse earlier matches, so it is cheap.
  *
- *   npm run songs:resolve            (add --fresh to ignore earlier matches)
+ *   npm run songs:resolve            (add --fresh to ignore earlier matches,
+ *                                     or --refresh=<genre> for just one genre)
  */
 import { readdirSync, readFileSync, writeFileSync, existsSync } from "node:fs";
 import { join, basename } from "node:path";
@@ -15,6 +16,8 @@ const DATA = join(import.meta.dirname, "..", "data");
 const OUT = join(DATA, "songs.json");
 const REPORT = join(DATA, "resolve-report.txt");
 const fresh = process.argv.includes("--fresh");
+// --refresh=<genre> re-matches the songs of one genre, keeping everything else.
+const refresh = process.argv.find((a) => a.startsWith("--refresh="))?.slice("--refresh=".length);
 
 type Draft = Omit<Song, "id" | "deezerId"> & { search?: string };
 
@@ -48,7 +51,9 @@ async function deezer(path: string): Promise<any> {
     const wait = last + 130 - Date.now();
     if (wait > 0) await new Promise((r) => setTimeout(r, wait));
     last = Date.now();
-    const res = await fetch(`https://api.deezer.com${path}`);
+    // Retry dropped connections and timeouts instead of crashing a long run.
+    const res = await fetch(`https://api.deezer.com${path}`, { signal: AbortSignal.timeout(10_000) }).catch(() => null);
+    if (!res) { await new Promise((r) => setTimeout(r, 1000)); continue; }
     const json: any = await res.json().catch(() => ({}));
     if (json?.error?.code === 4) { await new Promise((r) => setTimeout(r, 2000)); continue; } // quota
     return json;
@@ -98,7 +103,7 @@ async function find(s: Draft): Promise<{ c: Candidate; titleSim: number; artistS
       if (titleSim < 0.6 || artistSim < 0.5) continue;
       // Prefer exact matches, then popularity (original recordings usually rank highest).
       // Penalise live / karaoke / remix / cover versions.
-      const junk = /live|karaoke|instrumental|remix|cover|tribute|re-?record|acoustic|demo|sped up|slowed|orgel|music box|lullaby|8-bit|arr\.|arranged/i.test(t.title + " " + (t.album?.title ?? "")) ? 0.25 : 0;
+      const junk = /live|karaoke|instrumental|remix|cover|tribute|re-?record|acoustic|demo|sped up|slowed|orgel|music box|lullaby|8-bit|arr\.|arranged|lo-?fi|trap|synthwave|phonk|jhankar|sing ?along|mashup|reprise|unplugged|reverb|mix\b/i.test(t.title + " " + (t.album?.title ?? "")) ? 0.6 : 0;
       const total = titleSim * 2 + artistSim * 2 + Math.log10(1 + c.rank) / 6 - junk - (t.readable ? 0 : 0.05);
       if (!best || total > best.total) best = { c, titleSim, artistSim, total };
     }
@@ -120,7 +125,7 @@ for (const [key, s] of drafts) {
     continue;
   }
   const prev = previous.get(`${s.artist}|${s.title}`);
-  if (prev && prev.year === s.year && !fresh) {
+  if (prev && prev.year === s.year && !fresh && !(refresh && s.genres.includes(refresh as GenreId))) {
     songs.push({ ...prev, genres: s.genres });
     continue;
   }

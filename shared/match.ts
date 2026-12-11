@@ -1,10 +1,15 @@
 /** Fuzzy matching for typed song/artist guesses (also used to match Deezer search results). */
 
+// Letters that Unicode doesn't split into "base letter + accent", spelled the way people type them.
+const FOLD: Record<string, string> = { ø: "o", æ: "ae", œ: "oe", ß: "ss", ł: "l", đ: "d", ð: "d", þ: "th", ı: "i", ħ: "h" };
+
+/** Lowercase, no accents ("Señorita" -> "senorita", "MØ" -> "mo"), no punctuation or "the/a/an". */
 export function normalize(s: string): string {
   return s
     .toLowerCase()
     .normalize("NFD")
-    .replace(/[̀-ͯ]/g, "")
+    .replace(/[\u0300-\u036f]/g, "") // strip accents: é -> e, ñ -> n, ü -> u
+    .replace(/[øæœßłđðþıħ]/g, (c) => FOLD[c])
     .replace(/\(.*?\)|\[.*?\]/g, " ") // drop "(feat. X)", "(Remastered)", etc.
     .replace(/\s+-\s+.*$/, " ") // drop " - Remastered 2011" style suffixes
     .replace(/&/g, " and ")

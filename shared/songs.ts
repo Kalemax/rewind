@@ -13,11 +13,12 @@ export const GENRES = {
   jpop: "J-Pop",
   classical: "Classical (all)",
   piano: "Classical (piano)", // solo piano pieces and piano concertos; also tagged classical
+  bollywood: "Bollywood",
 } as const;
 
 export type GenreId = keyof typeof GENRES;
 
-export const BONUS_GENRES: GenreId[] = ["kpop", "jpop", "classical", "piano"];
+export const BONUS_GENRES: GenreId[] = ["kpop", "jpop", "bollywood", "classical", "piano"];
 export const STANDARD_GENRES = (Object.keys(GENRES) as GenreId[]).filter((g) => !BONUS_GENRES.includes(g));
 export const isBonus = (g: GenreId) => BONUS_GENRES.includes(g);
 
