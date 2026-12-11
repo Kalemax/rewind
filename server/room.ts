@@ -92,7 +92,7 @@ export class Room {
   players: Player[] = [];
   hostId = "";
   phase: Phase = "lobby";
-  settings: Settings = { cardsToWin: 10, genres: [], pack: null, decades: [], stealSeconds: 20 };
+  settings: Settings = { cardsToWin: 10, genres: [], pack: null, stealSeconds: 20 };
   teams: [TeamState, TeamState] = [this.blankTeam(0), this.blankTeam(1)];
   activeTeam: TeamIndex = 0;
   turn = 0;
@@ -225,7 +225,6 @@ export class Room {
     if (patch.pack !== undefined) s.pack = BONUS_GENRES.includes(patch.pack as GenreId) ? patch.pack : null;
     // Picking standard genres switches back from a bonus pack to the normal deck.
     if (Array.isArray(patch.genres) && patch.pack === undefined) s.pack = null;
-    if (Array.isArray(patch.decades)) s.decades = [...new Set(patch.decades.map(Number))].filter((d) => Number.isInteger(d));
     this.settings = s;
     this.touch();
   }
@@ -237,7 +236,7 @@ export class Room {
       return this.fail(this.mode === "solo" ? "Nobody is playing this solo game." : "Both teams need at least one player.");
     const pool = filterSongs(this.settings);
     if (pool.length < this.settings.cardsToWin * 2 + 20)
-      return this.fail(`Only ${pool.length} songs match those filters. Pick more genres or decades.`);
+      return this.fail(`Only ${pool.length} songs match those filters. Pick more genres.`);
 
     this.deck = shuffle([...pool]);
     this.used.clear();

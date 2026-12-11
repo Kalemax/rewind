@@ -6,15 +6,9 @@ import type { Settings } from "../shared/types.ts";
 export const SONGS: Song[] = JSON.parse(readFileSync(join(import.meta.dirname, "..", "data", "songs.json"), "utf8"));
 export const SONG_BY_ID = new Map(SONGS.map((s) => [s.id, s]));
 
-/** Decade bucket used by the filter: 0 means "before 1950". */
-export function decadeOf(year: number) {
-  return year < 1950 ? 0 : Math.floor(year / 10) * 10;
-}
-
 export function filterSongs(settings: Settings): Song[] {
-  const { genres, pack, decades } = settings;
+  const { genres, pack } = settings;
   return SONGS.filter((s) => {
-    if (decades.length > 0 && !decades.includes(decadeOf(s.year))) return false;
     // A bonus pack is always played on its own, and its songs are never in the normal deck.
     if (pack) return s.genres.includes(pack);
     if (s.genres.some(isBonus)) return false;

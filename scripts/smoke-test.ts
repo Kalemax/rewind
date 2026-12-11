@@ -193,7 +193,7 @@ assert(!artistMatches("collins", "Phil Collins"), "surname alone isn't enough ou
 // Bonus packs are never in the normal deck and are always played on their own.
 const { filterSongs } = await import("../server/library.ts");
 const { BONUS_GENRES } = await import("../shared/songs.ts");
-const base = { cardsToWin: 10, stealSeconds: 20, genres: [] as GenreId[], pack: null as GenreId | null, decades: [] as number[] };
+const base = { cardsToWin: 10, stealSeconds: 20, genres: [] as GenreId[], pack: null as GenreId | null };
 const all = filterSongs(base);
 assert(all.length > 1000 && all.every((s) => !s.genres.some((g) => ["kpop", "jpop", "classical"].includes(g))), "\"All\" has no bonus-pack songs");
 for (const pack of BONUS_GENRES) {
@@ -203,8 +203,6 @@ for (const pack of BONUS_GENRES) {
 const piano = filterSongs({ ...base, pack: "piano" });
 const classical = filterSongs({ ...base, pack: "classical" });
 assert(piano.every((s) => classical.includes(s)) && classical.length > piano.length, "Classical (all) includes every Classical (piano) piece");
-const old = filterSongs({ ...base, pack: "classical", decades: [0] });
-assert(old.length > 40 && old.every((s) => s.year < 1950), "\"Before 1950\" decade");
 
 console.log(`\nSmoke test passed (steal phase exercised: ${sawStealPhase}).`);
 a.s.close();

@@ -414,8 +414,8 @@ function Countdown({ deadline, total, offset }: { deadline: number; total: numbe
 
 function soloBestKey(s: RoomState["settings"]) {
   const deck = s.pack ?? ([...s.genres].sort().join("+") || "all");
-  const decades = [...s.decades].sort().join("+") || "all";
-  return `rewind:solo-best:${s.cardsToWin}:${deck}:${decades}`;
+  // The trailing ":all" is from when decades could be filtered; kept so earlier bests still count.
+  return `rewind:solo-best:${s.cardsToWin}:${deck}:all`;
 }
 
 function SoloOver({ state, me }: { state: RoomState; me: PublicPlayer }) {

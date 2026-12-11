@@ -5,7 +5,6 @@ import { emit } from "../socket.ts";
 import { Logo } from "./Logo.tsx";
 import { RulesSummary } from "./Rules.tsx";
 
-const DECADES = [0, 1950, 1960, 1970, 1980, 1990, 2000, 2010, 2020];
 const TARGETS = [5, 8, 10, 12, 15];
 const STEAL_TIMES = [10, 20, 30, 45];
 
@@ -31,8 +30,6 @@ export function Lobby({ state, me, onLeave }: { state: RoomState; me: PublicPlay
   // A bonus pack is played on its own: picking one replaces the genres and any other pack.
   const togglePack = (g: GenreId) => emit("settings:update", { pack: s.pack === g ? null : g });
   const standardOff = s.pack !== null;
-  const toggleDecade = (d: number) =>
-    emit("settings:update", { decades: s.decades.includes(d) ? s.decades.filter((x) => x !== d) : [...s.decades, d] });
 
   const teamSizes = [0, 1].map((t) => state.players.filter((p) => p.team === t).length);
   const spectators = state.players.filter((p) => p.team === null);
@@ -118,18 +115,6 @@ export function Lobby({ state, me, onLeave }: { state: RoomState; me: PublicPlay
             {BONUS_GENRES.map((g) => (
               <button key={g} className={`chip bonus ${s.pack === g ? "on" : ""}`} disabled={!host} onClick={() => togglePack(g)}>
                 {GENRES[g]}
-              </button>
-            ))}
-          </div>
-        </div>
-
-        <div className="setting">
-          <div className="label">Decades <span className="muted small">{s.decades.length === 0 ? "· all" : ""}</span></div>
-          <div className="chips">
-            <button className={`chip ${s.decades.length === 0 ? "on" : ""}`} disabled={!host} onClick={() => emit("settings:update", { decades: [] })}>All</button>
-            {DECADES.map((d) => (
-              <button key={d} className={`chip ${s.decades.includes(d) ? "on" : ""}`} disabled={!host} onClick={() => toggleDecade(d)}>
-                {d === 0 ? "Before 1950" : `${String(d).slice(2)}s`}
               </button>
             ))}
           </div>

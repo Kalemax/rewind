@@ -38,7 +38,6 @@ export interface Settings {
    * that pack: no standard genres and no other packs. null = the standard genres.
    */
   pack: GenreId | null;
-  decades: number[]; // e.g. [1980, 1990]; 0 = before 1950; empty = all
   stealSeconds: number;
 }
 
