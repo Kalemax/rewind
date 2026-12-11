@@ -29,8 +29,11 @@ export interface TeamState {
 export interface Settings {
   cardsToWin: number;
   genres: GenreId[]; // standard genres; empty = all of them
-  bonus: GenreId[]; // bonus packs (K-pop, J-pop, classical) added on top
-  bonusOnly: boolean; // play only the bonus packs, no standard genres
+  /**
+   * A bonus pack (K-pop, J-pop, classical, ...) played on its own. When set, the deck is only
+   * that pack: no standard genres and no other packs. null = the standard genres.
+   */
+  pack: GenreId | null;
   decades: number[]; // e.g. [1980, 1990]; 0 = before 1950; empty = all
   stealSeconds: number;
 }

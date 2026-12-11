@@ -12,13 +12,13 @@ export function decadeOf(year: number) {
 }
 
 export function filterSongs(settings: Settings): Song[] {
-  const { genres, bonus, decades } = settings;
-  const standardOn = !(settings.bonusOnly && bonus.length > 0);
+  const { genres, pack, decades } = settings;
   return SONGS.filter((s) => {
     if (decades.length > 0 && !decades.includes(decadeOf(s.year))) return false;
-    // Bonus-pack songs are only in the deck when their pack is picked.
-    if (s.genres.some(isBonus)) return s.genres.some((g) => bonus.includes(g));
-    return standardOn && (genres.length === 0 || s.genres.some((g) => genres.includes(g)));
+    // A bonus pack is always played on its own, and its songs are never in the normal deck.
+    if (pack) return s.genres.includes(pack);
+    if (s.genres.some(isBonus)) return false;
+    return genres.length === 0 || s.genres.some((g) => genres.includes(g));
   });
 }
 

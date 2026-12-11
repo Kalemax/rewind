@@ -26,12 +26,10 @@ export function Lobby({ state, me, onLeave }: { state: RoomState; me: PublicPlay
   };
 
   const toggleGenre = (g: GenreId) =>
-    emit("settings:update", { genres: s.genres.includes(g) ? s.genres.filter((x) => x !== g) : [...s.genres, g], bonusOnly: false });
-  const toggleBonus = (g: GenreId) => {
-    const bonus = s.bonus.includes(g) ? s.bonus.filter((x) => x !== g) : [...s.bonus, g];
-    emit("settings:update", bonus.length ? { bonus } : { bonus, bonusOnly: false });
-  };
-  const standardOff = s.bonusOnly && s.bonus.length > 0;
+    emit("settings:update", { genres: s.genres.includes(g) ? s.genres.filter((x) => x !== g) : [...s.genres, g] });
+  // A bonus pack is played on its own: picking one replaces the genres and any other pack.
+  const togglePack = (g: GenreId) => emit("settings:update", { pack: s.pack === g ? null : g });
+  const standardOff = s.pack !== null;
   const toggleDecade = (d: number) =>
     emit("settings:update", { decades: s.decades.includes(d) ? s.decades.filter((x) => x !== d) : [...s.decades, d] });
 
@@ -89,10 +87,10 @@ export function Lobby({ state, me, onLeave }: { state: RoomState; me: PublicPlay
 
         <div className="setting">
           <div className="label">
-            Genres <span className="muted small">{standardOff ? "· off (bonus packs only)" : s.genres.length === 0 ? "· all" : ""}</span>
+            Genres <span className="muted small">{standardOff ? `· off (playing only ${GENRES[s.pack!]})` : s.genres.length === 0 ? "· all" : ""}</span>
           </div>
           <div className={`chips ${standardOff ? "dimmed" : ""}`}>
-            <button className={`chip ${s.genres.length === 0 ? "on" : ""}`} disabled={!host} onClick={() => emit("settings:update", { genres: [], bonusOnly: false })}>All</button>
+            <button className={`chip ${s.genres.length === 0 && !standardOff ? "on" : ""}`} disabled={!host} onClick={() => emit("settings:update", { genres: [] })}>All</button>
             {STANDARD_GENRES.map((g) => (
               <button key={g} className={`chip ${s.genres.includes(g) ? "on" : ""}`} disabled={!host} onClick={() => toggleGenre(g)}>
                 {GENRES[g]}
@@ -103,19 +101,14 @@ export function Lobby({ state, me, onLeave }: { state: RoomState; me: PublicPlay
 
         <div className="setting">
           <div className="label">
-            Bonus packs <span className="muted small">· not part of “All”, added only when picked</span>
+            Bonus packs <span className="muted small">· played on their own, one pack per game</span>
           </div>
           <div className="chips">
             {BONUS_GENRES.map((g) => (
-              <button key={g} className={`chip bonus ${s.bonus.includes(g) ? "on" : ""}`} disabled={!host} onClick={() => toggleBonus(g)}>
+              <button key={g} className={`chip bonus ${s.pack === g ? "on" : ""}`} disabled={!host} onClick={() => togglePack(g)}>
                 {GENRES[g]}
               </button>
             ))}
-            {s.bonus.length > 0 && (
-              <button className={`chip ${s.bonusOnly ? "on" : ""}`} disabled={!host} onClick={() => emit("settings:update", { bonusOnly: !s.bonusOnly })}>
-                Only bonus packs
-              </button>
-            )}
           </div>
         </div>
 

@@ -4,6 +4,7 @@
  */
 import { io, type Socket } from "socket.io-client";
 import type { JoinResult, RoomState } from "../shared/types.ts";
+import type { GenreId } from "../shared/songs.ts";
 
 const URL = process.argv[2] ?? "http://localhost:3001";
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
@@ -185,16 +186,17 @@ assert(artistMatches("beethoven", "Ludwig van Beethoven", { surname: true }), "c
 assert(artistMatches("strauss", "Johann Strauss II", { surname: true }), "surname skips roman numerals");
 assert(!artistMatches("collins", "Phil Collins"), "surname alone isn't enough outside classical");
 
-// Issue #4: bonus packs are never in the normal deck.
+// Bonus packs are never in the normal deck and are always played on their own.
 const { filterSongs } = await import("../server/library.ts");
-const base = { cardsToWin: 10, stealSeconds: 20, genres: [], bonus: [], bonusOnly: false, decades: [] };
+const { BONUS_GENRES } = await import("../shared/songs.ts");
+const base = { cardsToWin: 10, stealSeconds: 20, genres: [] as GenreId[], pack: null as GenreId | null, decades: [] as number[] };
 const all = filterSongs(base);
 assert(all.length > 1000 && all.every((s) => !s.genres.some((g) => ["kpop", "jpop", "classical"].includes(g))), "\"All\" has no bonus-pack songs");
-const withK = filterSongs({ ...base, bonus: ["kpop"] });
-assert(withK.length > all.length && withK.some((s) => s.genres.includes("kpop")), "picking K-Pop adds it to the deck");
-const onlyK = filterSongs({ ...base, bonus: ["kpop"], bonusOnly: true });
-assert(onlyK.length > 40 && onlyK.every((s) => s.genres.includes("kpop")), "bonus packs only");
-const old = filterSongs({ ...base, bonus: ["classical"], bonusOnly: true, decades: [0] });
+for (const pack of BONUS_GENRES) {
+  const deck = filterSongs({ ...base, pack, genres: ["pop", "rock"] });
+  assert(deck.length > 40 && deck.every((s) => s.genres.includes(pack)), `${pack} pack plays on its own (standard genres ignored)`);
+}
+const old = filterSongs({ ...base, pack: "classical", decades: [0] });
 assert(old.length > 40 && old.every((s) => s.year < 1950), "\"Before 1950\" decade");
 
 console.log(`\nSmoke test passed (steal phase exercised: ${sawStealPhase}).`);

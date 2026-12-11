@@ -14,7 +14,7 @@ Inspired by the card game Hitster. Rewind is an independent fan project and is n
 6. **Free card.** On your turn, a team with 3 tokens can spend them to have the current song placed in the right spot automatically, with no guess and no steal.
 7. The first team to reach the target number of cards (10 by default) wins.
 
-Host settings: cards to win, genres, bonus packs (K-Pop, J-Pop and Classical, which are never part of "All" and only play when picked), decades, and how long the steal window lasts. While a song plays you can scrub through the 30-second preview or skip ahead 5 seconds.
+Host settings: cards to win, genres, bonus packs (K-Pop, J-Pop and Classical; a pack is always played on its own, with no other genres or packs mixed in, and its songs are never part of "All"), decades, and how long the steal window lasts. While a song plays you can scrub through the 30-second preview or skip ahead 5 seconds.
 
 ## Running locally
 
