@@ -1,4 +1,5 @@
-# Bonus pack: never part of the normal deck.
+# Bonus packs "Classical (all)" (every line) and "Classical (piano)" (lines tagged piano: solo piano
+# pieces and piano concertos only). Never part of the normal deck.
 # year (composed) | composer | piece | extra genres | deezer search (words that must all appear in the recording's title)
 1680 | Johann Pachelbel | Canon in D | | Canon
 1704 | Johann Sebastian Bach | Toccata and Fugue in D Minor | | #2871579
@@ -13,33 +14,33 @@
 1741 | George Frideric Handel | Hallelujah Chorus | | Hallelujah
 1749 | George Frideric Handel | Music for the Royal Fireworks | | Royal Fireworks
 1771 | Luigi Boccherini | Minuet | | Minuet
-1783 | Wolfgang Amadeus Mozart | Rondo alla Turca | | Alla Turca
+1783 | Wolfgang Amadeus Mozart | Rondo alla Turca | piano | Alla Turca
 1786 | Wolfgang Amadeus Mozart | The Marriage of Figaro: Overture | | Figaro Overture
 1787 | Wolfgang Amadeus Mozart | Eine kleine Nachtmusik | | Eine kleine Nachtmusik Allegro
 1788 | Wolfgang Amadeus Mozart | Symphony No. 40 | | Symphony No. 40 Molto allegro
-1788 | Wolfgang Amadeus Mozart | Piano Sonata No. 16 | | Piano Sonata No. 16 Allegro
+1788 | Wolfgang Amadeus Mozart | Piano Sonata No. 16 | piano | Piano Sonata No. 16 Allegro
 1791 | Wolfgang Amadeus Mozart | Queen of the Night Aria | | Der Hölle Rache
 1791 | Wolfgang Amadeus Mozart | Requiem: Lacrimosa | | Lacrimosa
 1791 | Joseph Haydn | Surprise Symphony | | Symphony No. 94
-1798 | Ludwig van Beethoven | Pathétique Sonata | | #2378487925
-1801 | Ludwig van Beethoven | Moonlight Sonata | | Moonlight Adagio sostenuto
+1798 | Ludwig van Beethoven | Pathétique Sonata | piano | #2378487925
+1801 | Ludwig van Beethoven | Moonlight Sonata | piano | Moonlight Adagio sostenuto
 1808 | Ludwig van Beethoven | Symphony No. 5 | | Symphony No. 5 Allegro con brio
-1810 | Ludwig van Beethoven | Für Elise | | Für Elise
+1810 | Ludwig van Beethoven | Für Elise | piano | Für Elise
 1824 | Ludwig van Beethoven | Ode to Joy | | Ode to Joy
 1816 | Gioachino Rossini | The Barber of Seville: Overture | | Barbiere Overture
 1829 | Gioachino Rossini | William Tell Overture | | Tell Overture
 1817 | Niccolò Paganini | Caprice No. 24 | | Caprice No. 24
 1825 | Franz Schubert | Ave Maria | | #2171773147
 1828 | Franz Schubert | Serenade | | Ständchen
-1831 | Frédéric Chopin | Nocturne Op. 9 No. 2 | | Nocturne Op. 9 No. 2
-1831 | Frédéric Chopin | Revolutionary Étude | | #4071283481
-1838 | Frédéric Chopin | Raindrop Prelude | | Op. 28 No. 15
-1842 | Frédéric Chopin | Heroic Polonaise | | Polonaise Op. 53
-1847 | Frédéric Chopin | Minute Waltz | | #66602648
-1838 | Robert Schumann | Träumerei | | Träumerei
+1831 | Frédéric Chopin | Nocturne Op. 9 No. 2 | piano | Nocturne Op. 9 No. 2
+1831 | Frédéric Chopin | Revolutionary Étude | piano | #4071283481
+1838 | Frédéric Chopin | Raindrop Prelude | piano | Op. 28 No. 15
+1842 | Frédéric Chopin | Heroic Polonaise | piano | Polonaise Op. 53
+1847 | Frédéric Chopin | Minute Waltz | piano | #66602648
+1838 | Robert Schumann | Träumerei | piano | Träumerei
 1842 | Felix Mendelssohn | Wedding March | | Wedding March
-1847 | Franz Liszt | Hungarian Rhapsody No. 2 | | Hungarian Rhapsody No. 2
-1850 | Franz Liszt | Liebestraum No. 3 | | Liebestraum
+1847 | Franz Liszt | Hungarian Rhapsody No. 2 | piano | Hungarian Rhapsody No. 2
+1850 | Franz Liszt | Liebestraum No. 3 | piano | Liebestraum
 1848 | Johann Strauss I | Radetzky March | | Radetzky
 1848 | Richard Wagner | Bridal Chorus | | #82564302
 1856 | Richard Wagner | Ride of the Valkyries | | Ride of the Valkyries
@@ -50,7 +51,7 @@
 1866 | Johann Strauss II | The Blue Danube | | #4152842
 1868 | Johannes Brahms | Lullaby | | Wiegenlied
 1869 | Johannes Brahms | Hungarian Dance No. 5 | | Hungarian Dance No. 5
-1868 | Edvard Grieg | Piano Concerto in A Minor | | Piano Concerto in A Minor
+1868 | Edvard Grieg | Piano Concerto in A Minor | piano | Piano Concerto in A Minor
 1875 | Edvard Grieg | In the Hall of the Mountain King | | Hall of the Mountain King
 1875 | Edvard Grieg | Morning Mood | | Morning Mood
 1874 | Modest Mussorgsky | The Great Gate of Kiev | | Great Gate of Kiev
@@ -58,17 +59,17 @@
 1886 | Camille Saint-Saëns | The Swan | | Cygne
 1875 | Georges Bizet | Habanera (Carmen) | | Habanera
 1875 | Georges Bizet | Toreador Song (Carmen) | | Toreador
-1875 | Pyotr Ilyich Tchaikovsky | Piano Concerto No. 1 | | #67230565
+1875 | Pyotr Ilyich Tchaikovsky | Piano Concerto No. 1 | piano | #67230565
 1876 | Pyotr Ilyich Tchaikovsky | Swan Lake | | Swan Lake Scene
 1880 | Pyotr Ilyich Tchaikovsky | 1812 Overture | | 1812 Overture
 1892 | Pyotr Ilyich Tchaikovsky | Dance of the Sugar Plum Fairy | | Sugar Plum Fairy
 1892 | Pyotr Ilyich Tchaikovsky | Waltz of the Flowers | | Waltz of the Flowers
 1883 | Léo Delibes | Flower Duet | | Flower Duet
 1887 | Gabriel Fauré | Pavane | | Pavane Op. 50
-1888 | Erik Satie | Gymnopédie No. 1 | | Gymnopédie No. 1
+1888 | Erik Satie | Gymnopédie No. 1 | piano | Gymnopédie No. 1
 1888 | Nikolai Rimsky-Korsakov | Scheherazade | | #6953014
 1900 | Nikolai Rimsky-Korsakov | Flight of the Bumblebee | | Flight of the Bumblebee
-1890 | Claude Debussy | Clair de lune | | Clair de lune
+1890 | Claude Debussy | Clair de lune | piano | Clair de lune
 1894 | Claude Debussy | Prelude to the Afternoon of a Faun | | Faune
 1890 | Pietro Mascagni | Cavalleria rusticana: Intermezzo | | Cavalleria rusticana Intermezzo
 1893 | Antonín Dvořák | New World Symphony | | Symphony No. 9 New World
@@ -78,9 +79,9 @@
 1901 | Edward Elgar | Pomp and Circumstance March No. 1 | | Pomp and Circumstance
 1899 | Maurice Ravel | Pavane for a Dead Princess | | Pavane
 1928 | Maurice Ravel | Boléro | | Boléro
-1901 | Sergei Rachmaninoff | Piano Concerto No. 2 | | Piano Concerto No. 2
-1934 | Sergei Rachmaninoff | Rhapsody on a Theme of Paganini | | Rhapsody on a Theme of Paganini Variation 18
-1902 | Scott Joplin | The Entertainer | | Entertainer
+1901 | Sergei Rachmaninoff | Piano Concerto No. 2 | piano | Piano Concerto No. 2
+1934 | Sergei Rachmaninoff | Rhapsody on a Theme of Paganini | piano | Rhapsody on a Theme of Paganini Variation 18
+1902 | Scott Joplin | The Entertainer | piano | Entertainer
 1904 | Giacomo Puccini | Un bel dì | | Un bel dì
 1918 | Giacomo Puccini | O mio babbino caro | | O mio babbino caro
 1926 | Giacomo Puccini | Nessun dorma | | Nessun dorma
@@ -88,7 +89,7 @@
 1913 | Igor Stravinsky | The Rite of Spring | | Rite of Spring
 1914 | Gustav Holst | Mars, the Bringer of War | | Mars Bringer of War
 1914 | Gustav Holst | Jupiter, the Bringer of Jollity | | Jupiter Bringer of Jollity
-1924 | George Gershwin | Rhapsody in Blue | | Rhapsody in Blue
+1924 | George Gershwin | Rhapsody in Blue | piano | Rhapsody in Blue
 1935 | Sergei Prokofiev | Dance of the Knights | | Dance of the Knights
 1936 | Sergei Prokofiev | Peter and the Wolf | | Peter and the Wolf
 1936 | Carl Orff | O Fortuna | | O Fortuna
@@ -96,3 +97,38 @@
 1942 | Aram Khachaturian | Sabre Dance | | Sabre Dance
 1942 | Aaron Copland | Fanfare for the Common Man | | Fanfare for the Common Man
 1944 | Aaron Copland | Appalachian Spring: Simple Gifts | | #65786009
+1722 | Johann Sebastian Bach | Prelude in C Major (Well-Tempered Clavier) | piano | Prelude in C Major BWV 846
+1741 | Johann Sebastian Bach | Goldberg Variations: Aria | piano | Goldberg Variations Aria
+1781 | Wolfgang Amadeus Mozart | Twelve Variations on "Ah vous dirai-je, Maman" | piano | Ah vous dirai-je
+1785 | Wolfgang Amadeus Mozart | Piano Concerto No. 21 | piano | Piano Concerto No. 21 Andante
+1795 | Ludwig van Beethoven | Rage Over a Lost Penny | piano | Lost Penny
+1797 | Muzio Clementi | Sonatina Op. 36 No. 1 | piano | Sonatina Op. 36 No. 1
+1805 | Ludwig van Beethoven | Appassionata Sonata | piano | #2450457185
+1809 | Ludwig van Beethoven | Emperor Concerto | piano | Piano Concerto No. 5 Emperor
+1823 | Franz Schubert | Moment Musical No. 3 | piano | Moment musical No. 3
+1827 | Franz Schubert | Impromptu Op. 90 No. 3 | piano | Impromptu Op. 90 No. 3
+1830 | Felix Mendelssohn | Rondo Capriccioso | piano | #3346164571
+1830 | Frédéric Chopin | Piano Concerto No. 1 | piano | Piano Concerto No. 1 Op. 11
+1830 | Frédéric Chopin | Nocturne in C-sharp Minor | piano | Lento con gran espressione
+1833 | Frédéric Chopin | Grande Valse Brillante | piano | Waltz Op. 18
+1834 | Frédéric Chopin | Fantaisie-Impromptu | piano | Fantaisie Impromptu
+1835 | Frédéric Chopin | Ballade No. 1 | piano | Ballade No. 1
+1837 | Frédéric Chopin | Funeral March | piano | Sonata No. 2 Marche funèbre
+1839 | Robert Schumann | Arabeske | piano | Arabeske
+1842 | Felix Mendelssohn | Spring Song | piano | Spring Song
+1845 | Robert Schumann | Piano Concerto | piano | Piano Concerto Op. 54
+1850 | Franz Liszt | Consolation No. 3 | piano | Consolation No. 3
+1851 | Franz Liszt | La Campanella | piano | La campanella
+1853 | Franz Liszt | Piano Sonata in B Minor | piano | Sonata in B Minor S. 178
+1876 | Pyotr Ilyich Tchaikovsky | The Seasons: June (Barcarolle) | piano | June Barcarolle
+1878 | Pyotr Ilyich Tchaikovsky | Old French Song | piano | Old French Song
+1888 | Claude Debussy | Arabesque No. 1 | piano | Arabesque No. 1
+1890 | Erik Satie | Gnossienne No. 1 | piano | Gnossienne No. 1
+1892 | Sergei Rachmaninoff | Prelude in C-sharp Minor | piano | Prelude Op. 3 No. 2
+1896 | Edvard Grieg | Wedding Day at Troldhaugen | piano | Wedding Day at Troldhaugen
+1899 | Scott Joplin | Maple Leaf Rag | piano | Maple Leaf Rag
+1908 | Claude Debussy | Golliwogg's Cakewalk | piano | Golliwogg
+1909 | Sergei Rachmaninoff | Piano Concerto No. 3 | piano | Piano Concerto No. 3 Op. 30
+1910 | Claude Debussy | The Girl with the Flaxen Hair | piano | Fille aux cheveux de lin
+1921 | Sergei Prokofiev | Piano Concerto No. 3 | piano | Piano Concerto No. 3 Op. 26
+1931 | Maurice Ravel | Piano Concerto in G | piano | Piano Concerto in G Major Adagio assai

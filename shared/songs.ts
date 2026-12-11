@@ -11,12 +11,13 @@ export const GENRES = {
   // Bonus packs: never part of the normal deck, only played when picked on their own.
   kpop: "K-Pop",
   jpop: "J-Pop",
-  classical: "Classical",
+  classical: "Classical (all)",
+  piano: "Classical (piano)", // solo piano pieces and piano concertos; also tagged classical
 } as const;
 
 export type GenreId = keyof typeof GENRES;
 
-export const BONUS_GENRES: GenreId[] = ["kpop", "jpop", "classical"];
+export const BONUS_GENRES: GenreId[] = ["kpop", "jpop", "classical", "piano"];
 export const STANDARD_GENRES = (Object.keys(GENRES) as GenreId[]).filter((g) => !BONUS_GENRES.includes(g));
 export const isBonus = (g: GenreId) => BONUS_GENRES.includes(g);
 

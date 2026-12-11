@@ -9,7 +9,11 @@ export function RulesSummary({ open }: { open?: boolean }) {
         <li>Want a token? Type the song title <em>and</em> artist before you confirm. Get both right to earn 1 token (max 5), even if your placement is wrong.</li>
         <li>Once the other team confirms, you can spend 1 token to steal: pick a different spot on their timeline. If they were wrong and you're right, the card goes on <em>your</em> timeline. If they were right, your token is lost.</li>
         <li>Have 3 tokens? On your turn you can spend them to have the song placed in the right spot for you, no guessing needed (and it can't be stolen).</li>
-        <li>The first team to reach the target number of cards wins.</li>
+        <li>
+          The first team to reach the target number of cards wins, but both teams always get the same number of turns. If the team
+          that went first gets there and the other team is one card behind, the other team gets a redemption turn to tie it up.
+          A tie means overtime: you now need one more card, and the same equal-turns rule applies until there's a clear winner.
+        </li>
       </ol>
     </details>
   );

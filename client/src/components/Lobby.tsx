@@ -87,9 +87,9 @@ export function Lobby({ state, me, onLeave }: { state: RoomState; me: PublicPlay
 
         <div className="setting">
           <div className="label">
-            Genres <span className="muted small">{standardOff ? `· off (playing only ${GENRES[s.pack!]})` : s.genres.length === 0 ? "· all" : ""}</span>
+            Genres <span className="muted small">{standardOff ? `· playing the ${GENRES[s.pack!]} pack; pick a genre to switch back` : s.genres.length === 0 ? "· all" : ""}</span>
           </div>
-          <div className={`chips ${standardOff ? "dimmed" : ""}`}>
+          <div className="chips">
             <button className={`chip ${s.genres.length === 0 && !standardOff ? "on" : ""}`} disabled={!host} onClick={() => emit("settings:update", { genres: [] })}>All</button>
             {STANDARD_GENRES.map((g) => (
               <button key={g} className={`chip ${s.genres.includes(g) ? "on" : ""}`} disabled={!host} onClick={() => toggleGenre(g)}>

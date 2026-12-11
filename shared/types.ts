@@ -69,6 +69,8 @@ export interface RevealState {
   steal: { index: number; correct: boolean; team: TeamIndex } | null;
   /** Who ended up with the card. */
   cardTo: TeamIndex | null;
+  /** Set when this turn tied the game at the end of a round: the new number of cards to win. */
+  overtimeTo: number | null;
 }
 
 export interface RoomState {
@@ -83,6 +85,15 @@ export interface RoomState {
   steal: StealState | null;
   reveal: RevealState | null;
   winner: TeamIndex | null;
+  /** Cards needed to win right now: settings.cardsToWin, raised by 1 for each overtime. */
+  target: number;
+  /** The team that took the first turn. A game only ends once both teams have had equal turns. */
+  startTeam: TeamIndex;
+  /**
+   * A team reached the target but the round isn't over: this team (one card behind) still has a
+   * chance to tie it up before the turns are equal.
+   */
+  redemption: TeamIndex | null;
   poolSize: number; // songs matching the current filters
   serverNow: number;
 }

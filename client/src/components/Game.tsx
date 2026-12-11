@@ -93,7 +93,7 @@ export function Game({ state, me, onLeave, clockOffset }: Props) {
             <div className="tl-stats">
               <Tokens count={teams[t].tokens} />
               <span className="score">
-                <b>{teams[t].timeline.length}</b>/{settings.cardsToWin}
+                <b>{teams[t].timeline.length}</b>/{state.target}
               </span>
             </div>
           </div>
@@ -110,8 +110,10 @@ export function Game({ state, me, onLeave, clockOffset }: Props) {
           <span className="muted">Room</span> <b>{state.code}</b>
           <span className="sep">·</span>
           <span className="muted">Turn</span> <b>{state.turn}</b>
+
         </div>
         <div className="topbar-right">
+          {state.target > settings.cardsToWin && <span className="overtime-pill">Overtime · first to {state.target}</span>}
           <details className="menu">
             <summary className="btn ghost small">Menu</summary>
             <div className="menu-pop panel">
@@ -126,6 +128,9 @@ export function Game({ state, me, onLeave, clockOffset }: Props) {
       <section className="board-top">{timelineFor(top, myTeam !== null)}</section>
 
       <section className="stage">
+        {state.redemption !== null && (phase === "ready" || phase === "placing" || phase === "steal") && (
+          <RedemptionBanner state={state} me={me} />
+        )}
         <Stage
           state={state}
           me={me}
@@ -339,6 +344,16 @@ function Stage(p: StageProps) {
               </div>
             )}
             {!reveal.activeCorrect && !reveal.steal?.correct && <div className="muted">The card is discarded.</div>}
+            {reveal.overtimeTo !== null && (
+              <div className="verdict small overtime">
+                Tied at {reveal.overtimeTo - 1} after equal turns! Overtime: first to {reveal.overtimeTo} cards.
+              </div>
+            )}
+            {state.winner === null && state.redemption !== null && (
+              <div className="verdict small overtime">
+                {teams[state.redemption === 0 ? 1 : 0].name} reached {state.target} cards, but {teams[state.redemption].name} gets an equal number of turns to tie it up.
+              </div>
+            )}
             {me.team !== null && (
               <button className="btn primary" onClick={() => emit("turn:next")}>
                 {state.winner !== null ? "See the winner" : "Next turn"}
@@ -351,6 +366,24 @@ function Stage(p: StageProps) {
   }
 
   return null;
+}
+
+/** Shown while the trailing team still has a chance to tie the game before the round ends. */
+function RedemptionBanner({ state, me }: { state: RoomState; me: PublicPlayer }) {
+  const trailing = state.redemption!;
+  const leader: TeamIndex = trailing === 0 ? 1 : 0;
+  const { teams } = state;
+  const mine = me.team === trailing;
+  const theirTurn = state.activeTeam === trailing;
+  return (
+    <div className="redemption-banner">
+      <b>{mine ? "Redemption round!" : "Last turn of the round"}</b>{" "}
+      {teams[leader].name} has {teams[leader].timeline.length} cards.{" "}
+      {theirTurn
+        ? `${mine ? "Get" : `${teams[trailing].name} needs`} this card right to tie it up and force overtime.`
+        : `${mine ? "Steal" : `${teams[trailing].name} must steal`} this card to tie it up and force overtime.`}
+    </div>
+  );
 }
 
 function Countdown({ deadline, total, offset }: { deadline: number; total: number; offset: React.RefObject<number> }) {

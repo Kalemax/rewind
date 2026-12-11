@@ -14,7 +14,8 @@
     "build": "vite build",
     "start": "tsx server/index.ts",
     "typecheck": "tsc --noEmit",
-    "songs:resolve": "tsx scripts/resolve-songs.ts"
+    "songs:resolve": "tsx scripts/resolve-songs.ts",
+    "test:rules": "tsx scripts/rules-test.ts"
   },
   "dependencies": {
     "express": "^5.3.0",

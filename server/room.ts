@@ -50,6 +50,38 @@ function shuffle<T>(arr: T[]): T[] {
   return arr;
 }
 
+export interface TurnEnd {
+  winner: TeamIndex | null;
+  target: number;
+  /** The round ended in a tie at or above the target, so the target went up. */
+  overtime: boolean;
+  /** The team that is one card behind and still gets a chance to tie before the round ends. */
+  redemption: TeamIndex | null;
+}
+
+/**
+ * Decides what happens after a turn. Both teams always get the same number of turns: the game is
+ * only decided at the end of a round (after the team that went second has played), unless the
+ * trailing team can no longer catch up in the turn that is left (one turn moves at most one card).
+ * A tie at or above the target means overtime: one more card is needed to win.
+ */
+export function decideTurnEnd(counts: [number, number], target: number, playedTeam: TeamIndex, startTeam: TeamIndex): TurnEnd {
+  const [a, b] = counts;
+  const high = Math.max(a, b);
+  const leader: TeamIndex | null = a > b ? 0 : b > a ? 1 : null;
+  const none = { winner: null, target, overtime: false, redemption: null };
+  if (high < target) return none;
+  if (playedTeam !== startTeam) {
+    // The round is complete and both teams have played the same number of turns.
+    if (leader !== null) return { ...none, winner: leader };
+    return { ...none, target: high + 1, overtime: true };
+  }
+  // Mid-round: the team that went second still has its turn.
+  if (leader !== null && Math.abs(a - b) >= 2) return { ...none, winner: leader };
+  const trailing: TeamIndex | null = leader === null ? null : leader === 0 ? 1 : 0;
+  return { ...none, redemption: trailing };
+}
+
 function toCard(song: Song, cover?: string): Card {
   return { songId: song.id, year: song.year, title: song.title, artist: song.artist, cover };
 }
@@ -67,6 +99,9 @@ export class Room {
   steal: StealState | null = null;
   reveal: RevealState | null = null;
   winner: TeamIndex | null = null;
+  target = 10;
+  startTeam: TeamIndex = 0;
+  redemption: TeamIndex | null = null;
   lastActivity = Date.now();
 
   private deck: Song[] = [];
@@ -209,6 +244,9 @@ export class Room {
     this.teams[1].timeline = [toCard(b)];
     // Official rule: the player with the oldest card starts.
     this.activeTeam = a.year <= b.year ? 0 : 1;
+    this.startTeam = this.activeTeam;
+    this.target = this.settings.cardsToWin;
+    this.redemption = null;
     this.turn = 1;
     this.winner = null;
     this.reveal = null;
@@ -227,6 +265,7 @@ export class Room {
     this.steal = null;
     this.reveal = null;
     this.winner = null;
+    this.redemption = null;
     this.teams = [
       { ...this.blankTeam(0), name: this.teams[0].name },
       { ...this.blankTeam(1), name: this.teams[1].name },
@@ -359,6 +398,7 @@ export class Room {
       bought: true,
       steal: null,
       cardTo: this.activeTeam,
+      overtimeTo: null,
     };
     this.pendingGuess = { title: "", artist: "" };
     this.finishReveal();
@@ -429,6 +469,7 @@ export class Room {
       bought: false,
       steal,
       cardTo,
+      overtimeTo: null,
     };
     this.pendingGuess = { title: "", artist: "" };
     this.finishReveal();
@@ -436,8 +477,16 @@ export class Room {
 
   private finishReveal() {
     this.steal = null;
-    const winner = ([0, 1] as TeamIndex[]).find((t) => this.teams[t].timeline.length >= this.settings.cardsToWin);
-    this.winner = winner ?? null;
+    const end = decideTurnEnd(
+      [this.teams[0].timeline.length, this.teams[1].timeline.length],
+      this.target,
+      this.activeTeam,
+      this.startTeam,
+    );
+    this.winner = end.winner;
+    this.target = end.target;
+    this.redemption = end.redemption;
+    if (end.overtime && this.reveal) this.reveal.overtimeTo = end.target;
     this.phase = "reveal";
     this.touch();
   }
@@ -489,6 +538,9 @@ export class Room {
       steal: this.steal,
       reveal: this.phase === "reveal" || this.phase === "over" ? this.reveal : null,
       winner: this.winner,
+      target: this.phase === "lobby" ? this.settings.cardsToWin : this.target,
+      startTeam: this.startTeam,
+      redemption: this.redemption,
       poolSize: filterSongs(this.settings).length,
       serverNow: Date.now(),
     };

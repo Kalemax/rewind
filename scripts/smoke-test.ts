@@ -196,6 +196,9 @@ for (const pack of BONUS_GENRES) {
   const deck = filterSongs({ ...base, pack, genres: ["pop", "rock"] });
   assert(deck.length > 40 && deck.every((s) => s.genres.includes(pack)), `${pack} pack plays on its own (standard genres ignored)`);
 }
+const piano = filterSongs({ ...base, pack: "piano" });
+const classical = filterSongs({ ...base, pack: "classical" });
+assert(piano.every((s) => classical.includes(s)) && classical.length > piano.length, "Classical (all) includes every Classical (piano) piece");
 const old = filterSongs({ ...base, pack: "classical", decades: [0] });
 assert(old.length > 40 && old.every((s) => s.year < 1950), "\"Before 1950\" decade");
 
